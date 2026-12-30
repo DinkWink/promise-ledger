@@ -1,0 +1,40 @@
+<div class="hero co"><div class="wrap"><h1>How this was made</h1><p class="lede">Daniel Kim set the rules. Software and AI read the reports and chose the labels.</p></div></div>
+<div class="wrap sec prose">
+<h2 id="accuracy">What we checked and what we didn’t</h2>
+<p><strong>No person has measured how accurate this dataset is.</strong> We planned that test and skipped it, so this site gives no accuracy figure.</p>
+<p>A script confirmed that every quote is on the page it cites. Every statement was coded twice, and the second reading was done without seeing the first. Both readings can still make the same mistake, and we don’t know how many promises they both overlooked.</p>
+<p>The labels “missed” and “no longer mentioned” come from the same AI readings. So do the results worked out from figures. Daniel Kim approved them as a group on December 27, 2026, without checking each case. Open the cited page before you rely on one, and <a href="#corrections">tell us</a> if it is wrong.</p>
+<p>We then had new AI readers judge all 258 “missed” results again from the report pages, without seeing our label. They agreed on 255. We still took 12 off the site, because the pages were unclear or contradicted each other. Then we did the same for the “met” and “partly met” results. The readers agreed on 514 of 550, and we took 35 off. Often the company says it met the goal, but its own figure falls short, or we found no figure for the deadline year. This is not a measure of accuracy, since AI readers can share the same mistake.</p>
+<p>We found {{statements}} statements. {{statements_shown}} are shown. Another {{notshown}} are held back, mostly because the two readings disagreed. In {{sorting}} of the statements shown, the readings disagreed only on the topic or on how the promise is measured. For those we kept both topics, or marked the measure as unclear.</p>
+<h2 id="labels">What the labels mean</h2>
+<p>Each promise has one label in the charts. Its company page shows the full history. If a promise has a result, that is its label. Otherwise the label shows a change, or whether the deadline is still ahead.</p>
+<dl class="labels">{{labels}}</dl>
+<p>“Met” and “missed” rest on the company’s own words or figures. Where it gave only a figure, we compared that with the goal, and the company page says so. We did not test whether the figures are true, and we never round: 99% against a goal of 100% is short.</p>
+<h2 id="scope">What is included</h2>
+<p>The site covers promises about plastic, packaging, waste, water and nature. We leave out carbon and energy goals because other projects already cover them. Nature includes goals about where crops, wood, animal materials and mined materials come from.</p>
+<p>Some of those goals only promise to trace a material to a mill, farm or country. We mark them as tracing goals, because knowing where something comes from does not show how it was produced.</p>
+<p>Words like “responsibly” or “sustainably” sourced mean different things at different companies. For {{nstandard}} goals that cover many materials at once, we looked for the page that says whose standard decides. {{ncompany}} use the company’s own standard, {{noutside}} use outside standards the company names, and {{nboth}} accept either. For {{nnone}} we found no answer.</p>
+<h2 id="companies">Which companies</h2>
+<p>We took the 20 largest companies by revenue in each of five sectors, using a rule written before we read their reports. {{ncompanies}} of the 100 have promises in the dataset, from {{documents}} reports.</p>
+<p>We have read no reports for {{nmissing}}: {{missing}}. For 12 of them, the company’s site does not allow software to fetch its files, and we did not work around that. For Shein, we have not chosen reports yet. The two Chanel reports we read have dated goals only on carbon and renewable electricity.</p>
+<h2 id="reading">How the reports were read</h2>
+<p>We used two methods. For some companies, AI models read the reports through a paid service. For the rest, Claude read them on a subscription plan. Both followed the same rules and the same two readings. Each company page says which one was used. Small differences between companies may come from that.</p>
+<p>Eight pages in Kao’s 2017 and 2018 reports were not read, because an automatic safety check stopped the reader.</p>
+<h2 id="limits">Other limits</h2>
+<ul><li>Only reports in English are included.</li><li>Early years are thinner, because companies often take old reports down.</li><li>A change in wording does not show why it happened. We quote the company’s reason when we found one.</li><li>Company pages list {{nevents}} mergers, purchases, sales and spin-offs that we found in the companies’ own reports. The list is not complete, and it does not show that a deal caused a change.</li><li>Goals drawn as pictures can be overlooked.</li><li>A promise still counts as “in progress” if the last report we could read came out before its deadline.</li></ul>
+<h2 id="logos">Company logos</h2>
+<p>The logos come from <a href="https://commons.wikimedia.org/">Wikimedia Commons</a>, where each one we use is listed as free of copyright. They are still the companies’ trademarks. We show them in one color to identify each company, and no company runs or endorses this site. {{nnames}} companies appear as a name instead, mostly because we found no current logo there that anyone may reuse.</p>
+<h2 id="ties">Ties to companies</h2>
+<p>Daniel Kim, who runs this project, has not applied to or worked for any company in the dataset. No company paid for the project or reviewed it.</p>
+<h2 id="prior">Related work</h2>
+<p>Other projects cover climate targets, packaging targets and company scores.</p>
+<ul><li><a href="https://salatainstitute.harvard.edu/harvard-launches-tool-tracking-corporate-climate-targets-in-u-s-public-markets/">Harvard’s Corporate Climate Targets Database</a> follows climate targets.</li><li><a href="https://www.strategicpackaginginsights.com/data/packaging-buyers-database/">Strategic Packaging Insights</a> tracks packaging targets, including some that were retired.</li><li><a href="https://github.com/EdisonNi-hku/chatreport">ChatReport</a> uses AI to score climate disclosure.</li><li><a href="https://www.worldbenchmarkingalliance.org/nature-benchmark">The WBA Nature Benchmark</a> scores large companies on nature topics.</li></ul>
+<h2 id="updates">Keeping it current</h2>
+<p>Once a week, software opens the companies’ report pages and looks for reports we don’t have. It follows each site’s rules unless the company has given permission, and it does not ask again where a site has refused. The software uses no AI. It lists a new report on the <a href="updates.html">Updates page</a> and on the company’s page, marked as not read.</p>
+<p>That is all it can do. Promises, labels and counts change only after a report is read the way the others were. A link the software is unsure about is not shown. It can also miss a report, or list a file that turns out to be something else.</p>
+<h2 id="reuse">Reusing this work</h2>
+<p>The data and text are licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. You may share and change them if you credit “Promise Ledger by Daniel Kim”, link to the license and say if you made changes. The code is under the MIT License.</p>
+<p>Neither license covers the quotes, names and logos, which belong to the companies.</p>
+<h2 id="corrections">Report a correction</h2>
+{{corrections}}
+</div>
