@@ -14,7 +14,7 @@ For each promise, Promise Ledger shows when it was made, how its wording, number
 - AI models chose the labels. Daniel Kim approved the "missed" and "no longer mentioned" labels, and the results worked out from figures, as a group on December 27, 2026. No person checked them one by one. New AI readers judged every "missed", "met" and "partly met" label again without seeing ours. We took back 12 "missed", 36 "met" and 1 "partly met".
 - The dataset covers 85 companies, not all large companies. Some sites do not allow software to open their reports.
 
-**[Open the website](https://dinkwink.github.io/promise-ledger/)**
+**[Open the website](https://promise-ledger.org/)**
 
 ## What is in it
 
@@ -33,7 +33,7 @@ Climate and energy goals are left out because other projects cover them, such as
 
 | Place | What it holds |
 |---|---|
-| [Website](https://dinkwink.github.io/promise-ledger/) | Every promise that can be shown, with search and downloads |
+| [Website](https://promise-ledger.org/) | Every promise that can be shown, with search and downloads |
 | `docs/data/` | The four data tables and the data dictionary |
 | `method/codebook.md` | The rules for what counts as a promise and how it is labeled |
 | `method/company_selection.md` | How the companies were picked |
