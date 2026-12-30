@@ -1,0 +1,61 @@
+name: Report a correction
+description: Tell us about an entry that is wrong or missing.
+title: "Correction: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for checking an entry. Your report and your GitHub username will be public, so please leave out private details.
+  - type: input
+    id: company
+    attributes:
+      label: Company
+    validations:
+      required: true
+  - type: input
+    id: promise
+    attributes:
+      label: Promise
+      description: Paste the promise's name or its link from the website. If it is missing, write "missing".
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What is wrong?
+      options:
+        - The quote or page number
+        - The label
+        - The number, date or scope
+        - A change that is wrong or missing
+        - A result that is missing
+        - A promise that is missing
+        - Something else
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Company report and page
+      description: Link to the company's own report and give the page number. We change an entry only when a company document supports it.
+      placeholder: https://... page 48
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: What should it say?
+      description: If you quote the report, please keep it under 25 words.
+    validations:
+      required: true
+  - type: dropdown
+    id: tie
+    attributes:
+      label: Do you work for this company?
+      description: Companies are welcome to send corrections. We use the same rules for everyone.
+      options:
+        - "No"
+        - "Yes"
+        - I'd rather not say
+    validations:
+      required: true
