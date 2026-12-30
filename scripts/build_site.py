@@ -36,7 +36,7 @@ def roll(s):
     """Wrap each word so it can roll into place. The words and spaces stay as ordinary text."""
     return " ".join(f'<span class="w"><span style="--i:{i}">{w}</span></span>' for i, w in enumerate(s.split(" ")))
 def digits(a, b): return "".join(x if x == y else f'<span class="dg"><span><i>{x}</i><i>{y}</i></span></span>' for x, y in zip(str(a), str(b)))
-SITE = (lambda o, p: f"https://{o}.github.io/{p}/")(*json.load(open(os.path.join(ROOT, "site", "settings.json"), encoding="utf-8"))["github_repo"].split("/"))      # link previews need a full address
+SITE = json.load(open(os.path.join(ROOT, "site", "settings.json"), encoding="utf-8"))["site_url"]      # link previews need a full address
 EDITS, USED, PLAIN = T_.load(), set(), os.path.join(ROOT, "work", "plain_pages"); KEEP = "--keep-plain" in sys.argv
 def page(title, body, path, here="", desc="", head=""):
     up = "../" * path.count("/"); nav = "".join(f'<li><a href="{up}{u}"{" aria-current=page" if here == u else ""}>{t}</a></li>' for u, t in (("explore.html", "Explore"), ("2025.html", "Due 2025"), ("updates.html", "Updates"), ("ask.html", "Ask"), ("method.html", "Method")))
