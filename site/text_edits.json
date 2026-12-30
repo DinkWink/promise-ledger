@@ -1,0 +1,54 @@
+[
+ {
+  "was": "When companies moved a deadline, {0} times out of {1} they moved it later.",
+  "now": "Do Companies Really Keep Their Promises?"
+ },
+ {
+  "was": "Promise Ledger shows what large companies promised on plastic, packaging, waste, water and nature, and what they reported later.",
+  "now": "Promise Ledger shows what companies promised on environmental impact, and see if they follow through."
+ },
+ {
+  "was": "{0} companies, one ring for each sector. <span class=\"xs\">The bar under each one is its promises by topic. </span><span class=\"drag\" hidden>Drag to spin.</span>",
+  "now": "{0} companies, categorized by one ring for each sector.<span class=\"xs\"> Bar under each one is its promises by topic. </span><span class=\"drag\" hidden>Drag to spin.</span>"
+ },
+ {
+  "was": "Where the deadlines went",
+  "now": "Where the deadlines go"
+ },
+ {
+  "was": "These are promises on plastic, packaging, waste, water and nature. Another {0} moved deadlines are held back and not counted, mostly because the two readings disagreed. {1} of the {2} moved within the same year, so they are in the table and not in the drawing.",
+  "now": ""
+ },
+ {
+  "was": "This is not a success rate. AI chose these labels from the companies’ own reports, and no person checked them one by one. <a href=\"method.html#accuracy\">What we checked</a>",
+  "now": ""
+ },
+ {
+  "was": "Promise Ledger records what companies wrote in their own reports. It is a project by Daniel Kim. No person has measured how accurate it is. <a href=\"method.html#accuracy\">What we checked</a>",
+  "now": "Promise Ledger records what companies wrote in their own reports."
+ },
+ {
+  "was": "Once a week, software looks for new reports on the companies’ own pages and adds them here. A new report changes no promise or label until it has been read.",
+  "now": "Once a week, we look for new reports on the companies’ own pages and add them here. A new report doesn't change a promise or label until it has been read."
+ },
+ {
+  "was": "Daniel Kim set the rules. Software and AI read the reports and chose the labels.",
+  "now": ""
+ },
+ {
+  "was": "<strong>No person has measured how accurate this dataset is.</strong> We planned that test and skipped it, so this site gives no accuracy figure.",
+  "now": ""
+ },
+ {
+  "was": "The labels “missed” and “no longer mentioned” come from the same AI readings. So do the results worked out from figures. Daniel Kim approved them as a group on December {0}, {1}, without checking each case. Open the cited page before you rely on one, and <a href=\"#corrections\">tell us</a> if it is wrong.",
+  "now": ""
+ },
+ {
+  "was": "They come from {0} companies. When we read the reports, some covering the end of {1} were not out yet or could not be opened.",
+  "now": ""
+ },
+ {
+  "was": "Ask about a company, a topic, a year or a label. You get a list of matching promises, each with its report page. The search matches your words against the dataset and uses no AI.",
+  "now": "Ask about a company, a topic, a year or a label. You get a list of matching promises, each with its report page. The search matches your words against the dataset."
+ }
+]
