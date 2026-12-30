@@ -1,0 +1,2767 @@
+{
+"companies": [
+{
+"allowed": true,
+"hosts": [
+"www.nestle.com"
+],
+"id": "nestle",
+"known": [
+"nestle.com/sites/default/files/2020-03/creating-shared-value-report-2019-en.pdf",
+"nestle.com/sites/default/files/2021-03/creating-shared-value-report-2020-en.pdf",
+"nestle.com/sites/default/files/2022-03/creating-shared-value-sustainability-report-2021-en.pdf",
+"nestle.com/sites/default/files/2023-03/creating-shared-value-sustainability-report-2022-en.pdf",
+"nestle.com/sites/default/files/2024-02/creating-shared-value-sustainability-report-2023-en.pdf",
+"nestle.com/sites/default/files/2025-02/creating-shared-value-nestle-2024.pdf",
+"nestle.com/sites/default/files/2025-02/non-financial-statement-2024.pdf",
+"nestle.com/sites/default/files/2026-02/creating-shared-value-nestle-2025.pdf",
+"nestle.com/sites/default/files/2026-02/non-financial-statement-2025.pdf",
+"nestle.com/sites/default/files/asset-library/documents/library/documents/corporate_social_responsibility/creating-shared-value-report-2018-en.pdf",
+"nestle.com/sites/default/files/asset-library/documents/library/documents/corporate_social_responsibility/nestle-csv-full-report-2015-en.pdf",
+"nestle.com/sites/default/files/asset-library/documents/library/documents/corporate_social_responsibility/nestle-csv-full-report-2016-en.pdf",
+"nestle.com/sites/default/files/asset-library/documents/library/documents/corporate_social_responsibility/nestle-csv-full-report-2017-en.pdf"
+],
+"name": "Nestlé",
+"newest": 2025,
+"page": "https://www.nestle.com/sustainability/performance-reporting/downloads-archive",
+"read": [
+"nestle.com/sites/default/files/2020-03/creating-shared-value-report-2019-en.pdf",
+"nestle.com/sites/default/files/2021-03/creating-shared-value-report-2020-en.pdf",
+"nestle.com/sites/default/files/2022-03/creating-shared-value-sustainability-report-2021-en.pdf",
+"nestle.com/sites/default/files/2023-03/creating-shared-value-sustainability-report-2022-en.pdf",
+"nestle.com/sites/default/files/2024-02/creating-shared-value-sustainability-report-2023-en.pdf",
+"nestle.com/sites/default/files/2025-02/creating-shared-value-nestle-2024.pdf",
+"nestle.com/sites/default/files/2025-02/non-financial-statement-2024.pdf",
+"nestle.com/sites/default/files/2026-02/creating-shared-value-nestle-2025.pdf",
+"nestle.com/sites/default/files/2026-02/non-financial-statement-2025.pdf",
+"nestle.com/sites/default/files/asset-library/documents/library/documents/corporate_social_responsibility/creating-shared-value-report-2018-en.pdf",
+"nestle.com/sites/default/files/asset-library/documents/library/documents/corporate_social_responsibility/nestle-csv-full-report-2015-en.pdf",
+"nestle.com/sites/default/files/asset-library/documents/library/documents/corporate_social_responsibility/nestle-csv-full-report-2016-en.pdf",
+"nestle.com/sites/default/files/asset-library/documents/library/documents/corporate_social_responsibility/nestle-csv-full-report-2017-en.pdf"
+],
+"refused": false
+},
+{
+"allowed": false,
+"hosts": [
+"www.pepsico.com"
+],
+"id": "pepsico",
+"known": [
+"pepsico.com/docs/pepsico-5v9wci20/media/files/esg-topics/2015-sustainability-report.pdf",
+"pepsico.com/docs/pepsico-5v9wci20/media/files/esg-topics/2016-sustainability-report.pdf",
+"pepsico.com/docs/pepsico-5v9wci20/media/files/esg-topics/2017-sustainability-report.pdf",
+"pepsico.com/docs/pepsico-5v9wci20/media/files/esg-topics/2018-sustainability-report.pdf",
+"pepsico.com/docs/pepsico-5v9wci20/media/files/esg-topics/2019-sustainability-report.pdf",
+"pepsico.com/docs/pepsico-5v9wci20/media/files/esg-topics/2020-sustainability-report.pdf",
+"pepsico.com/docs/pepsico-5v9wci20/media/files/esg-topics/2022-esg-performance-metrics.pdf",
+"pepsico.com/docs/pepsico-5v9wci20/media/files/esg-topics/2023-esg-performance-metrics.pdf",
+"pepsico.com/docs/pepsico-5v9wci20/media/files/esg-topics/2024-esg-summary-esg-performance-metrics.pdf",
+"pepsico.com/docs/pepsico-5v9wci20/media/files/esg-topics/2025-esg-performance-metrics-and-calculation-methodology.pdf",
+"pepsico.com/docs/pepsico-5v9wci20/media/files/esg-topics/esg-summary-2025.pdf",
+"pepsico.com/docs/pepsico-5v9wci20/media/files/esg-topics/pep_csr21_perfmetrics_v21.pdf",
+"pepsico.com/docs/pepsico-5v9wci20/media/files/esg-topics/pepsico-2021-esg-summary.pdf",
+"pepsico.com/docs/pepsico-5v9wci20/media/files/esg-topics/pepsico-2022-esg-summary.pdf",
+"pepsico.com/docs/pepsico-5v9wci20/media/files/esg-topics/pepsico-2023-esg-summary.pdf"
+],
+"name": "PepsiCo",
+"newest": 2025,
+"page": "https://www.pepsico.com/en/sustainability/report-downloads",
+"read": [
+"pepsico.com/docs/pepsico-5v9wci20/media/files/esg-topics/2015-sustainability-report.pdf",
+"pepsico.com/docs/pepsico-5v9wci20/media/files/esg-topics/2016-sustainability-report.pdf",
+"pepsico.com/docs/pepsico-5v9wci20/media/files/esg-topics/2017-sustainability-report.pdf",
+"pepsico.com/docs/pepsico-5v9wci20/media/files/esg-topics/2018-sustainability-report.pdf",
+"pepsico.com/docs/pepsico-5v9wci20/media/files/esg-topics/2019-sustainability-report.pdf",
+"pepsico.com/docs/pepsico-5v9wci20/media/files/esg-topics/2020-sustainability-report.pdf",
+"pepsico.com/docs/pepsico-5v9wci20/media/files/esg-topics/2022-esg-performance-metrics.pdf",
+"pepsico.com/docs/pepsico-5v9wci20/media/files/esg-topics/2023-esg-performance-metrics.pdf",
+"pepsico.com/docs/pepsico-5v9wci20/media/files/esg-topics/2024-esg-summary-esg-performance-metrics.pdf",
+"pepsico.com/docs/pepsico-5v9wci20/media/files/esg-topics/2025-esg-performance-metrics-and-calculation-methodology.pdf",
+"pepsico.com/docs/pepsico-5v9wci20/media/files/esg-topics/esg-summary-2025.pdf",
+"pepsico.com/docs/pepsico-5v9wci20/media/files/esg-topics/pep_csr21_perfmetrics_v21.pdf",
+"pepsico.com/docs/pepsico-5v9wci20/media/files/esg-topics/pepsico-2021-esg-summary.pdf",
+"pepsico.com/docs/pepsico-5v9wci20/media/files/esg-topics/pepsico-2022-esg-summary.pdf",
+"pepsico.com/docs/pepsico-5v9wci20/media/files/esg-topics/pepsico-2023-esg-summary.pdf"
+],
+"refused": false
+},
+{
+"allowed": false,
+"hosts": [
+"www.jbs.com.br"
+],
+"id": "jbs",
+"known": [
+"jbs.com.br/wp-content/uploads/2026/02/jbs-2024-sustainability-report_0916_mh.pdf",
+"jbs.com.br/wp-content/uploads/2026/02/jbs_sustainability_report_2023.pdf",
+"jbs.com.br/wp-content/uploads/2026/02/sustainability-in-report-jbs-2020.pdf",
+"jbs.com.br/wp-content/uploads/2026/02/sustainability-in-report-jbs-2021.pdf"
+],
+"name": "JBS",
+"newest": 2024,
+"page": "https://www.jbs.com.br/en/sustainability/content-hub/",
+"read": [
+"jbs.com.br/wp-content/uploads/2026/02/jbs-2024-sustainability-report_0916_mh.pdf",
+"jbs.com.br/wp-content/uploads/2026/02/jbs_sustainability_report_2023.pdf",
+"jbs.com.br/wp-content/uploads/2026/02/sustainability-in-report-jbs-2020.pdf",
+"jbs.com.br/wp-content/uploads/2026/02/sustainability-in-report-jbs-2021.pdf"
+],
+"refused": false
+},
+{
+"allowed": true,
+"hosts": [
+"bunge.com",
+"delivery.bunge.com",
+"www.bunge.com"
+],
+"id": "bunge",
+"known": [
+"bunge.com/sites/default/files/2021_global_sustainability_report.pdf",
+"bunge.com/sites/default/files/2022_global_sustainability_report.pdf",
+"bunge.com/sites/default/files/2023-bunge-sustainability-report.pdf",
+"delivery.bunge.com/-/media/files/2025/2025-bunge-global-sustainability-report.ashx"
+],
+"name": "Bunge",
+"newest": 2024,
+"page": "https://www.bunge.com/sustainability/policies-and-reports",
+"read": [
+"bunge.com/sites/default/files/2021_global_sustainability_report.pdf",
+"bunge.com/sites/default/files/2022_global_sustainability_report.pdf",
+"bunge.com/sites/default/files/2023-bunge-sustainability-report.pdf",
+"delivery.bunge.com/-/media/files/2025/2025-bunge-global-sustainability-report.ashx"
+],
+"refused": false
+},
+{
+"allowed": true,
+"hosts": [
+"cdn.builder.io",
+"www.ab-inbev.com"
+],
+"id": "abinbev",
+"known": [
+"ab-inbev.com/assets/pdfs/abinbev_esg_2021_final.pdf",
+"ab-inbev.com/assets/pressreleases/2023/ab inbev_2022 esg report_final.pdf",
+"ab-inbev.com/content/dam/abinbev/news-media/press-releases/2021/02/ab inbev esg report 2020 hd final.pdf",
+"cdn.builder.io/o/assets/2e5c7fb020194c1a8ee80f743d0b923e/0ed8e38b7bd34eeba062373131825813",
+"cdn.builder.io/o/assets/2e5c7fb020194c1a8ee80f743d0b923e/c45d833164dc4e0a849c890cae931f4c",
+"cdn.builder.io/o/assets/2e5c7fb020194c1a8ee80f743d0b923e/fa283055d37b49a2814094325ca5abf1"
+],
+"name": "AB InBev",
+"newest": 2025,
+"page": "https://www.ab-inbev.com/investors/annual-and-half-year-reports",
+"read": [
+"ab-inbev.com/assets/pdfs/abinbev_esg_2021_final.pdf",
+"ab-inbev.com/assets/pressreleases/2023/ab inbev_2022 esg report_final.pdf",
+"ab-inbev.com/content/dam/abinbev/news-media/press-releases/2021/02/ab inbev esg report 2020 hd final.pdf"
+],
+"refused": false
+},
+{
+"allowed": true,
+"hosts": [
+"www.tysonfoods.com"
+],
+"id": "tyson",
+"known": [
+"tysonfoods.com/content/dam/tyson-foods/tyson-foods-sustainability-report-2025.pdf",
+"tysonfoods.com/sites/default/files/2023-04/tyson_2017_sustainability_report.pdf",
+"tysonfoods.com/sites/default/files/2023-04/tyson_2019_sustainability_report.pdf",
+"tysonfoods.com/sites/default/files/2023-04/tyson_2020_sustainability_report.pdf",
+"tysonfoods.com/sites/default/files/2023-08/tyson_2022_sustainability_report-.pdf"
+],
+"name": "Tyson Foods",
+"newest": 2025,
+"page": "https://www.tysonfoods.com/sustainability",
+"read": [
+"tysonfoods.com/content/dam/tyson-foods/tyson-foods-sustainability-report-2025.pdf"
+],
+"refused": false
+},
+{
+"allowed": true,
+"hosts": [
+"investors.coca-colacompany.com",
+"www.coca-colacompany.com"
+],
+"id": "cocacola",
+"known": [
+"coca-colacompany.com/content/dam/corporate/us/en/reports/2022-business-report/coca-cola-business-and-sustainability-report-2022-highlights.pdf",
+"coca-colacompany.com/content/dam/corporate/us/en/reports/2023-environmental-update/2023-environmental-update.pdf",
+"coca-colacompany.com/content/dam/corporate/us/en/reports/2025-environmental-update/2025-environmental-update.pdf",
+"investors.coca-colacompany.com/_assets/_a0e0c3a9d9071d77ba5a7423f39c2360/cocacolacompany/db/1015/11008/file/2024+environmental+update.pdf"
+],
+"name": "Coca-Cola",
+"newest": 2025,
+"page": "https://www.coca-colacompany.com/sustainability/reports-and-data",
+"read": [
+"coca-colacompany.com/content/dam/corporate/us/en/reports/2022-business-report/coca-cola-business-and-sustainability-report-2022-highlights.pdf",
+"coca-colacompany.com/content/dam/corporate/us/en/reports/2023-environmental-update/2023-environmental-update.pdf",
+"coca-colacompany.com/content/dam/corporate/us/en/reports/2025-environmental-update/2025-environmental-update.pdf"
+],
+"refused": false
+},
+{
+"allowed": true,
+"hosts": [
+"www.mondelezinternational.com"
+],
+"id": "mondelez",
+"known": [
+"mondelezinternational.com/assets/snacking-made-right/impact-reporting/measuring-our-progress/additional-resources-1/2018_impact_progress_report.pdf",
+"mondelezinternational.com/assets/snacking-made-right/smr-report/2022/2022-mdlz-snacking-made-right-esg-report.pdf",
+"mondelezinternational.com/assets/snacking-made-right/smr-report/2023/2023-mdlz-snacking-made-right-esg-report.pdf",
+"mondelezinternational.com/assets/snacking-made-right/smr-report/2024/2024-mdlz-snacking-made-right-esg-report.pdf",
+"mondelezinternational.com/assets/snacking-made-right/smr-report/2025/2025-mdlz-snacking-made-right-report.pdf"
+],
+"name": "Mondelēz International",
+"newest": 2025,
+"page": "https://www.mondelezinternational.com/snacking-made-right/reporting-and-disclosure/reporting-archive/",
+"read": [],
+"refused": false
+},
+{
+"allowed": false,
+"hosts": [
+"downloads.ctfassets.net"
+],
+"id": "lactalis",
+"known": [
+"downloads.ctfassets.net/c4xiawjy3foe/3nwxpozqf9voijjnxae55o/4b7526d3f1447f683316fa0040d3b36e/en_lactalis-csr-2025.pdf"
+],
+"name": "Lactalis",
+"newest": 2025,
+"page": "https://www.lactalis.com/en/our-csr-commitments",
+"read": [
+"downloads.ctfassets.net/c4xiawjy3foe/3nwxpozqf9voijjnxae55o/4b7526d3f1447f683316fa0040d3b36e/en_lactalis-csr-2025.pdf"
+],
+"refused": false
+},
+{
+"allowed": false,
+"hosts": [
+"www.theheinekencompany.com"
+],
+"id": "heineken",
+"known": [
+"theheinekencompany.com/sites/heineken-corp/files/2025-02/heineken_n_v_annual_report_2024_final_20feb2025.pdf",
+"theheinekencompany.com/sites/heineken-corp/files/2026-02/2025_heineken_nv_annual_report_interactive_100226_final.pdf",
+"theheinekencompany.com/sites/heineken-corp/files/heineken-corp/investors/governance/agm/2018/heineken-nv-annual-report-2017.pdf",
+"theheinekencompany.com/sites/heineken-corp/files/heineken-corp/investors/governance/agm/2019/heineken-nv-2018-annual-report.pdf",
+"theheinekencompany.com/sites/heineken-corp/files/heineken-corp/investors/governance/agm/2020/heineken-nv-hnv-2019-annual-report.pdf",
+"theheinekencompany.com/sites/heineken-corp/files/heineken-corp/investors/governance/agm/2021/heineken-nv-annual-report-2020.pdf",
+"theheinekencompany.com/sites/heineken-corp/files/heineken-corp/investors/governance/agm/2022/heineken-nv-annual-report-2021-25-02-2022.pdf",
+"theheinekencompany.com/sites/heineken-corp/files/heineken-corp/investors/governance/agm/2023/heineken-nv-annual-report-02-2023.pdf",
+"theheinekencompany.com/sites/heineken-corp/files/heineken-corp/investors/results-reports-webcasts-presentations/2024/heineken-n-v-annual-report-2023-final-22feb24.pdf",
+"theheinekencompany.com/sites/heineken-corp/files/heineken-corp/sustainability-and-responsibility/our-progress/reporting-centre/2016/heineken-nv-2015-sustainability-report.pdf",
+"theheinekencompany.com/sites/heineken-corp/files/heineken-corp/sustainability-and-responsibility/our-progress/reporting-centre/2017/heineken-nv-2016-annual-report.pdf"
+],
+"name": "Heineken",
+"newest": 2025,
+"page": "https://www.theheinekencompany.com/sustainability-and-responsibility/our-progress/reporting-centre",
+"read": [
+"theheinekencompany.com/sites/heineken-corp/files/2025-02/heineken_n_v_annual_report_2024_final_20feb2025.pdf",
+"theheinekencompany.com/sites/heineken-corp/files/2026-02/2025_heineken_nv_annual_report_interactive_100226_final.pdf",
+"theheinekencompany.com/sites/heineken-corp/files/heineken-corp/investors/governance/agm/2018/heineken-nv-annual-report-2017.pdf",
+"theheinekencompany.com/sites/heineken-corp/files/heineken-corp/investors/governance/agm/2019/heineken-nv-2018-annual-report.pdf",
+"theheinekencompany.com/sites/heineken-corp/files/heineken-corp/investors/governance/agm/2020/heineken-nv-hnv-2019-annual-report.pdf",
+"theheinekencompany.com/sites/heineken-corp/files/heineken-corp/investors/governance/agm/2021/heineken-nv-annual-report-2020.pdf",
+"theheinekencompany.com/sites/heineken-corp/files/heineken-corp/investors/governance/agm/2022/heineken-nv-annual-report-2021-25-02-2022.pdf",
+"theheinekencompany.com/sites/heineken-corp/files/heineken-corp/investors/governance/agm/2023/heineken-nv-annual-report-02-2023.pdf",
+"theheinekencompany.com/sites/heineken-corp/files/heineken-corp/investors/results-reports-webcasts-presentations/2024/heineken-n-v-annual-report-2023-final-22feb24.pdf",
+"theheinekencompany.com/sites/heineken-corp/files/heineken-corp/sustainability-and-responsibility/our-progress/reporting-centre/2016/heineken-nv-2015-sustainability-report.pdf",
+"theheinekencompany.com/sites/heineken-corp/files/heineken-corp/sustainability-and-responsibility/our-progress/reporting-centre/2017/heineken-nv-2016-annual-report.pdf"
+],
+"refused": false
+},
+{
+"allowed": false,
+"hosts": [
+"www.danone.com"
+],
+"id": "danone",
+"known": [
+"danone.com/content/dam/corp/global/danonecom/investors/en-all-publications/2015/registrationdocuments/ddr_danone_2015_en.pdf",
+"danone.com/content/dam/corp/global/danonecom/investors/en-all-publications/2016/registrationdocuments/danone_-_ddr_2016_-_veng_for_visually_impaired_readers.pdf",
+"danone.com/content/dam/corp/global/danonecom/investors/en-all-publications/2017/registrationdocuments/danone_-_registration_document_2017.pdf",
+"danone.com/content/dam/corp/global/danonecom/investors/en-all-publications/2018/registrationdocuments/danone - registration document 2018_access.pdf",
+"danone.com/content/dam/corp/global/danonecom/investors/en-all-publications/2019/registrationdocuments/urd_2019_eng.pdf",
+"danone.com/content/dam/corp/global/danonecom/investors/en-all-publications/2020/registrationdocuments/danone_urd2020_en.pdf",
+"danone.com/content/dam/corp/global/danonecom/investors/en-all-publications/2021/registrationdocuments/danoneurd2021env2.pdf",
+"danone.com/content/dam/corp/global/danonecom/investors/en-all-publications/2022/registrationdocuments/danoneurd2022eng.pdf",
+"danone.com/content/dam/corp/global/danonecom/investors/en-all-publications/2023/registrationdocuments/urddanone2023.pdf",
+"danone.com/content/dam/corp/global/danonecom/investors/en-all-publications/2025/registrationdocuments/danoneuniversalregistrationdocument2024.pdf",
+"danone.com/content/dam/corp/global/danonecom/investors/en-all-publications/2026/registrationdocuments/urd2025.pdf"
+],
+"name": "Danone",
+"newest": 2025,
+"page": "https://www.danone.com/investors/publications-and-events/financial-and-extra-financial-reports.html",
+"read": [
+"danone.com/content/dam/corp/global/danonecom/investors/en-all-publications/2015/registrationdocuments/ddr_danone_2015_en.pdf",
+"danone.com/content/dam/corp/global/danonecom/investors/en-all-publications/2016/registrationdocuments/danone_-_ddr_2016_-_veng_for_visually_impaired_readers.pdf",
+"danone.com/content/dam/corp/global/danonecom/investors/en-all-publications/2017/registrationdocuments/danone_-_registration_document_2017.pdf",
+"danone.com/content/dam/corp/global/danonecom/investors/en-all-publications/2018/registrationdocuments/danone - registration document 2018_access.pdf",
+"danone.com/content/dam/corp/global/danonecom/investors/en-all-publications/2019/registrationdocuments/urd_2019_eng.pdf",
+"danone.com/content/dam/corp/global/danonecom/investors/en-all-publications/2020/registrationdocuments/danone_urd2020_en.pdf",
+"danone.com/content/dam/corp/global/danonecom/investors/en-all-publications/2021/registrationdocuments/danoneurd2021env2.pdf",
+"danone.com/content/dam/corp/global/danonecom/investors/en-all-publications/2022/registrationdocuments/danoneurd2022eng.pdf",
+"danone.com/content/dam/corp/global/danonecom/investors/en-all-publications/2023/registrationdocuments/urddanone2023.pdf",
+"danone.com/content/dam/corp/global/danonecom/investors/en-all-publications/2025/registrationdocuments/danoneuniversalregistrationdocument2024.pdf",
+"danone.com/content/dam/corp/global/danonecom/investors/en-all-publications/2026/registrationdocuments/urd2025.pdf"
+],
+"refused": false
+},
+{
+"allowed": true,
+"hosts": [
+"www.mbrf.com"
+],
+"id": "mbrf",
+"known": [
+"mbrf.com/wp-content/uploads/2025/10/sustainability-report-2020.pdf",
+"mbrf.com/wp-content/uploads/2025/10/sustainability-report-2021.pdf",
+"mbrf.com/wp-content/uploads/2025/10/sustainability-report-2022.pdf",
+"mbrf.com/wp-content/uploads/2025/10/sustainability-report-2024-integrated-report-executive-version.pdf",
+"mbrf.com/wp-content/uploads/2026/05/mbrf-integrated-report-2025-1.pdf"
+],
+"name": "MBRF (formerly Marfrig)",
+"newest": 2025,
+"page": "https://ri.mbrf.com/en/financial-informations/annual-reports/",
+"read": [
+"mbrf.com/wp-content/uploads/2025/10/sustainability-report-2020.pdf",
+"mbrf.com/wp-content/uploads/2025/10/sustainability-report-2021.pdf",
+"mbrf.com/wp-content/uploads/2025/10/sustainability-report-2022.pdf",
+"mbrf.com/wp-content/uploads/2025/10/sustainability-report-2024-integrated-report-executive-version.pdf",
+"mbrf.com/wp-content/uploads/2026/05/mbrf-integrated-report-2025-1.pdf"
+],
+"refused": false
+},
+{
+"allowed": true,
+"hosts": [
+"www.hkexnews.hk"
+],
+"id": "whgroup",
+"known": [
+"hkexnews.hk/listedco/listconews/sehk/2025/0415/2025041500660.pdf"
+],
+"name": "WH Group",
+"newest": 2024,
+"page": "https://www.wh-group.com/sustainability",
+"read": [
+"hkexnews.hk/listedco/listconews/sehk/2025/0415/2025041500660.pdf"
+],
+"refused": false
+},
+{
+"allowed": false,
+"hosts": [
+"www.kraftheinzcompany.com"
+],
+"id": "kraftheinz",
+"known": [
+"kraftheinzcompany.com/sustainability/pdf/khc_csr_2017_full.pdf",
+"kraftheinzcompany.com/sustainability/pdf/kraftheinz-2021-esg-report.pdf",
+"kraftheinzcompany.com/sustainability/pdf/kraftheinz-2022-esg-report.pdf",
+"kraftheinzcompany.com/sustainability/pdf/kraftheinz-2023-esg-report.pdf",
+"kraftheinzcompany.com/sustainability/pdf/kraftheinz-2025-esg-report.pdf",
+"kraftheinzcompany.com/sustainability/pdf/kraftheinz-esg-report-2020.pdf",
+"kraftheinzcompany.com/sustainability/pdf/kraftheinz_2024-esg-report.pdf"
+],
+"name": "Kraft Heinz",
+"newest": 2024,
+"page": "https://www.kraftheinzcompany.com/sustainability/verifications.html",
+"read": [
+"kraftheinzcompany.com/sustainability/pdf/khc_csr_2017_full.pdf",
+"kraftheinzcompany.com/sustainability/pdf/kraftheinz-2021-esg-report.pdf",
+"kraftheinzcompany.com/sustainability/pdf/kraftheinz-2022-esg-report.pdf",
+"kraftheinzcompany.com/sustainability/pdf/kraftheinz-2023-esg-report.pdf",
+"kraftheinzcompany.com/sustainability/pdf/kraftheinz-2025-esg-report.pdf",
+"kraftheinzcompany.com/sustainability/pdf/kraftheinz-esg-report-2020.pdf",
+"kraftheinzcompany.com/sustainability/pdf/kraftheinz_2024-esg-report.pdf"
+],
+"refused": false
+},
+{
+"allowed": true,
+"hosts": [
+"www.cocacolaep.com"
+],
+"id": "ccep",
+"known": [
+"cocacolaep.com/assets/global/investors/2025-annual-report/ccep-annual-report-and-form-20-f-2025.pdf",
+"cocacolaep.com/assets/uploads/2022-ccep-integrated-report_interactive-v3.pdf",
+"cocacolaep.com/assets/uploads/2024-ccep-annual-report_2025.03.21_interactive.pdf"
+],
+"name": "Coca-Cola Europacific Partners",
+"newest": 2025,
+"page": "https://www.cocacolaep.com/sustainability/reporting-and-disclosures/download-centre/",
+"read": [],
+"refused": false
+},
+{
+"allowed": false,
+"hosts": [
+"www.moutaichina.com"
+],
+"id": "moutai",
+"known": [
+"moutaichina.com/mtgf/attachdir/2026/04/2026041715535097198.pdf",
+"moutaichina.com/mtjt/attachdir/2025/04/2025040220450113320.pdf"
+],
+"name": "Kweichow Moutai",
+"newest": 2025,
+"page": "https://www.moutaichina.com/mtgf/shzr/shzrbg/index.html",
+"read": [
+"moutaichina.com/mtgf/attachdir/2026/04/2026041715535097198.pdf",
+"moutaichina.com/mtjt/attachdir/2025/04/2025040220450113320.pdf"
+],
+"refused": false
+},
+{
+"allowed": true,
+"hosts": [
+"www.olamgroup.com"
+],
+"id": "olam",
+"known": [
+"olamgroup.com/content/dam/olamgroup/investor-relations/ir-library/annual-reports/annual-reports-pdfs/2021/olam_annual_report_2021.pdf",
+"olamgroup.com/content/dam/olamgroup/investor-relations/ir-library/annual-reports/annual-reports-pdfs/2022/olam_annual_report_2022.pdf",
+"olamgroup.com/content/dam/olamgroup/investor-relations/ir-library/annual-reports/annual-reports-pdfs/2023/olam_annual_report_2023.pdf",
+"olamgroup.com/content/dam/olamgroup/investor-relations/ir-library/annual-reports/annual-reports-pdfs/2024/olam_annual_report_2024.pdf",
+"olamgroup.com/content/dam/olamgroup/investor-relations/ir-library/annual-reports/annual-reports-pdfs/2025/olam_annual_report_2025_strategic_report.pdf",
+"olamgroup.com/content/dam/olamgroup/investor-relations/ir-library/annual-reports/annual-reports-pdfs/2025/supplementary_sustainability_disclosures.pdf"
+],
+"name": "Olam Group",
+"newest": 2025,
+"page": "https://www.olamgroup.com/investors/annual-reports.html",
+"read": [
+"olamgroup.com/content/dam/olamgroup/investor-relations/ir-library/annual-reports/annual-reports-pdfs/2021/olam_annual_report_2021.pdf",
+"olamgroup.com/content/dam/olamgroup/investor-relations/ir-library/annual-reports/annual-reports-pdfs/2022/olam_annual_report_2022.pdf",
+"olamgroup.com/content/dam/olamgroup/investor-relations/ir-library/annual-reports/annual-reports-pdfs/2023/olam_annual_report_2023.pdf",
+"olamgroup.com/content/dam/olamgroup/investor-relations/ir-library/annual-reports/annual-reports-pdfs/2024/olam_annual_report_2024.pdf",
+"olamgroup.com/content/dam/olamgroup/investor-relations/ir-library/annual-reports/annual-reports-pdfs/2025/olam_annual_report_2025_strategic_report.pdf",
+"olamgroup.com/content/dam/olamgroup/investor-relations/ir-library/annual-reports/annual-reports-pdfs/2025/supplementary_sustainability_disclosures.pdf"
+],
+"refused": false
+},
+{
+"allowed": true,
+"hosts": [
+"d2rwhogv2mrkk6.cloudfront.net"
+],
+"id": "bimbo",
+"known": [
+"d2rwhogv2mrkk6.cloudfront.net/s3fs-public/reportes-2020/grupo-bimbo-annual-report-2019.pdf",
+"d2rwhogv2mrkk6.cloudfront.net/s3fs-public/reportes-2020/grupo-bimbo-informe-anual-2016.pdf",
+"d2rwhogv2mrkk6.cloudfront.net/s3fs-public/reportes-2020/grupo-bimbo-reporte-anual-2018.pdf",
+"d2rwhogv2mrkk6.cloudfront.net/s3fs-public/reportes-2020/informe-anual-integrado-grupo-bimbo-2017.pdf",
+"d2rwhogv2mrkk6.cloudfront.net/s3fs-public/reportes-2021/gb-annual-report-2020.pdf",
+"d2rwhogv2mrkk6.cloudfront.net/s3fs-public/reportes-2022/bimbo_ia_21en_0.pdf",
+"d2rwhogv2mrkk6.cloudfront.net/s3fs-public/reportes-2023/gb-informe anual_en_22.pdf",
+"d2rwhogv2mrkk6.cloudfront.net/s3fs-public/reportes-2024/annual report grupo bimbo 2023 - behind our actions_2.pdf",
+"d2rwhogv2mrkk6.cloudfront.net/s3fs-public/reportes-2026/grupo-bimbo-annual-report-2024-actions-that-transform.pdf",
+"d2rwhogv2mrkk6.cloudfront.net/s3fs-public/reportes-2026/ia25_gb_celebramos_eng_101226.pdf"
+],
+"name": "Grupo Bimbo",
+"newest": 2025,
+"page": "https://grupobimbo.com/en/investors/reports/annual-reports",
+"read": [],
+"refused": false
+},
+{
+"allowed": false,
+"hosts": [
+"www.ferrero.com"
+],
+"id": "ferrero",
+"known": [
+"ferrero.com/int/sites/ferrero_int/files/2023-05/ferrero_book_1307_interactive-compressed-1.pdf",
+"ferrero.com/int/sites/ferrero_int/files/2023-05/report.pdf",
+"ferrero.com/int/sites/ferrero_int/files/2023-05/report_report_2015_complete.pdf",
+"ferrero.com/int/sites/ferrero_int/files/2023-05/report_report_2016_complete.pdf",
+"ferrero.com/int/sites/ferrero_int/files/2023-05/report_report_2017_complete.pdf",
+"ferrero.com/int/sites/ferrero_int/files/2023-05/report_report_2018_complete_0.pdf",
+"ferrero.com/int/sites/ferrero_int/files/2023-10/ferrero-sr22_230621.pdf",
+"ferrero.com/int/sites/ferrero_int/files/2024-05/ferrero_csr_final_28524.pdf",
+"ferrero.com/int/sites/ferrero_int/files/2025-07/ferrero-group-2024-sustainability-report.pdf",
+"ferrero.com/int/sites/ferrero_int/files/2026-06/ferrero-sustainability-report-2025.pdf",
+"ferrero.com/int/sites/ferrero_int/files/2026-06/ferrero_sr_2019_february_2021.pdf"
+],
+"name": "Ferrero",
+"newest": 2025,
+"page": "https://www.ferrero.com/int/en/people-planet/sustainability-reporting",
+"read": [
+"ferrero.com/int/sites/ferrero_int/files/2023-05/ferrero_book_1307_interactive-compressed-1.pdf",
+"ferrero.com/int/sites/ferrero_int/files/2023-05/report.pdf",
+"ferrero.com/int/sites/ferrero_int/files/2023-05/report_report_2015_complete.pdf",
+"ferrero.com/int/sites/ferrero_int/files/2023-05/report_report_2016_complete.pdf",
+"ferrero.com/int/sites/ferrero_int/files/2023-05/report_report_2017_complete.pdf",
+"ferrero.com/int/sites/ferrero_int/files/2023-05/report_report_2018_complete_0.pdf",
+"ferrero.com/int/sites/ferrero_int/files/2023-10/ferrero-sr22_230621.pdf",
+"ferrero.com/int/sites/ferrero_int/files/2024-05/ferrero_csr_final_28524.pdf",
+"ferrero.com/int/sites/ferrero_int/files/2025-07/ferrero-group-2024-sustainability-report.pdf",
+"ferrero.com/int/sites/ferrero_int/files/2026-06/ferrero-sustainability-report-2025.pdf",
+"ferrero.com/int/sites/ferrero_int/files/2026-06/ferrero_sr_2019_february_2021.pdf"
+],
+"refused": false
+},
+{
+"allowed": true,
+"hosts": [
+"www.suntory.com"
+],
+"id": "suntory",
+"known": [
+"suntory.com/sustainability/data/report/2026/pdf/suntory_sustainability_en_2026_01.pdf",
+"suntory.com/sustainability/data/report/2026/pdf/suntory_sustainability_en_2026_02.pdf",
+"suntory.com/sustainability/data/report/pdf/suntory_csr_2019_all_en.pdf",
+"suntory.com/sustainability/data/report/pdf/suntory_en_2023.pdf"
+],
+"name": "Suntory Holdings",
+"newest": 2025,
+"page": "https://www.suntory.com/csr/data/report/",
+"read": [
+"suntory.com/sustainability/data/report/2026/pdf/suntory_sustainability_en_2026_01.pdf",
+"suntory.com/sustainability/data/report/2026/pdf/suntory_sustainability_en_2026_02.pdf",
+"suntory.com/sustainability/data/report/pdf/suntory_csr_2019_all_en.pdf",
+"suntory.com/sustainability/data/report/pdf/suntory_en_2023.pdf"
+],
+"refused": false
+},
+{
+"allowed": false,
+"hosts": [
+"assets.ctfassets.net",
+"downloads.ctfassets.net"
+],
+"id": "pg",
+"known": [
+"assets.ctfassets.net/oggad6svuzkv/3u1n8qhw6tmwwudt5koikk/c3dffd1e64bec7ed22dd8df1e31b690a/2021_citizenship_report.pdf",
+"assets.ctfassets.net/oggad6svuzkv/4kwkaus9rn99lue4ixehi1/f72ca7e6f0ba73cf02e4ac9bc77c2cfe/p_g_data___metrics_report_2026_accessible_fa5.pdf",
+"assets.ctfassets.net/oggad6svuzkv/6gxtot7sccofz2tkeycogd/74867060019f4efaf9f9d40f565cee8b/2024_citizenship_summary.pdf",
+"assets.ctfassets.net/oggad6svuzkv/6vkibcuyakyciiuomsqwi0/2f42ff92f81827c8ad0256aea0fcdb31/2015_full_sustainability_report.pdf",
+"assets.ctfassets.net/oggad6svuzkv/7iuctpi5f6jb6yfz4l2cau/dc473dc1b70ab5b9df90e9ff388a8fec/new_p_g_citizenship_report_summary_fy2025_accessible_fa7.pdf",
+"assets.ctfassets.net/oggad6svuzkv/ecevymwjjj9rcbey9qsuw/5825bda5ec5cf42c8e8991ac3a867277/2024_citizenship_data_metrics.pdf",
+"downloads.ctfassets.net/oggad6svuzkv/1lquqkmqvovk3ydqn1mnu7/20a33f81b50ff191526ca0a6902c2e50/2018_full_citizenship_report.pdf",
+"downloads.ctfassets.net/oggad6svuzkv/325tjmpxgewqogc6egskky/ac4a8f9e577c7da9acb0d5fc6c664492/2017_full_citizenship_report.pdf",
+"downloads.ctfassets.net/oggad6svuzkv/39pynw41qd5ley01d6zzyh/00103fa494ab31a40157ee0d57ef084c/citizenship_report_2019_full_updated.pdf",
+"downloads.ctfassets.net/oggad6svuzkv/4qbsvk0ikecsiowcy42oeu/95cbff4e53d0dcd6cc63a5068fea710c/2016_full_citizenship_report.pdf",
+"downloads.ctfassets.net/oggad6svuzkv/69o0qqzhdf7oybflihxz6n/867d0cffd3fc6ae7810b3869b1a226f8/2022_citizenship_report__1_.pdf",
+"downloads.ctfassets.net/oggad6svuzkv/6ezi43xptl7w5kdkhmbzfs/4b7bd457ce7b3da92118fef521e133ca/citizenship_report_2020_full_final_updated.pdf",
+"downloads.ctfassets.net/oggad6svuzkv/7pru3jq8ggspaul7fgzir/509f602424dc551f49200fda48c30d7f/p_g_2023_citizenship_report_pdf.pdf"
+],
+"name": "Procter & Gamble",
+"newest": 2025,
+"page": "https://us.pg.com/sustainability-reports/",
+"read": [
+"assets.ctfassets.net/oggad6svuzkv/3u1n8qhw6tmwwudt5koikk/c3dffd1e64bec7ed22dd8df1e31b690a/2021_citizenship_report.pdf",
+"assets.ctfassets.net/oggad6svuzkv/4kwkaus9rn99lue4ixehi1/f72ca7e6f0ba73cf02e4ac9bc77c2cfe/p_g_data___metrics_report_2026_accessible_fa5.pdf",
+"assets.ctfassets.net/oggad6svuzkv/6gxtot7sccofz2tkeycogd/74867060019f4efaf9f9d40f565cee8b/2024_citizenship_summary.pdf",
+"assets.ctfassets.net/oggad6svuzkv/6vkibcuyakyciiuomsqwi0/2f42ff92f81827c8ad0256aea0fcdb31/2015_full_sustainability_report.pdf",
+"assets.ctfassets.net/oggad6svuzkv/7iuctpi5f6jb6yfz4l2cau/dc473dc1b70ab5b9df90e9ff388a8fec/new_p_g_citizenship_report_summary_fy2025_accessible_fa7.pdf",
+"assets.ctfassets.net/oggad6svuzkv/ecevymwjjj9rcbey9qsuw/5825bda5ec5cf42c8e8991ac3a867277/2024_citizenship_data_metrics.pdf",
+"downloads.ctfassets.net/oggad6svuzkv/1lquqkmqvovk3ydqn1mnu7/20a33f81b50ff191526ca0a6902c2e50/2018_full_citizenship_report.pdf",
+"downloads.ctfassets.net/oggad6svuzkv/325tjmpxgewqogc6egskky/ac4a8f9e577c7da9acb0d5fc6c664492/2017_full_citizenship_report.pdf",
+"downloads.ctfassets.net/oggad6svuzkv/39pynw41qd5ley01d6zzyh/00103fa494ab31a40157ee0d57ef084c/citizenship_report_2019_full_updated.pdf",
+"downloads.ctfassets.net/oggad6svuzkv/4qbsvk0ikecsiowcy42oeu/95cbff4e53d0dcd6cc63a5068fea710c/2016_full_citizenship_report.pdf",
+"downloads.ctfassets.net/oggad6svuzkv/69o0qqzhdf7oybflihxz6n/867d0cffd3fc6ae7810b3869b1a226f8/2022_citizenship_report__1_.pdf",
+"downloads.ctfassets.net/oggad6svuzkv/6ezi43xptl7w5kdkhmbzfs/4b7bd457ce7b3da92118fef521e133ca/citizenship_report_2020_full_final_updated.pdf",
+"downloads.ctfassets.net/oggad6svuzkv/7pru3jq8ggspaul7fgzir/509f602424dc551f49200fda48c30d7f/p_g_2023_citizenship_report_pdf.pdf"
+],
+"refused": false
+},
+{
+"allowed": true,
+"hosts": [
+"www.unilever.com"
+],
+"id": "unilever",
+"known": [
+"unilever.com/files/196bb9f6-5fbf-4424-ab92-949db305ba4f/annual-report-and-accounts-2020.pdf",
+"unilever.com/files/92ui5egz/production/75f31d18a2219004f4afe03e37ccd2a3b383472f.pdf",
+"unilever.com/files/92ui5egz/production/b09c3510ee7cec58440d5f044f02bdefe85aa186.pdf",
+"unilever.com/files/d30d4383-ed4e-4014-9443-ebd2fcfba898/unilever-annual-report-and-accounts-2022.pdf",
+"unilever.com/files/unilever-annual-report-and-accounts-2025.pdf"
+],
+"name": "Unilever",
+"newest": 2025,
+"page": "https://www.unilever.com/sustainability/responsible-business/reporting-archive/",
+"read": [
+"unilever.com/files/196bb9f6-5fbf-4424-ab92-949db305ba4f/annual-report-and-accounts-2020.pdf",
+"unilever.com/files/92ui5egz/production/75f31d18a2219004f4afe03e37ccd2a3b383472f.pdf",
+"unilever.com/files/92ui5egz/production/b09c3510ee7cec58440d5f044f02bdefe85aa186.pdf",
+"unilever.com/files/d30d4383-ed4e-4014-9443-ebd2fcfba898/unilever-annual-report-and-accounts-2022.pdf",
+"unilever.com/files/unilever-annual-report-and-accounts-2025.pdf"
+],
+"refused": false
+},
+{
+"allowed": false,
+"hosts": [
+"www.loreal-finance.com"
+],
+"id": "loreal",
+"known": [
+"loreal-finance.com/sites/default/files/2025-03/loreal_deu_2024_uk.pdf",
+"loreal-finance.com/sites/default/files/2026-03/loreal_deu_2025_en.pdf",
+"loreal-finance.com/sites/default/files/migrate-files/loreal_2019_universal_registration_document_1.pdf",
+"loreal-finance.com/sites/default/files/migrate-files/loreal_2020_universal_registration_document_en_0.pdf",
+"loreal-finance.com/sites/default/files/migrate-files/loreal_2021_universal_registration_document_en.pdf",
+"loreal-finance.com/sites/default/files/migrate-files/loreal_2022_universal_registration_document_en.pdf",
+"loreal-finance.com/sites/default/files/migrate-files/loreal_document_enregistrement_universel_2023_en.pdf"
+],
+"name": "L'Oréal",
+"newest": 2025,
+"page": "https://www.loreal-finance.com/eng/universal-registration-document",
+"read": [
+"loreal-finance.com/sites/default/files/2025-03/loreal_deu_2024_uk.pdf",
+"loreal-finance.com/sites/default/files/2026-03/loreal_deu_2025_en.pdf",
+"loreal-finance.com/sites/default/files/migrate-files/loreal_2019_universal_registration_document_1.pdf",
+"loreal-finance.com/sites/default/files/migrate-files/loreal_2020_universal_registration_document_en_0.pdf",
+"loreal-finance.com/sites/default/files/migrate-files/loreal_2021_universal_registration_document_en.pdf",
+"loreal-finance.com/sites/default/files/migrate-files/loreal_2022_universal_registration_document_en.pdf",
+"loreal-finance.com/sites/default/files/migrate-files/loreal_document_enregistrement_universel_2023_en.pdf"
+],
+"refused": false
+},
+{
+"allowed": true,
+"hosts": [
+"www.colgatepalmolive.com"
+],
+"id": "colgate",
+"known": [
+"colgatepalmolive.com/content/dam/cp-sites-aem/corporate/corporate/common/pdf/2024-sustainability-and-social-impact-report.pdf",
+"colgatepalmolive.com/content/dam/cp-sites-aem/corporate/corporate/common/pdf/cp-2025-ssi-report.pdf",
+"colgatepalmolive.com/content/dam/cp-sites-aem/corporate/corporate/common/pdf/sustainability/colgate-palmolive-sustainability-and-social-impact-final-report-2023.pdf",
+"colgatepalmolive.com/content/dam/cp-sites-aem/corporate/corporate/reports/2016/sustainability-summary-2016.pdf",
+"colgatepalmolive.com/content/dam/cp-sites/corporate/corporate/en_us/corp/locale-assets/pdf/colgate-corporate-social-responsibility-sustainability-report-2017.pdf"
+],
+"name": "Colgate-Palmolive",
+"newest": 2025,
+"page": "https://www.colgatepalmolive.com/en-us/impact/sustainability/reports-and-downloads-archive",
+"read": [
+"colgatepalmolive.com/content/dam/cp-sites-aem/corporate/corporate/common/pdf/2024-sustainability-and-social-impact-report.pdf",
+"colgatepalmolive.com/content/dam/cp-sites-aem/corporate/corporate/common/pdf/cp-2025-ssi-report.pdf",
+"colgatepalmolive.com/content/dam/cp-sites-aem/corporate/corporate/common/pdf/sustainability/colgate-palmolive-sustainability-and-social-impact-final-report-2023.pdf",
+"colgatepalmolive.com/content/dam/cp-sites-aem/corporate/corporate/reports/2016/sustainability-summary-2016.pdf",
+"colgatepalmolive.com/content/dam/cp-sites/corporate/corporate/en_us/corp/locale-assets/pdf/colgate-corporate-social-responsibility-sustainability-report-2017.pdf"
+],
+"refused": false
+},
+{
+"allowed": false,
+"hosts": [
+"eu-assets.contentstack.com"
+],
+"id": "reckitt",
+"known": [
+"eu-assets.contentstack.com/v3/assets/blt93c8bc7a598af9f0/blt08d538edad38df4d/69b352a0d63aed05475f94a1/reckitt_sustainability-report_2023_(1).pdf",
+"eu-assets.contentstack.com/v3/assets/blt93c8bc7a598af9f0/blt270e1a8d276cc561/69f455151d1c511b0eec27ca/reckitt_sustainability_report_2025_1.pdf",
+"eu-assets.contentstack.com/v3/assets/blt93c8bc7a598af9f0/blt749342e71b2391db/68792f6563f5b62a01f4d919/sustainability-insights-2022.pdf",
+"eu-assets.contentstack.com/v3/assets/blt93c8bc7a598af9f0/blta4c91575545d7969/69b22f823d72ec2a8f176fd4/reckitt-sustainability-insights-2021.pdf",
+"eu-assets.contentstack.com/v3/assets/blt93c8bc7a598af9f0/bltbebbb6e3f17de88e/69c6a698c82dc1ec6581285b/reckitt_sustainability-report-2024-1.pdf",
+"eu-assets.contentstack.com/v3/assets/blt93c8bc7a598af9f0/bltf2d6ddf053e033f1/697a32303a78c27600c008bd/sustainability-insights-2020.pdf"
+],
+"name": "Reckitt",
+"newest": 2025,
+"page": "https://www.reckitt.com/our-impact/reporting-hub/",
+"read": [
+"eu-assets.contentstack.com/v3/assets/blt93c8bc7a598af9f0/blt08d538edad38df4d/69b352a0d63aed05475f94a1/reckitt_sustainability-report_2023_(1).pdf",
+"eu-assets.contentstack.com/v3/assets/blt93c8bc7a598af9f0/blt270e1a8d276cc561/69f455151d1c511b0eec27ca/reckitt_sustainability_report_2025_1.pdf",
+"eu-assets.contentstack.com/v3/assets/blt93c8bc7a598af9f0/blt749342e71b2391db/68792f6563f5b62a01f4d919/sustainability-insights-2022.pdf",
+"eu-assets.contentstack.com/v3/assets/blt93c8bc7a598af9f0/blta4c91575545d7969/69b22f823d72ec2a8f176fd4/reckitt-sustainability-insights-2021.pdf",
+"eu-assets.contentstack.com/v3/assets/blt93c8bc7a598af9f0/bltbebbb6e3f17de88e/69c6a698c82dc1ec6581285b/reckitt_sustainability-report-2024-1.pdf",
+"eu-assets.contentstack.com/v3/assets/blt93c8bc7a598af9f0/bltf2d6ddf053e033f1/697a32303a78c27600c008bd/sustainability-insights-2020.pdf"
+],
+"refused": false
+},
+{
+"allowed": true,
+"hosts": [
+"www.kimberly-clark.com"
+],
+"id": "kimberlyclark",
+"known": [
+"kimberly-clark.com/-/media/feature/kcc/corporate/pdf/key-download-pdf/kmb-2025-sustainability-report_final.pdf",
+"kimberly-clark.com/-/media/kimberly/pdf/key-download-pdf/k c2018globalsustainabilityreportnew.pdf",
+"kimberly-clark.com/-/media/kimberly/pdf/key-download-pdf/kmb2024sustainabilityreport_narrative.pdf"
+],
+"name": "Kimberly-Clark",
+"newest": 2025,
+"page": "https://www.kimberly-clark.com/en-us/esg/reporting",
+"read": [
+"kimberly-clark.com/-/media/feature/kcc/corporate/pdf/key-download-pdf/kmb-2025-sustainability-report_final.pdf",
+"kimberly-clark.com/-/media/kimberly/pdf/key-download-pdf/k c2018globalsustainabilityreportnew.pdf",
+"kimberly-clark.com/-/media/kimberly/pdf/key-download-pdf/kmb2024sustainabilityreport_narrative.pdf"
+],
+"refused": false
+},
+{
+"allowed": false,
+"hosts": [
+"media.elcompanies.com"
+],
+"id": "esteelauder",
+"known": [
+"media.elcompanies.com/files/e/estee-lauder-companies/global/our-commitments/2023-si-s-report/sis-report-2023.pdf",
+"media.elcompanies.com/files/e/estee-lauder-companies/global/our-impact/si-s24/sis-2024.pdf",
+"media.elcompanies.com/files/e/estee-lauder-companies/global/our-impact/si-s25/sis-2025.pdf",
+"media.elcompanies.com/files/e/estee-lauder-companies/global/our-impact/si-s26/sis-2026.pdf"
+],
+"name": "Estée Lauder",
+"newest": 2026,
+"page": "https://www.elcompanies.com/en/news-and-media/media-resources/resources-and-reports",
+"read": [
+"media.elcompanies.com/files/e/estee-lauder-companies/global/our-commitments/2023-si-s-report/sis-report-2023.pdf",
+"media.elcompanies.com/files/e/estee-lauder-companies/global/our-impact/si-s24/sis-2024.pdf",
+"media.elcompanies.com/files/e/estee-lauder-companies/global/our-impact/si-s25/sis-2025.pdf",
+"media.elcompanies.com/files/e/estee-lauder-companies/global/our-impact/si-s26/sis-2026.pdf"
+],
+"refused": false
+},
+{
+"allowed": true,
+"hosts": [
+"assets.www.essity.com",
+"www.essity.com"
+],
+"id": "essity",
+"known": [
+"assets.www.essity.com/essity/annual-report-2025-digital-pdf.pdf",
+"assets.www.essity.com/essity/essity-annual-and-sustainability-report-2020.pdf",
+"essity.com/images/essity-annual-and-sustainability-report-2019_tcm921-232899.pdf",
+"essity.com/images/essity_annual and sustainability report 2021_tcm921-232880.pdf"
+],
+"name": "Essity",
+"newest": 2025,
+"page": "https://www.essity.com/investors/reports/",
+"read": [
+"assets.www.essity.com/essity/annual-report-2025-digital-pdf.pdf",
+"assets.www.essity.com/essity/essity-annual-and-sustainability-report-2020.pdf",
+"essity.com/images/essity-annual-and-sustainability-report-2019_tcm921-232899.pdf",
+"essity.com/images/essity_annual and sustainability report 2021_tcm921-232880.pdf"
+],
+"refused": false
+},
+{
+"allowed": false,
+"hosts": [
+"www.kao.com"
+],
+"id": "kao",
+"known": [
+"kao.com/content/dam/sites/kao/www-kao-com/global/en/sustainability/pdf/sus-db-2020-e-all.pdf",
+"kao.com/content/dam/sites/kao/www-kao-com/global/en/sustainability/pdf/sus-db-2021-e-all.pdf",
+"kao.com/content/dam/sites/kao/www-kao-com/global/en/sustainability/pdf/sustainability2015_e_all.pdf",
+"kao.com/content/dam/sites/kao/www-kao-com/global/en/sustainability/pdf/sustainability2016_e_all.pdf",
+"kao.com/content/dam/sites/kao/www-kao-com/global/en/sustainability/pdf/sustainability2017-e-all.pdf",
+"kao.com/content/dam/sites/kao/www-kao-com/global/en/sustainability/pdf/sustainability2018-e-all.pdf",
+"kao.com/content/dam/sites/kao/www-kao-com/global/en/sustainability/pdf/sustainability2019-e-all.pdf",
+"kao.com/content/dam/sites/kao/www-kao-com/global/en/sustainability/pdf/sustainability2022-e-all.pdf",
+"kao.com/content/dam/sites/kao/www-kao-com/global/en/sustainability/pdf/sustainability2023-e-all.pdf",
+"kao.com/content/dam/sites/kao/www-kao-com/global/en/sustainability/pdf/sustainability2024-e-all.pdf",
+"kao.com/content/dam/sites/kao/www-kao-com/global/en/sustainability/pdf/sustainability2025-e-all.pdf"
+],
+"name": "Kao",
+"newest": 2024,
+"page": "https://www.kao.com/global/en/sustainability/pdf/sustainability-report/backnumber/",
+"read": [
+"kao.com/content/dam/sites/kao/www-kao-com/global/en/sustainability/pdf/sus-db-2020-e-all.pdf",
+"kao.com/content/dam/sites/kao/www-kao-com/global/en/sustainability/pdf/sus-db-2021-e-all.pdf",
+"kao.com/content/dam/sites/kao/www-kao-com/global/en/sustainability/pdf/sustainability2015_e_all.pdf",
+"kao.com/content/dam/sites/kao/www-kao-com/global/en/sustainability/pdf/sustainability2016_e_all.pdf",
+"kao.com/content/dam/sites/kao/www-kao-com/global/en/sustainability/pdf/sustainability2017-e-all.pdf",
+"kao.com/content/dam/sites/kao/www-kao-com/global/en/sustainability/pdf/sustainability2018-e-all.pdf",
+"kao.com/content/dam/sites/kao/www-kao-com/global/en/sustainability/pdf/sustainability2019-e-all.pdf",
+"kao.com/content/dam/sites/kao/www-kao-com/global/en/sustainability/pdf/sustainability2022-e-all.pdf",
+"kao.com/content/dam/sites/kao/www-kao-com/global/en/sustainability/pdf/sustainability2023-e-all.pdf",
+"kao.com/content/dam/sites/kao/www-kao-com/global/en/sustainability/pdf/sustainability2024-e-all.pdf",
+"kao.com/content/dam/sites/kao/www-kao-com/global/en/sustainability/pdf/sustainability2025-e-all.pdf"
+],
+"refused": false
+},
+{
+"allowed": false,
+"hosts": [
+"reports.beiersdorf.com",
+"www.beiersdorf.com"
+],
+"id": "beiersdorf",
+"known": [
+"beiersdorf.com/~/media/beiersdorf/sustainability/reporting/downloads/non-financial-statement-beiersdorf-ar23.pdf",
+"beiersdorf.com/~/media/beiersdorf/sustainability/reporting/sustainability-review/2016/beiersdorf-sustainability-review-2016.pdf",
+"beiersdorf.com/~/media/beiersdorf/sustainability/reporting/sustainability-review/2017/sustainability-report-2017-updated-documents/beiersdorf_sustainability-review-2017-en.pdf",
+"beiersdorf.com/~/media/beiersdorf/sustainability/reporting/sustainability-review/2018/beiersdorf-sustainability-review-en-2018.pdf",
+"beiersdorf.com/~/media/beiersdorf/sustainability/reporting/sustainability-review/2019/beiersdorf-sustainability-review-2019.pdf",
+"beiersdorf.com/~/media/beiersdorf/sustainability/reporting/sustainability-review/2021/beiersdorf-care-beyond-skin-creating-a-sustainable-tomorrow-2020-en.pdf",
+"beiersdorf.com/~/media/beiersdorf/sustainability/reporting/sustainability-review/2022/beiersdorf-sustainability-highlight-report-en-2021.pdf",
+"beiersdorf.com/~/media/beiersdorf/sustainability/reporting/sustainability-review/2023/beiersdorf-sustainability-report-en-2022-final.pdf",
+"reports.beiersdorf.com/annual-report/2024/_assets/downloads/entire-beiersdorf-ar24.pdf",
+"reports.beiersdorf.com/annual-report/2025/_assets/downloads/nfs-non-financial-statement-beiersdorf-ar25.pdf"
+],
+"name": "Beiersdorf",
+"newest": 2025,
+"page": "https://www.beiersdorf.com/sustainability/reporting/downloads",
+"read": [
+"beiersdorf.com/~/media/beiersdorf/sustainability/reporting/downloads/non-financial-statement-beiersdorf-ar23.pdf",
+"beiersdorf.com/~/media/beiersdorf/sustainability/reporting/sustainability-review/2016/beiersdorf-sustainability-review-2016.pdf",
+"beiersdorf.com/~/media/beiersdorf/sustainability/reporting/sustainability-review/2017/sustainability-report-2017-updated-documents/beiersdorf_sustainability-review-2017-en.pdf",
+"beiersdorf.com/~/media/beiersdorf/sustainability/reporting/sustainability-review/2018/beiersdorf-sustainability-review-en-2018.pdf",
+"beiersdorf.com/~/media/beiersdorf/sustainability/reporting/sustainability-review/2019/beiersdorf-sustainability-review-2019.pdf",
+"beiersdorf.com/~/media/beiersdorf/sustainability/reporting/sustainability-review/2021/beiersdorf-care-beyond-skin-creating-a-sustainable-tomorrow-2020-en.pdf",
+"beiersdorf.com/~/media/beiersdorf/sustainability/reporting/sustainability-review/2022/beiersdorf-sustainability-highlight-report-en-2021.pdf",
+"beiersdorf.com/~/media/beiersdorf/sustainability/reporting/sustainability-review/2023/beiersdorf-sustainability-report-en-2022-final.pdf",
+"reports.beiersdorf.com/annual-report/2024/_assets/downloads/entire-beiersdorf-ar24.pdf",
+"reports.beiersdorf.com/annual-report/2025/_assets/downloads/nfs-non-financial-statement-beiersdorf-ar25.pdf"
+],
+"refused": false
+},
+{
+"allowed": false,
+"hosts": [
+"storage.googleapis.com",
+"www.cmpc.com"
+],
+"id": "cmpc",
+"known": [
+"cmpc.com/assets/uploads/2023/06/reporte_integrado_2016_eng.pdf",
+"cmpc.com/assets/uploads/2023/06/reporte_integrado_2017_eng.pdf",
+"cmpc.com/assets/uploads/2023/06/reporte_integrado_2018_eng.pdf",
+"cmpc.com/assets/uploads/2023/06/reporte_integrado_2019_eng.pdf",
+"cmpc.com/assets/uploads/2023/06/reporte_integrado_2020_eng.pdf",
+"cmpc.com/assets/uploads/2023/06/reporte_integrado_2021_eng.pdf",
+"cmpc.com/assets/uploads/2023/07/annual-report-2015-cmpc.pdf",
+"cmpc.com/assets/uploads/2023/08/reporte-integrado-cmpc-2022-ingles.pdf",
+"cmpc.com/pdf/cmpc-2024-integrated-report.pdf",
+"cmpc.com/pdf/reporte-integrado-cmpc-2023-ingles.pdf",
+"storage.googleapis.com/assets-wordpress-cmpc/assets/uploads/pdf/reportes/2026/06/30/reportes/2025 sustainability report_cmpc.pdf"
+],
+"name": "CMPC",
+"newest": 2025,
+"page": "https://www.cmpc.com/en/certifications/",
+"read": [
+"cmpc.com/assets/uploads/2023/06/reporte_integrado_2016_eng.pdf",
+"cmpc.com/assets/uploads/2023/06/reporte_integrado_2017_eng.pdf",
+"cmpc.com/assets/uploads/2023/06/reporte_integrado_2018_eng.pdf",
+"cmpc.com/assets/uploads/2023/06/reporte_integrado_2019_eng.pdf",
+"cmpc.com/assets/uploads/2023/06/reporte_integrado_2020_eng.pdf",
+"cmpc.com/assets/uploads/2023/06/reporte_integrado_2021_eng.pdf",
+"cmpc.com/assets/uploads/2023/07/annual-report-2015-cmpc.pdf",
+"cmpc.com/assets/uploads/2023/08/reporte-integrado-cmpc-2022-ingles.pdf",
+"cmpc.com/pdf/cmpc-2024-integrated-report.pdf",
+"cmpc.com/pdf/reporte-integrado-cmpc-2023-ingles.pdf",
+"storage.googleapis.com/assets-wordpress-cmpc/assets/uploads/pdf/reportes/2026/06/30/reportes/2025 sustainability report_cmpc.pdf"
+],
+"refused": false
+},
+{
+"allowed": true,
+"hosts": [
+"www.thecloroxcompany.com"
+],
+"id": "clorox",
+"known": [
+"thecloroxcompany.com/wp-content/uploads/2026/09/sustainability-archive-operations.pdf",
+"thecloroxcompany.com/wp-content/uploads/2026/09/sustainability-archive-products-and-packaging.pdf",
+"thecloroxcompany.com/wp-content/uploads/2026/10/fy26-clorox-sustainability-performance-data_v3_2026.10.06.pdf",
+"thecloroxcompany.com/wp-content/uploads/2026/10/the-clorox-company-fy26-sasb-report_v2_2026.10.06.pdf"
+],
+"name": "Clorox",
+"newest": 2026,
+"page": "https://investors.thecloroxcompany.com/financial-reporting/annual-reports/default.aspx",
+"read": [
+"thecloroxcompany.com/wp-content/uploads/2026/09/sustainability-archive-operations.pdf",
+"thecloroxcompany.com/wp-content/uploads/2026/09/sustainability-archive-products-and-packaging.pdf",
+"thecloroxcompany.com/wp-content/uploads/2026/10/fy26-clorox-sustainability-performance-data_v3_2026.10.06.pdf",
+"thecloroxcompany.com/wp-content/uploads/2026/10/the-clorox-company-fy26-sasb-report_v2_2026.10.06.pdf"
+],
+"refused": false
+},
+{
+"allowed": false,
+"hosts": [
+"corp.shiseido.com"
+],
+"id": "shiseido",
+"known": [
+"corp.shiseido.com/en/sustainability/pdf/2019.pdf",
+"corp.shiseido.com/en/sustainability/pdf/2020.pdf",
+"corp.shiseido.com/en/sustainability/pdf/report/sustainability-report-en_2025.pdf",
+"corp.shiseido.com/sustainabilityreport/en/2022/pdf/sustainability-report-en.pdf",
+"corp.shiseido.com/sustainabilityreport/en/2023/pdf/sustainability-report-en.pdf",
+"corp.shiseido.com/sustainabilityreport/en/2024/pdf/sustainability-report-en.pdf"
+],
+"name": "Shiseido",
+"newest": 2025,
+"page": "https://corp.shiseido.com/en/sustainability/report/",
+"read": [
+"corp.shiseido.com/en/sustainability/pdf/2019.pdf",
+"corp.shiseido.com/en/sustainability/pdf/2020.pdf",
+"corp.shiseido.com/en/sustainability/pdf/report/sustainability-report-en_2025.pdf",
+"corp.shiseido.com/sustainabilityreport/en/2022/pdf/sustainability-report-en.pdf",
+"corp.shiseido.com/sustainabilityreport/en/2023/pdf/sustainability-report-en.pdf",
+"corp.shiseido.com/sustainabilityreport/en/2024/pdf/sustainability-report-en.pdf"
+],
+"refused": false
+},
+{
+"allowed": false,
+"hosts": [
+"www.unicharm.co.jp"
+],
+"id": "unicharm",
+"known": [
+"unicharm.co.jp/content/dam/sites/www_unicharm_co_jp/pdf/csr-eco/report/en-uccsr2018_all.pdf",
+"unicharm.co.jp/content/dam/sites/www_unicharm_co_jp/pdf/csr-eco/report/en-uccsr2019_all.pdf",
+"unicharm.co.jp/content/dam/sites/www_unicharm_co_jp/pdf/csr-eco/report/en-ucsus2020_all.pdf",
+"unicharm.co.jp/content/dam/sites/www_unicharm_co_jp/pdf/csr-eco/report/en-ucsus2021_all.pdf",
+"unicharm.co.jp/content/dam/sites/www_unicharm_co_jp/pdf/csr-eco/report/en-ucsus2022_all.pdf",
+"unicharm.co.jp/content/dam/sites/www_unicharm_co_jp/pdf/csr-eco/report/en-ucsus2023_all.pdf",
+"unicharm.co.jp/content/dam/sites/www_unicharm_co_jp/pdf/csr-eco/report/en-ucsus2024.pdf",
+"unicharm.co.jp/content/dam/sites/www_unicharm_co_jp/pdf/csr-eco/report/en_ucsus2025.pdf",
+"unicharm.co.jp/content/dam/sites/www_unicharm_co_jp/pdf/csr-eco/report/en_ucsus2026.pdf"
+],
+"name": "Unicharm",
+"newest": 2025,
+"page": "https://www.unicharm.co.jp/en/csr-eco/report.html",
+"read": [
+"unicharm.co.jp/content/dam/sites/www_unicharm_co_jp/pdf/csr-eco/report/en-uccsr2018_all.pdf",
+"unicharm.co.jp/content/dam/sites/www_unicharm_co_jp/pdf/csr-eco/report/en-uccsr2019_all.pdf",
+"unicharm.co.jp/content/dam/sites/www_unicharm_co_jp/pdf/csr-eco/report/en-ucsus2020_all.pdf",
+"unicharm.co.jp/content/dam/sites/www_unicharm_co_jp/pdf/csr-eco/report/en-ucsus2021_all.pdf",
+"unicharm.co.jp/content/dam/sites/www_unicharm_co_jp/pdf/csr-eco/report/en-ucsus2022_all.pdf",
+"unicharm.co.jp/content/dam/sites/www_unicharm_co_jp/pdf/csr-eco/report/en-ucsus2023_all.pdf",
+"unicharm.co.jp/content/dam/sites/www_unicharm_co_jp/pdf/csr-eco/report/en-ucsus2024.pdf",
+"unicharm.co.jp/content/dam/sites/www_unicharm_co_jp/pdf/csr-eco/report/en_ucsus2025.pdf",
+"unicharm.co.jp/content/dam/sites/www_unicharm_co_jp/pdf/csr-eco/report/en_ucsus2026.pdf"
+],
+"refused": false
+},
+{
+"allowed": true,
+"hosts": [
+"churchdwight.com"
+],
+"id": "churchdwight",
+"known": [
+"churchdwight.com/pdf/sustainability/2021-sustainability-report.pdf",
+"churchdwight.com/pdf/sustainability/2024-sustainability-report.pdf",
+"churchdwight.com/pdf/sustainability/2025-sustainability-report.pdf"
+],
+"name": "Church & Dwight",
+"newest": 2025,
+"page": "https://churchdwight.com/responsibility/",
+"read": [
+"churchdwight.com/pdf/sustainability/2024-sustainability-report.pdf",
+"churchdwight.com/pdf/sustainability/2025-sustainability-report.pdf"
+],
+"refused": false
+},
+{
+"allowed": false,
+"hosts": [
+"assets.contentstack.io"
+],
+"id": "coty",
+"known": [
+"assets.contentstack.io/v3/assets/blted39bd312054daca/blt1198a452dabf2119/6ad772b42e8109583d1bf9e4/coty-fy26-sustainabilityreport-10.pdf",
+"assets.contentstack.io/v3/assets/blted39bd312054daca/blt3269745eaf0dd603/69033481529fa01bd65b7d53/coty-fy25-sustainabilityreport-final.pdf",
+"assets.contentstack.io/v3/assets/blted39bd312054daca/bltc622bc84329b3da7/coty-fy24-sustainability-report-executive-summary.pdf",
+"assets.contentstack.io/v3/assets/blted39bd312054daca/bltc780e8345e65c4dd/62a9bbc6e75cbf5ab6769eb2/coty_sustainability_report_2021.pdf"
+],
+"name": "Coty",
+"newest": 2026,
+"page": "https://www.coty.com/sustainability/policies-reports",
+"read": [
+"assets.contentstack.io/v3/assets/blted39bd312054daca/blt1198a452dabf2119/6ad772b42e8109583d1bf9e4/coty-fy26-sustainabilityreport-10.pdf",
+"assets.contentstack.io/v3/assets/blted39bd312054daca/blt3269745eaf0dd603/69033481529fa01bd65b7d53/coty-fy25-sustainabilityreport-final.pdf",
+"assets.contentstack.io/v3/assets/blted39bd312054daca/bltc622bc84329b3da7/coty-fy24-sustainability-report-executive-summary.pdf",
+"assets.contentstack.io/v3/assets/blted39bd312054daca/bltc780e8345e65c4dd/62a9bbc6e75cbf5ab6769eb2/coty_sustainability_report_2021.pdf"
+],
+"refused": false
+},
+{
+"allowed": false,
+"hosts": [
+"uploads.puig.com"
+],
+"id": "puig",
+"known": [
+"uploads.puig.com/uploads/puig_2021_annual_report_eng_61c5bf483f.pdf",
+"uploads.puig.com/uploads/puig_annual_report_eng_e9bce17102.pdf",
+"uploads.puig.com/uploads/puig_brands_consolidated_non_financial_information_statement_2025_eng_45b3bbd709.pdf",
+"uploads.puig.com/uploads/puig_esg_agenda_2030_main_highlights_2022_eng_2531405590.pdf"
+],
+"name": "Puig",
+"newest": 2025,
+"page": "https://www.puig.com/en/policies-reports/",
+"read": [
+"uploads.puig.com/uploads/puig_2021_annual_report_eng_61c5bf483f.pdf",
+"uploads.puig.com/uploads/puig_annual_report_eng_e9bce17102.pdf",
+"uploads.puig.com/uploads/puig_brands_consolidated_non_financial_information_statement_2025_eng_45b3bbd709.pdf",
+"uploads.puig.com/uploads/puig_esg_agenda_2030_main_highlights_2022_eng_2531405590.pdf"
+],
+"refused": false
+},
+{
+"allowed": false,
+"hosts": [
+"www.sofidel.com"
+],
+"id": "sofidel",
+"known": [
+"sofidel.com/wp-content/uploads/2026/01/2019_integrated_report_sofidel_group.pdf",
+"sofidel.com/wp-content/uploads/2026/01/2020_integrated_report_sofidel_en.pdf",
+"sofidel.com/wp-content/uploads/2026/01/bilancio_sofidel_2017_eng.pdf",
+"sofidel.com/wp-content/uploads/2026/01/integrated_report_2022_sofidel_en.pdf",
+"sofidel.com/wp-content/uploads/2026/01/integrated_report_sofidel_2018_eng.pdf",
+"sofidel.com/wp-content/uploads/2026/01/integrated_report_sofidel_group_2015_en.pdf",
+"sofidel.com/wp-content/uploads/2026/01/integrated_report_sofidel_group_2016_en.pdf",
+"sofidel.com/wp-content/uploads/2026/01/report_sofidel2021_eng_def_low.pdf",
+"sofidel.com/wp-content/uploads/2026/01/sofidel_report_integrato_2023_inglese_web_vecchio-logo.pdf",
+"sofidel.com/wp-content/uploads/2026/07/integrated_report_2024_sofidel_en.pdf",
+"sofidel.com/wp-content/uploads/2026/07/sofidel_excerpt_integrated-annual-report-2025.pdf"
+],
+"name": "Sofidel",
+"newest": 2025,
+"page": "https://www.sofidel.com/en/commitment/reporting/",
+"read": [
+"sofidel.com/wp-content/uploads/2026/01/2019_integrated_report_sofidel_group.pdf",
+"sofidel.com/wp-content/uploads/2026/01/2020_integrated_report_sofidel_en.pdf",
+"sofidel.com/wp-content/uploads/2026/01/bilancio_sofidel_2017_eng.pdf",
+"sofidel.com/wp-content/uploads/2026/01/integrated_report_2022_sofidel_en.pdf",
+"sofidel.com/wp-content/uploads/2026/01/integrated_report_sofidel_2018_eng.pdf",
+"sofidel.com/wp-content/uploads/2026/01/integrated_report_sofidel_group_2015_en.pdf",
+"sofidel.com/wp-content/uploads/2026/01/integrated_report_sofidel_group_2016_en.pdf",
+"sofidel.com/wp-content/uploads/2026/01/report_sofidel2021_eng_def_low.pdf",
+"sofidel.com/wp-content/uploads/2026/01/sofidel_report_integrato_2023_inglese_web_vecchio-logo.pdf",
+"sofidel.com/wp-content/uploads/2026/07/integrated_report_2024_sofidel_en.pdf",
+"sofidel.com/wp-content/uploads/2026/07/sofidel_excerpt_integrated-annual-report-2025.pdf"
+],
+"refused": false
+},
+{
+"allowed": true,
+"hosts": [
+"www.lghnh.com"
+],
+"id": "lghh",
+"known": [
+"lghnh.com/file/2019_lg_h&h_csr_en_low.pdf",
+"lghnh.com/file/21_lghh_esg_report_sr_eng_fin.pdf",
+"lghnh.com/file/25_lghh_esg_factbook_eng.pdf"
+],
+"name": "LG H&H",
+"newest": 2025,
+"page": "https://www.lghnh.com/global/manage/download.jsp",
+"read": [],
+"refused": false
+},
+{
+"allowed": true,
+"hosts": [
+"api.mziq.com"
+],
+"id": "natura",
+"known": [
+"api.mziq.com/mzfilemanager/v2/d/67c3b7d4-64ea-4c2f-b380-6596a2ac2fbf/f23fdc83-caac-c047-6074-595a69d5549a",
+"api.mziq.com/mzfilemanager/v2/d/9e61d5ff-4641-4ec3-97a5-3595f938bb75/18ac3a48-dbb8-87fc-fe4a-dc8ac9132e6a",
+"api.mziq.com/mzfilemanager/v2/d/9e61d5ff-4641-4ec3-97a5-3595f938bb75/eee4e13c-b17a-deed-0d64-66bac007ecae"
+],
+"name": "Natura",
+"newest": 2022,
+"page": "https://ri.natura.com.br/en/sustainability/annual-reports/",
+"read": [
+"api.mziq.com/mzfilemanager/v2/d/67c3b7d4-64ea-4c2f-b380-6596a2ac2fbf/f23fdc83-caac-c047-6074-595a69d5549a",
+"api.mziq.com/mzfilemanager/v2/d/9e61d5ff-4641-4ec3-97a5-3595f938bb75/18ac3a48-dbb8-87fc-fe4a-dc8ac9132e6a",
+"api.mziq.com/mzfilemanager/v2/d/9e61d5ff-4641-4ec3-97a5-3595f938bb75/eee4e13c-b17a-deed-0d64-66bac007ecae"
+],
+"refused": false
+},
+{
+"allowed": false,
+"hosts": [
+"sustainability.aboutamazon.com"
+],
+"id": "amazon",
+"known": [
+"sustainability.aboutamazon.com/2018-sustainability-report.pdf",
+"sustainability.aboutamazon.com/2019-sustainability-report.pdf",
+"sustainability.aboutamazon.com/2020-sustainability-report.pdf",
+"sustainability.aboutamazon.com/2021-sustainability-report.pdf",
+"sustainability.aboutamazon.com/2023-sustainability-report.pdf",
+"sustainability.aboutamazon.com/2025-amazon-sustainability-report.pdf",
+"sustainability.aboutamazon.com/content/dam/sustainability-marketing-site/pdfs/reports-docs/2022-sustainability-report.pdf",
+"sustainability.aboutamazon.com/content/dam/sustainability-marketing-site/pdfs/reports-docs/2024-amazon-sustainability-report.pdf"
+],
+"name": "Amazon",
+"newest": 2025,
+"page": "https://sustainability.aboutamazon.com/reporting",
+"read": [
+"sustainability.aboutamazon.com/2018-sustainability-report.pdf",
+"sustainability.aboutamazon.com/2019-sustainability-report.pdf",
+"sustainability.aboutamazon.com/2020-sustainability-report.pdf",
+"sustainability.aboutamazon.com/2021-sustainability-report.pdf",
+"sustainability.aboutamazon.com/2023-sustainability-report.pdf",
+"sustainability.aboutamazon.com/2025-amazon-sustainability-report.pdf",
+"sustainability.aboutamazon.com/content/dam/sustainability-marketing-site/pdfs/reports-docs/2022-sustainability-report.pdf",
+"sustainability.aboutamazon.com/content/dam/sustainability-marketing-site/pdfs/reports-docs/2024-amazon-sustainability-report.pdf"
+],
+"refused": false
+},
+{
+"allowed": false,
+"hosts": [
+"corporate.walmart.com"
+],
+"id": "walmart",
+"known": [
+"corporate.walmart.com/content/dam/corporate/documents/esgreport/2025/fy2025-walmart-esg-report.pdf",
+"corporate.walmart.com/content/dam/corporate/documents/esgreport/2026/fy2026-walmart-esg-report.pdf",
+"corporate.walmart.com/content/dam/corporate/documents/purpose/environmental-social-and-governance-report-archive/fy2023-walmart-esg-highlights.pdf",
+"corporate.walmart.com/content/dam/corporate/documents/purpose/environmental-social-and-governance-report-archive/fy2024-esg-report.pdf",
+"corporate.walmart.com/content/dam/corporate/documents/purpose/environmental-social-and-governance-report-archive/walmart-2021-esg-annual-summary.pdf",
+"corporate.walmart.com/content/dam/corporate/documents/purpose/environmental-social-and-governance-report-archive/walmart-fy2022-esg-summary.pdf"
+],
+"name": "Walmart",
+"newest": 2026,
+"page": "https://corporate.walmart.com/purpose/esgreport",
+"read": [
+"corporate.walmart.com/content/dam/corporate/documents/esgreport/2025/fy2025-walmart-esg-report.pdf",
+"corporate.walmart.com/content/dam/corporate/documents/esgreport/2026/fy2026-walmart-esg-report.pdf",
+"corporate.walmart.com/content/dam/corporate/documents/purpose/environmental-social-and-governance-report-archive/fy2023-walmart-esg-highlights.pdf",
+"corporate.walmart.com/content/dam/corporate/documents/purpose/environmental-social-and-governance-report-archive/fy2024-esg-report.pdf",
+"corporate.walmart.com/content/dam/corporate/documents/purpose/environmental-social-and-governance-report-archive/walmart-2021-esg-annual-summary.pdf",
+"corporate.walmart.com/content/dam/corporate/documents/purpose/environmental-social-and-governance-report-archive/walmart-fy2022-esg-summary.pdf"
+],
+"refused": false
+},
+{
+"allowed": false,
+"hosts": [
+"gdx-assets.costco.com"
+],
+"id": "costco",
+"known": [
+"gdx-assets.costco.com/adobe/assets/urn:aaid:aem:6df027a5-f17a-463d-83d7-221313ee3a8d/original/as/costco-sustainability-report-2025.pdf",
+"gdx-assets.costco.com/adobe/assets/urn:aaid:aem:f80a9750-63ea-4fe5-a59e-a3649253ad78/original/as/costco-sustainability-commitment-2021"
+],
+"name": "Costco",
+"newest": 2025,
+"page": "https://www.costco.com/sustainability-resources-updates.html",
+"read": [
+"gdx-assets.costco.com/adobe/assets/urn:aaid:aem:6df027a5-f17a-463d-83d7-221313ee3a8d/original/as/costco-sustainability-report-2025.pdf",
+"gdx-assets.costco.com/adobe/assets/urn:aaid:aem:f80a9750-63ea-4fe5-a59e-a3649253ad78/original/as/costco-sustainability-commitment-2021"
+],
+"refused": false
+},
+{
+"allowed": false,
+"hosts": [
+"cop.unglobalcompact.org",
+"gruppe.schwarz",
+"www.lidl-csr.ie"
+],
+"id": "schwarz",
+"known": [
+"cop.unglobalcompact.org/2023/files/8694_cr_sustainability report.pdf",
+"gruppe.schwarz/en/asset/download/24850/file/schwarzgroup_susrep_fy22-23.pdf",
+"gruppe.schwarz/en/asset/download/30775/file/schwarzgroup_sustainabilityreport_fy24.pdf",
+"gruppe.schwarz/en/asset/download/59222/file/sustainabilityreport_fy2025_companies-of-schwarz-group.pdf",
+"lidl-csr.ie/wp-content/uploads/2021/03/csr-report_schwarz-group.pdf"
+],
+"name": "Schwarz Group",
+"newest": 2025,
+"page": "https://gruppe.schwarz/en/how-we-act/sustainability-report-2025",
+"read": [
+"cop.unglobalcompact.org/2023/files/8694_cr_sustainability report.pdf",
+"gruppe.schwarz/en/asset/download/24850/file/schwarzgroup_susrep_fy22-23.pdf",
+"gruppe.schwarz/en/asset/download/30775/file/schwarzgroup_sustainabilityreport_fy24.pdf",
+"gruppe.schwarz/en/asset/download/59222/file/sustainabilityreport_fy2025_companies-of-schwarz-group.pdf",
+"lidl-csr.ie/wp-content/uploads/2021/03/csr-report_schwarz-group.pdf"
+],
+"refused": false
+},
+{
+"allowed": false,
+"hosts": [
+"ir.jd.com"
+],
+"id": "jd",
+"known": [
+"ir.jd.com/system/files-encrypted/nasdaq_kms/assets/2021/04/19/2-46-41/2020 jd.com environmental social and governance report.pdf",
+"ir.jd.com/system/files-encrypted/nasdaq_kms/assets/2022/05/24/11-43-02/2021 jd.com environmental social and governance report.pdf",
+"ir.jd.com/system/files-encrypted/nasdaq_kms/assets/2023/06/20/18-39-49/jd.com, inc. 2022 environmental, social and governance report.pdf",
+"ir.jd.com/system/files-encrypted/nasdaq_kms/assets/2025/06/19/15-13-13/2024_jd.com_inc._environmental_social_and_governance_report.pdf"
+],
+"name": "JD.com",
+"newest": 2024,
+"page": "https://ir.jd.com/esgcsr",
+"read": [
+"ir.jd.com/system/files-encrypted/nasdaq_kms/assets/2021/04/19/2-46-41/2020 jd.com environmental social and governance report.pdf",
+"ir.jd.com/system/files-encrypted/nasdaq_kms/assets/2022/05/24/11-43-02/2021 jd.com environmental social and governance report.pdf",
+"ir.jd.com/system/files-encrypted/nasdaq_kms/assets/2023/06/20/18-39-49/jd.com, inc. 2022 environmental, social and governance report.pdf",
+"ir.jd.com/system/files-encrypted/nasdaq_kms/assets/2025/06/19/15-13-13/2024_jd.com_inc._environmental_social_and_governance_report.pdf"
+],
+"refused": false
+},
+{
+"allowed": false,
+"hosts": [
+"corporate.homedepot.com"
+],
+"id": "homedepot",
+"known": [
+"corporate.homedepot.com/sites/default/files/2019_responsibility report_final_master_update.png_.pdf",
+"corporate.homedepot.com/sites/default/files/2022-08/2022_esg_report_final_0.pdf",
+"corporate.homedepot.com/sites/default/files/2025-08/2025_home depot_living_our_values.pdf",
+"corporate.homedepot.com/sites/default/files/_d7archive-pdfs/2018_responsibilityreport_final_lrs.pdf",
+"corporate.homedepot.com/sites/default/files/image_gallery/_d7archives-pdfs/thd_0040_2016 responsibility report_online.pdf",
+"corporate.homedepot.com/sites/default/files/image_gallery/_d7archives-pdfs/thd_responsibility report 2017.pdf"
+],
+"name": "Home Depot",
+"newest": 2024,
+"page": "https://corporate.homedepot.com/page/resources-reports",
+"read": [
+"corporate.homedepot.com/sites/default/files/2019_responsibility report_final_master_update.png_.pdf",
+"corporate.homedepot.com/sites/default/files/2022-08/2022_esg_report_final_0.pdf",
+"corporate.homedepot.com/sites/default/files/2025-08/2025_home depot_living_our_values.pdf",
+"corporate.homedepot.com/sites/default/files/_d7archive-pdfs/2018_responsibilityreport_final_lrs.pdf",
+"corporate.homedepot.com/sites/default/files/image_gallery/_d7archives-pdfs/thd_0040_2016 responsibility report_online.pdf",
+"corporate.homedepot.com/sites/default/files/image_gallery/_d7archives-pdfs/thd_responsibility report 2017.pdf"
+],
+"refused": false
+},
+{
+"allowed": false,
+"hosts": [
+"www.thekrogerco.com"
+],
+"id": "kroger",
+"known": [
+"thekrogerco.com/wp-content/uploads/2020/06/the-kroger-co_sustainable-packaging-goals_2020.pdf",
+"thekrogerco.com/wp-content/uploads/2021/07/kroger-2017-esg-report.pdf",
+"thekrogerco.com/wp-content/uploads/2021/07/kroger-2019-esg-report.pdf",
+"thekrogerco.com/wp-content/uploads/2021/07/kroger-2020-esg-report.pdf",
+"thekrogerco.com/wp-content/uploads/2021/07/kroger-2021-esg-report.pdf",
+"thekrogerco.com/wp-content/uploads/2022/08/kroger-co-2022-esg-report.pdf",
+"thekrogerco.com/wp-content/uploads/2025/03/kroger-co-2024-esg-report.pdf",
+"thekrogerco.com/wp-content/uploads/2025/04/kroger-co-2023-esg-report_final-1.pdf",
+"thekrogerco.com/wp-content/uploads/2025/06/kroger-single-use-plastic-bag-update-march-2025-final-1.pdf",
+"thekrogerco.com/wp-content/uploads/2025/10/kroger-co-2025-responsible-business-report.pdf"
+],
+"name": "Kroger",
+"newest": 2024,
+"page": "https://www.thekrogerco.com/impact/reporting-hub/",
+"read": [
+"thekrogerco.com/wp-content/uploads/2020/06/the-kroger-co_sustainable-packaging-goals_2020.pdf",
+"thekrogerco.com/wp-content/uploads/2021/07/kroger-2017-esg-report.pdf",
+"thekrogerco.com/wp-content/uploads/2021/07/kroger-2019-esg-report.pdf",
+"thekrogerco.com/wp-content/uploads/2021/07/kroger-2020-esg-report.pdf",
+"thekrogerco.com/wp-content/uploads/2021/07/kroger-2021-esg-report.pdf",
+"thekrogerco.com/wp-content/uploads/2022/08/kroger-co-2022-esg-report.pdf",
+"thekrogerco.com/wp-content/uploads/2025/03/kroger-co-2024-esg-report.pdf",
+"thekrogerco.com/wp-content/uploads/2025/04/kroger-co-2023-esg-report_final-1.pdf",
+"thekrogerco.com/wp-content/uploads/2025/06/kroger-single-use-plastic-bag-update-march-2025-final-1.pdf",
+"thekrogerco.com/wp-content/uploads/2025/10/kroger-co-2025-responsible-business-report.pdf"
+],
+"refused": false
+},
+{
+"allowed": false,
+"hosts": [
+"data.alibabagroup.com"
+],
+"id": "alibaba",
+"known": [
+"data.alibabagroup.com/ecms-files/1375187346/5722c3aa-5422-4b1d-af9c-5373f1774ce4/2024 alibaba group environmental, social and governance report-0809.pdf",
+"data.alibabagroup.com/ecms-files/1448640963/20a1c61b-37ec-413f-989c-9e249a270b1a/2026 alibaba group environmental, social and governance（esg）report.pdf",
+"data.alibabagroup.com/ecms-files/1509739361/72ee9afa-f04d-4c92-9b0d-a1bf727a8bef/2022 alibaba group environmental, social and governance（esg）report.pdf",
+"data.alibabagroup.com/ecms-files/1509739361/fcaefa3d-0989-48fb-b003-fa96aa04880e/2023 alibaba esg report-final.pdf",
+"data.alibabagroup.com/ecms-files/1511646019/fdce7776-3e29-4ed6-aecc-b654c91b4a44/2025 alibaba group environmental, social and governance（esg）report .pdf"
+],
+"name": "Alibaba",
+"newest": 2026,
+"page": "https://home.alibabagroup.com/en-US/esg-resource",
+"read": [
+"data.alibabagroup.com/ecms-files/1375187346/5722c3aa-5422-4b1d-af9c-5373f1774ce4/2024 alibaba group environmental, social and governance report-0809.pdf",
+"data.alibabagroup.com/ecms-files/1448640963/20a1c61b-37ec-413f-989c-9e249a270b1a/2026 alibaba group environmental, social and governance（esg）report.pdf",
+"data.alibabagroup.com/ecms-files/1509739361/72ee9afa-f04d-4c92-9b0d-a1bf727a8bef/2022 alibaba group environmental, social and governance（esg）report.pdf",
+"data.alibabagroup.com/ecms-files/1509739361/fcaefa3d-0989-48fb-b003-fa96aa04880e/2023 alibaba esg report-final.pdf",
+"data.alibabagroup.com/ecms-files/1511646019/fdce7776-3e29-4ed6-aecc-b654c91b4a44/2025 alibaba group environmental, social and governance（esg）report .pdf"
+],
+"refused": false
+},
+{
+"allowed": false,
+"hosts": [
+"corporate.target.com"
+],
+"id": "target",
+"known": [
+"corporate.target.com/getmedia/03fa547b-53fd-4e9d-9655-4bde767dcc0e/2025-sustainability-and-governance-report-appendix.pdf",
+"corporate.target.com/getmedia/059a4de0-74c8-42fa-b590-c44a7b724b6c/2026-sustainability-and-governance-report-appendix.pdf",
+"corporate.target.com/getmedia/2280ca61-697f-4593-84f1-6e5ab796c2ee/2019_target_corporate-responsibility-report.pdf",
+"corporate.target.com/getmedia/391e0902-54da-4a88-9325-4fa0098c2665/2025-sustainability-and-governance-report.pdf",
+"corporate.target.com/getmedia/524de081-2866-4b33-bb1c-3578b9b1a287/2016_target_corporate-responsibility-report.pdf",
+"corporate.target.com/getmedia/5703b228-030d-4f69-8a37-afc8225c57e3/2020_target_corporate-responsibility-report.pdf",
+"corporate.target.com/getmedia/61bfcb36-0a4e-4755-98bf-9c545bb5300d/2024-sustainability-and-governance-report-appendix.pdf",
+"corporate.target.com/getmedia/6fa88845-4341-4654-a554-5d58c553e88c/2022_target_esg_report.pdf",
+"corporate.target.com/getmedia/852f49ac-d4cd-4275-aeb5-574f85c417dc/2018_target_corporate-responsibility-report.pdf",
+"corporate.target.com/getmedia/cbb8bce3-393e-4b8d-9f3f-4166779537e6/2015_target_corporate-responsibility-report.pdf",
+"corporate.target.com/getmedia/e2d80340-eb9f-43a7-a84c-219280aa5ba4/2024-sustainability-and-governance-report.pdf",
+"corporate.target.com/getmedia/e4f81467-57ab-4787-a5a7-ab6efb7dd05c/target-2023-sustainability-and-governance-report.pdf",
+"corporate.target.com/getmedia/effd34b8-94e8-4269-9718-1c5e675fe143/2026-sustainability-and-governance-report.pdf",
+"corporate.target.com/getmedia/f522b0eb-065b-410c-9c1c-07a2244bfdb2/2021_target_corporate-responsibility-report.pdf"
+],
+"name": "Target",
+"newest": 2025,
+"page": "https://corporate.target.com/sustainability-governance/governance-and-reporting/reporting-progress/archive",
+"read": [
+"corporate.target.com/getmedia/03fa547b-53fd-4e9d-9655-4bde767dcc0e/2025-sustainability-and-governance-report-appendix.pdf",
+"corporate.target.com/getmedia/059a4de0-74c8-42fa-b590-c44a7b724b6c/2026-sustainability-and-governance-report-appendix.pdf",
+"corporate.target.com/getmedia/2280ca61-697f-4593-84f1-6e5ab796c2ee/2019_target_corporate-responsibility-report.pdf",
+"corporate.target.com/getmedia/391e0902-54da-4a88-9325-4fa0098c2665/2025-sustainability-and-governance-report.pdf",
+"corporate.target.com/getmedia/524de081-2866-4b33-bb1c-3578b9b1a287/2016_target_corporate-responsibility-report.pdf",
+"corporate.target.com/getmedia/5703b228-030d-4f69-8a37-afc8225c57e3/2020_target_corporate-responsibility-report.pdf",
+"corporate.target.com/getmedia/61bfcb36-0a4e-4755-98bf-9c545bb5300d/2024-sustainability-and-governance-report-appendix.pdf",
+"corporate.target.com/getmedia/6fa88845-4341-4654-a554-5d58c553e88c/2022_target_esg_report.pdf",
+"corporate.target.com/getmedia/852f49ac-d4cd-4275-aeb5-574f85c417dc/2018_target_corporate-responsibility-report.pdf",
+"corporate.target.com/getmedia/cbb8bce3-393e-4b8d-9f3f-4166779537e6/2015_target_corporate-responsibility-report.pdf",
+"corporate.target.com/getmedia/e2d80340-eb9f-43a7-a84c-219280aa5ba4/2024-sustainability-and-governance-report.pdf",
+"corporate.target.com/getmedia/e4f81467-57ab-4787-a5a7-ab6efb7dd05c/target-2023-sustainability-and-governance-report.pdf",
+"corporate.target.com/getmedia/effd34b8-94e8-4269-9718-1c5e675fe143/2026-sustainability-and-governance-report.pdf",
+"corporate.target.com/getmedia/f522b0eb-065b-410c-9c1c-07a2244bfdb2/2021_target_corporate-responsibility-report.pdf"
+],
+"refused": false
+},
+{
+"allowed": false,
+"hosts": [
+"media.aholddelhaize.com",
+"www.aholddelhaize.com"
+],
+"id": "ahold",
+"known": [
+"aholddelhaize.com/media/z3lj1fkk/annual-report-2024-ahold-delhaize-sustainability-statements.pdf",
+"media.aholddelhaize.com/media/bbwfuqw5/annual-report-2023.pdf",
+"media.aholddelhaize.com/media/ghbbd455/annual-report-2020.pdf",
+"media.aholddelhaize.com/media/j3tncmcj/annual-report-2021.pdf",
+"media.aholddelhaize.com/media/jqwgchdo/annual-report-2022.pdf",
+"media.aholddelhaize.com/media/jr2l1zc2/annual-report-2018.pdf",
+"media.aholddelhaize.com/media/k0pnhvk5/ad-annual-report-2025-interactive.pdf",
+"media.aholddelhaize.com/media/tumbdiev/annual-report-2019.pdf",
+"media.aholddelhaize.com/media/wsafdah4/annual-report-2017.pdf",
+"media.aholddelhaize.com/media/ycfni1cc/ahold-delhaize-annual-report-2016.pdf",
+"media.aholddelhaize.com/media/yubb4lzl/ahold-annual-report-2015-interactive.pdf"
+],
+"name": "Ahold Delhaize",
+"newest": 2025,
+"page": "https://aholddelhaize.com/investors/annual-reports/2025",
+"read": [
+"aholddelhaize.com/media/z3lj1fkk/annual-report-2024-ahold-delhaize-sustainability-statements.pdf",
+"media.aholddelhaize.com/media/bbwfuqw5/annual-report-2023.pdf",
+"media.aholddelhaize.com/media/ghbbd455/annual-report-2020.pdf",
+"media.aholddelhaize.com/media/j3tncmcj/annual-report-2021.pdf",
+"media.aholddelhaize.com/media/jqwgchdo/annual-report-2022.pdf",
+"media.aholddelhaize.com/media/jr2l1zc2/annual-report-2018.pdf",
+"media.aholddelhaize.com/media/k0pnhvk5/ad-annual-report-2025-interactive.pdf",
+"media.aholddelhaize.com/media/tumbdiev/annual-report-2019.pdf",
+"media.aholddelhaize.com/media/wsafdah4/annual-report-2017.pdf",
+"media.aholddelhaize.com/media/ycfni1cc/ahold-delhaize-annual-report-2016.pdf",
+"media.aholddelhaize.com/media/yubb4lzl/ahold-annual-report-2015-interactive.pdf"
+],
+"refused": false
+},
+{
+"allowed": true,
+"hosts": [
+"rewe-group-nachhaltigkeitsbericht.de",
+"www.rewe-group.com"
+],
+"id": "rewe",
+"known": [
+"rewe-group-nachhaltigkeitsbericht.de/2024/en/assets/downloads/rewe_group-progress-report_2023.pdf",
+"rewe-group-nachhaltigkeitsbericht.de/2024/en/assets/downloads/rewe_group-progress-report_2024.pdf",
+"rewe-group-nachhaltigkeitsbericht.de/2024/en/assets/downloads/rewe_group-sustainability_report_2022.pdf",
+"rewe-group-nachhaltigkeitsbericht.de/assets/downloads/rewe_group-sustainability_report_2021.pdf",
+"rewe-group.com/content/uploads/2026/08/fortschrittsbericht-2025-en-barrierefrei.pdf"
+],
+"name": "REWE Group",
+"newest": 2025,
+"page": "https://www.rewe-group.com/en/sustainability/",
+"read": [
+"rewe-group-nachhaltigkeitsbericht.de/2024/en/assets/downloads/rewe_group-progress-report_2023.pdf",
+"rewe-group-nachhaltigkeitsbericht.de/2024/en/assets/downloads/rewe_group-progress-report_2024.pdf",
+"rewe-group-nachhaltigkeitsbericht.de/2024/en/assets/downloads/rewe_group-sustainability_report_2022.pdf",
+"rewe-group-nachhaltigkeitsbericht.de/assets/downloads/rewe_group-sustainability_report_2021.pdf",
+"rewe-group.com/content/uploads/2026/08/fortschrittsbericht-2025-en-barrierefrei.pdf"
+],
+"refused": false
+},
+{
+"allowed": true,
+"hosts": [
+"www.tescoplc.com"
+],
+"id": "tesco",
+"known": [
+"tescoplc.com/media/475762/little-helps-plan-report-2017.pdf",
+"tescoplc.com/media/759057/tesco-annual-report-2022.pdf",
+"tescoplc.com/media/k3xfrlv0/tesco-sustainability-report-2025.pdf",
+"tescoplc.com/media/yjmlhji0/tesco-sustainability-report-2026.pdf",
+"tescoplc.com/media/zgvhd0dn/tescos_ar24.pdf"
+],
+"name": "Tesco",
+"newest": 2025,
+"page": "https://www.tescoplc.com/reporting-hub?activeTab=archive",
+"read": [
+"tescoplc.com/media/475762/little-helps-plan-report-2017.pdf",
+"tescoplc.com/media/759057/tesco-annual-report-2022.pdf",
+"tescoplc.com/media/k3xfrlv0/tesco-sustainability-report-2025.pdf",
+"tescoplc.com/media/yjmlhji0/tesco-sustainability-report-2026.pdf",
+"tescoplc.com/media/zgvhd0dn/tescos_ar24.pdf"
+],
+"refused": false
+},
+{
+"allowed": true,
+"hosts": [
+"www.carrefour.com"
+],
+"id": "carrefour",
+"known": [
+"carrefour.com/sites/default/files/2020-05/carrefour - universal registration document 2019.pdf",
+"carrefour.com/sites/default/files/2021-05/carrefour-urd2020-en_02_3.pdf",
+"carrefour.com/sites/default/files/2022-06/corporate social responsibility and performance - 2021.pdf",
+"carrefour.com/sites/default/files/2023-04/carrefour dpef_english version.pdf",
+"carrefour.com/sites/default/files/2025-07/sustainability statement carrefour group 2024_0.pdf",
+"carrefour.com/sites/default/files/2026-03/cfr2025_urd_en_pdf_mel_270326_0.pdf"
+],
+"name": "Carrefour",
+"newest": 2025,
+"page": "https://www.carrefour.com/en/finance/publications",
+"read": [
+"carrefour.com/sites/default/files/2020-05/carrefour - universal registration document 2019.pdf",
+"carrefour.com/sites/default/files/2021-05/carrefour-urd2020-en_02_3.pdf",
+"carrefour.com/sites/default/files/2022-06/corporate social responsibility and performance - 2021.pdf",
+"carrefour.com/sites/default/files/2023-04/carrefour dpef_english version.pdf",
+"carrefour.com/sites/default/files/2025-07/sustainability statement carrefour group 2024_0.pdf",
+"carrefour.com/sites/default/files/2026-03/cfr2025_urd_en_pdf_mel_270326_0.pdf"
+],
+"refused": false
+},
+{
+"allowed": false,
+"hosts": [
+"corporate.lowes.com"
+],
+"id": "lowes",
+"known": [
+"corporate.lowes.com/sites/lowes-corp/files/2020-07/lowes_2019_final_optimized.pdf",
+"corporate.lowes.com/sites/lowes-corp/files/2023-07/lowes-2022-crr.pdf",
+"corporate.lowes.com/sites/lowes-corp/files/2024-11/lowes_2023_crr_tagged_0.pdf",
+"corporate.lowes.com/sites/lowes-corp/files/2025-03/cr/lowes_2020csr_final_3.04.25.pdf",
+"corporate.lowes.com/sites/lowes-corp/files/2025-03/cr/lowes_2021_csr_03.04.25_final.pdf",
+"corporate.lowes.com/sites/lowes-corp/files/2025-07/2024 reports/lowes_2024_crr_6.30.25.pdf",
+"corporate.lowes.com/sites/lowes-corp/files/2026-09/lowes-2025-crr-9-21-26.pdf"
+],
+"name": "Lowe's",
+"newest": 2025,
+"page": "https://corporate.lowes.com/our-responsibilities/corporate-responsibility-reports-policies",
+"read": [
+"corporate.lowes.com/sites/lowes-corp/files/2020-07/lowes_2019_final_optimized.pdf",
+"corporate.lowes.com/sites/lowes-corp/files/2023-07/lowes-2022-crr.pdf",
+"corporate.lowes.com/sites/lowes-corp/files/2024-11/lowes_2023_crr_tagged_0.pdf",
+"corporate.lowes.com/sites/lowes-corp/files/2025-03/cr/lowes_2020csr_final_3.04.25.pdf",
+"corporate.lowes.com/sites/lowes-corp/files/2025-03/cr/lowes_2021_csr_03.04.25_final.pdf",
+"corporate.lowes.com/sites/lowes-corp/files/2025-07/2024 reports/lowes_2024_crr_6.30.25.pdf",
+"corporate.lowes.com/sites/lowes-corp/files/2026-09/lowes-2025-crr-9-21-26.pdf"
+],
+"refused": false
+},
+{
+"allowed": true,
+"hosts": [
+"s29.q4cdn.com"
+],
+"id": "albertsons",
+"known": [
+"s29.q4cdn.com/239956855/files/doc_downloads/2025/12/recipeforchangereport2025.pdf",
+"s29.q4cdn.com/239956855/files/our_impact/sustainability_doc/albcdacsiv199540_aci_23_esg-report-1-2.pdf"
+],
+"name": "Albertsons",
+"newest": 2024,
+"page": "https://www.albertsonscompanies.com/our-impact/overview/default.aspx",
+"read": [],
+"refused": false
+},
+{
+"allowed": true,
+"hosts": [
+"ssl4.eir-parts.net",
+"www.aeon.info"
+],
+"id": "aeon",
+"known": [
+"aeon.info/export/sites/default/common/images/en/environment/report/e_2019pdf/19_data_en_a4.pdf",
+"aeon.info/wp-content/uploads/en/ir/aeon_sustainability_data_en.pdf",
+"ssl4.eir-parts.net/doc/8267/ir_material_for_fiscal_ym22/143294/00.pdf",
+"ssl4.eir-parts.net/doc/8267/ir_material_for_fiscal_ym22/163585/00.pdf"
+],
+"name": "Aeon",
+"newest": 2024,
+"page": "https://www.aeon.info/en/sustainability/report/backnumber/",
+"read": [
+"aeon.info/export/sites/default/common/images/en/environment/report/e_2019pdf/19_data_en_a4.pdf",
+"aeon.info/wp-content/uploads/en/ir/aeon_sustainability_data_en.pdf"
+],
+"refused": false
+},
+{
+"allowed": true,
+"hosts": [
+"www.tjx.com"
+],
+"id": "tjx",
+"known": [
+"tjx.com/docs/default-source/corporate-responsibility/tjx-2021-global-corporate-responsibility-report.pdf",
+"tjx.com/docs/default-source/corporate-responsibility/tjx-2022-global-corporate-responsibility-report.pdf",
+"tjx.com/docs/default-source/corporate-responsibility/tjx-2023-global-corporate-responsibility-report.pdf",
+"tjx.com/docs/default-source/corporate-responsibility/tjx-2024-global-corporate-responsibility-report.pdf",
+"tjx.com/docs/default-source/corporate-responsibility/tjx-2025-global-corporate-responsibility-report-at-a-glance.pdf",
+"tjx.com/docs/default-source/corporate-responsibility/tjx-2026-global-corporate-responsibility-report.pdf"
+],
+"name": "TJX",
+"newest": 2025,
+"page": "https://www.tjx.com/corporate-responsibility/reporting-disclosures",
+"read": [
+"tjx.com/docs/default-source/corporate-responsibility/tjx-2021-global-corporate-responsibility-report.pdf",
+"tjx.com/docs/default-source/corporate-responsibility/tjx-2022-global-corporate-responsibility-report.pdf",
+"tjx.com/docs/default-source/corporate-responsibility/tjx-2023-global-corporate-responsibility-report.pdf",
+"tjx.com/docs/default-source/corporate-responsibility/tjx-2024-global-corporate-responsibility-report.pdf",
+"tjx.com/docs/default-source/corporate-responsibility/tjx-2025-global-corporate-responsibility-report-at-a-glance.pdf",
+"tjx.com/docs/default-source/corporate-responsibility/tjx-2026-global-corporate-responsibility-report.pdf"
+],
+"refused": false
+},
+{
+"allowed": true,
+"hosts": [
+"www.x5.ru"
+],
+"id": "x5",
+"known": [
+"x5.ru/wp-content/uploads/2022/01/x5_sustainability_report_2020_eng.pdf"
+],
+"name": "X5",
+"newest": 2020,
+"page": "https://www.x5.ru/en/investors/esg-reports/",
+"read": [],
+"refused": false
+},
+{
+"allowed": false,
+"hosts": [
+"www.woolworthsgroup.com.au"
+],
+"id": "woolworths",
+"known": [
+"woolworthsgroup.com.au/content/dam/wwg/investors/reports/2018/195398_2018-sustainability-report.pdf",
+"woolworthsgroup.com.au/content/dam/wwg/investors/reports/2019/195583_2019-sustainability-report.pdf",
+"woolworthsgroup.com.au/content/dam/wwg/investors/reports/2020/195782_2020-sustainability-report.pdf",
+"woolworthsgroup.com.au/content/dam/wwg/investors/reports/2021/195991_2021-sustainability-report.pdf",
+"woolworthsgroup.com.au/content/dam/wwg/investors/reports/2022/full-year/woolworths group sustainability report 2022 print friendly.pdf",
+"woolworthsgroup.com.au/content/dam/wwg/investors/reports/2023/f23-full-year/woolworths group 2023 sustainability report.pdf",
+"woolworthsgroup.com.au/content/dam/wwg/investors/reports/f24/f24/woolworths group 2024 sustainability report.pdf",
+"woolworthsgroup.com.au/content/dam/wwg/investors/reports/f26/woolworths-group-2026 -impact-report-final.pdf",
+"woolworthsgroup.com.au/content/dam/wwg/sustainability/reports/2025_wg_sustainability_report_interactive_spreads.pdf"
+],
+"name": "Woolworths Group",
+"newest": 2026,
+"page": "https://www.woolworthsgroup.com.au/au/en/investors/our-performance/reports-archive.html",
+"read": [
+"woolworthsgroup.com.au/content/dam/wwg/investors/reports/2018/195398_2018-sustainability-report.pdf",
+"woolworthsgroup.com.au/content/dam/wwg/investors/reports/2019/195583_2019-sustainability-report.pdf",
+"woolworthsgroup.com.au/content/dam/wwg/investors/reports/2020/195782_2020-sustainability-report.pdf",
+"woolworthsgroup.com.au/content/dam/wwg/investors/reports/2021/195991_2021-sustainability-report.pdf",
+"woolworthsgroup.com.au/content/dam/wwg/investors/reports/2022/full-year/woolworths group sustainability report 2022 print friendly.pdf",
+"woolworthsgroup.com.au/content/dam/wwg/investors/reports/2023/f23-full-year/woolworths group 2023 sustainability report.pdf",
+"woolworthsgroup.com.au/content/dam/wwg/investors/reports/f24/f24/woolworths group 2024 sustainability report.pdf",
+"woolworthsgroup.com.au/content/dam/wwg/investors/reports/f26/woolworths-group-2026 -impact-report-final.pdf",
+"woolworthsgroup.com.au/content/dam/wwg/sustainability/reports/2025_wg_sustainability_report_interactive_spreads.pdf"
+],
+"refused": false
+},
+{
+"allowed": false,
+"hosts": [
+"dis-prod.assetful.loblaw.ca"
+],
+"id": "loblaw",
+"known": [
+"dis-prod.assetful.loblaw.ca/content/dam/loblaw-companies-limited/creative-assets/loblaw-ca/responsibility-/2024 esg report_en.pdf",
+"dis-prod.assetful.loblaw.ca/content/dam/loblaw-companies-limited/creative-assets/loblaw-ca/responsibility-/corporatesocialresponsibilityreport2020_encompressed_april 23 aoda.pdf",
+"dis-prod.assetful.loblaw.ca/content/dam/loblaw-companies-limited/creative-assets/loblaw-ca/responsibility-/esg february disclosure_en.pdf",
+"dis-prod.assetful.loblaw.ca/content/dam/loblaw-companies-limited/creative-assets/loblaw-ca/responsibility-/esg report_english_final aoda.pdf",
+"dis-prod.assetful.loblaw.ca/content/dam/loblaw-companies-limited/creative-assets/loblaw-ca/responsibility-/lcl-2024 esg february disclosure_en aoda.pdf",
+"dis-prod.assetful.loblaw.ca/content/dam/loblaw-companies-limited/creative-assets/loblaw-ca/responsibility-/lcl_2022 esg report_en.pdf",
+"dis-prod.assetful.loblaw.ca/content/dam/loblaw-companies-limited/creative-assets/loblaw-ca/responsibility-/live life well report english_aoda_final.pdf",
+"dis-prod.assetful.loblaw.ca/content/dam/loblaw-companies-limited/creative-assets/loblaw-ca/responsibility-/loblaw 2025 priority esg disclosure report_en.pdf"
+],
+"name": "George Weston (Loblaw)",
+"newest": 2025,
+"page": "https://www.loblaw.ca/en/esg-reports/",
+"read": [
+"dis-prod.assetful.loblaw.ca/content/dam/loblaw-companies-limited/creative-assets/loblaw-ca/responsibility-/2024 esg report_en.pdf",
+"dis-prod.assetful.loblaw.ca/content/dam/loblaw-companies-limited/creative-assets/loblaw-ca/responsibility-/corporatesocialresponsibilityreport2020_encompressed_april 23 aoda.pdf",
+"dis-prod.assetful.loblaw.ca/content/dam/loblaw-companies-limited/creative-assets/loblaw-ca/responsibility-/esg february disclosure_en.pdf",
+"dis-prod.assetful.loblaw.ca/content/dam/loblaw-companies-limited/creative-assets/loblaw-ca/responsibility-/esg report_english_final aoda.pdf",
+"dis-prod.assetful.loblaw.ca/content/dam/loblaw-companies-limited/creative-assets/loblaw-ca/responsibility-/lcl-2024 esg february disclosure_en aoda.pdf",
+"dis-prod.assetful.loblaw.ca/content/dam/loblaw-companies-limited/creative-assets/loblaw-ca/responsibility-/lcl_2022 esg report_en.pdf",
+"dis-prod.assetful.loblaw.ca/content/dam/loblaw-companies-limited/creative-assets/loblaw-ca/responsibility-/live life well report english_aoda_final.pdf",
+"dis-prod.assetful.loblaw.ca/content/dam/loblaw-companies-limited/creative-assets/loblaw-ca/responsibility-/loblaw 2025 priority esg disclosure report_en.pdf"
+],
+"refused": false
+},
+{
+"allowed": false,
+"hosts": [
+"www.dior-finance.com"
+],
+"id": "dior",
+"known": [
+"dior-finance.com/pdf/d/2/1010/annual report as of december 31, 2018.pdf",
+"dior-finance.com/pdf/d/2/1014/annual report as of december 31, 2016.pdf",
+"dior-finance.com/pdf/d/2/1015/annual report as of december 31, 2017.pdf",
+"dior-finance.com/pdf/d/2/1016/annual report as of june 30, 2015.pdf",
+"dior-finance.com/pdf/d/2/1016/annual report as of june 30, 2016.pdf",
+"dior-finance.com/pdf/d/2/1124/christian dior - annual report as of december 31, 2024.pdf",
+"dior-finance.com/pdf/d/2/1292/2025 christian dior - annual report as of december 31, 2025.pdf",
+"dior-finance.com/pdf/d/2/249/2021 ra-2021_va_interactif.pdf",
+"dior-finance.com/pdf/d/2/501/2020 ra-2021_va_interactif.pdf",
+"dior-finance.com/pdf/d/2/759/dior annual report as of december 31, 2022.pdf",
+"dior-finance.com/pdf/d/2/910/christian dior annual report as of december 31, 2023.pdf",
+"dior-finance.com/pdf/d/2/988/annual report as of december 31, 2019.pdf"
+],
+"name": "Christian Dior SE",
+"newest": 2025,
+"page": "https://www.dior-finance.com/fr/1328-rapports-financiers.html",
+"read": [
+"dior-finance.com/pdf/d/2/1010/annual report as of december 31, 2018.pdf",
+"dior-finance.com/pdf/d/2/1014/annual report as of december 31, 2016.pdf",
+"dior-finance.com/pdf/d/2/1015/annual report as of december 31, 2017.pdf",
+"dior-finance.com/pdf/d/2/1016/annual report as of june 30, 2015.pdf",
+"dior-finance.com/pdf/d/2/1016/annual report as of june 30, 2016.pdf",
+"dior-finance.com/pdf/d/2/1124/christian dior - annual report as of december 31, 2024.pdf",
+"dior-finance.com/pdf/d/2/1292/2025 christian dior - annual report as of december 31, 2025.pdf",
+"dior-finance.com/pdf/d/2/249/2021 ra-2021_va_interactif.pdf",
+"dior-finance.com/pdf/d/2/501/2020 ra-2021_va_interactif.pdf",
+"dior-finance.com/pdf/d/2/759/dior annual report as of december 31, 2022.pdf",
+"dior-finance.com/pdf/d/2/910/christian dior annual report as of december 31, 2023.pdf",
+"dior-finance.com/pdf/d/2/988/annual report as of december 31, 2019.pdf"
+],
+"refused": false
+},
+{
+"allowed": false,
+"hosts": [
+"media.about.nike.com",
+"nmp.about.nike.com"
+],
+"id": "nike",
+"known": [
+"media.about.nike.com/files/460d3198-9609-4f5b-b18c-d4e7aa570bff/fy24_nike,-inc.-sustainability-data.pdf",
+"nmp.about.nike.com/originals/about/prod/20d90bce-6267-41b9-94e9-c6b2b898fc45/fy25_nike,-inc.-sustainability-data-1.pdf",
+"nmp.about.nike.com/originals/about/prod/598ea21b-1f07-4bc7-b340-bfe66fff5847/fy22-nike,-inc.-impact-report.pdf",
+"nmp.about.nike.com/originals/about/prod/6cbd26ae-7222-45f8-ae29-885429852268/fy16-17-nike-sustainable-business-report_final.pdf",
+"nmp.about.nike.com/originals/about/prod/7bf37705-b9a3-4635-aa30-e45273c1b562/fy19-nike-inc.-impact-report.pdf",
+"nmp.about.nike.com/originals/about/prod/82228197-54ee-47cf-aa99-0b5b7e2072f0/fy14-15_nike_sustainable_business_report.pdf",
+"nmp.about.nike.com/originals/about/prod/a9da025c-fc41-486c-99df-bfb41bef2d41/fy21_nike-impact-report.pdf",
+"nmp.about.nike.com/originals/about/prod/be19ec03-e139-46b6-9b6c-d44a5c699110/fy23_nike_impact_report.pdf",
+"nmp.about.nike.com/originals/about/prod/d3df5655-4772-41c7-af0d-9f1c99badb4b/fy18_nike_impact-report_final.pdf",
+"nmp.about.nike.com/originals/about/prod/e1963fb1-0138-4a54-ae37-e73c8a4fc4cd/fy20_nike_inc_impact_report2-2.pdf"
+],
+"name": "Nike",
+"newest": 2025,
+"page": "https://about.nike.com/en/resources/nike-inc-impact-report-archive",
+"read": [
+"media.about.nike.com/files/460d3198-9609-4f5b-b18c-d4e7aa570bff/fy24_nike,-inc.-sustainability-data.pdf",
+"nmp.about.nike.com/originals/about/prod/20d90bce-6267-41b9-94e9-c6b2b898fc45/fy25_nike,-inc.-sustainability-data-1.pdf",
+"nmp.about.nike.com/originals/about/prod/598ea21b-1f07-4bc7-b340-bfe66fff5847/fy22-nike,-inc.-impact-report.pdf",
+"nmp.about.nike.com/originals/about/prod/6cbd26ae-7222-45f8-ae29-885429852268/fy16-17-nike-sustainable-business-report_final.pdf",
+"nmp.about.nike.com/originals/about/prod/7bf37705-b9a3-4635-aa30-e45273c1b562/fy19-nike-inc.-impact-report.pdf",
+"nmp.about.nike.com/originals/about/prod/82228197-54ee-47cf-aa99-0b5b7e2072f0/fy14-15_nike_sustainable_business_report.pdf",
+"nmp.about.nike.com/originals/about/prod/a9da025c-fc41-486c-99df-bfb41bef2d41/fy21_nike-impact-report.pdf",
+"nmp.about.nike.com/originals/about/prod/be19ec03-e139-46b6-9b6c-d44a5c699110/fy23_nike_impact_report.pdf",
+"nmp.about.nike.com/originals/about/prod/d3df5655-4772-41c7-af0d-9f1c99badb4b/fy18_nike_impact-report_final.pdf",
+"nmp.about.nike.com/originals/about/prod/e1963fb1-0138-4a54-ae37-e73c8a4fc4cd/fy20_nike_inc_impact_report2-2.pdf"
+],
+"refused": false
+},
+{
+"allowed": true,
+"hosts": [
+"static.inditex.com",
+"www.inditex.com"
+],
+"id": "inditex",
+"known": [
+"inditex.com/itxcomweb/api/media/77dca039-4cbc-4665-ab47-d2eebbd3aac9/sustainabilityreport2024.pdf",
+"inditex.com/itxcomweb/api/media/f8d28973-3e94-45a5-9b0f-9e4d4b1c14b3/sustainabilityreport.pdf",
+"static.inditex.com/annual_report_2018/pdfs/en/inditex annual report 2018.pdf",
+"static.inditex.com/annual_report_2019/pdfs/en/memoria/2019-inditex-annual-report.pdf",
+"static.inditex.com/annual_report_2021/en/documents/collaborating-safeguard-planet.pdf",
+"static.inditex.com/annual_report_2021/en/documents/inditex-2020-statement-non-financial-information.pdf",
+"static.inditex.com/annual_report_2022/pdf/inditex-group-annual-report-2022.pdf",
+"static.inditex.com/annual_report_2023/en/environment.pdf"
+],
+"name": "Inditex",
+"newest": 2025,
+"page": "https://www.inditex.com/investors/investor-relations/annual-reports",
+"read": [
+"inditex.com/itxcomweb/api/media/77dca039-4cbc-4665-ab47-d2eebbd3aac9/sustainabilityreport2024.pdf",
+"inditex.com/itxcomweb/api/media/f8d28973-3e94-45a5-9b0f-9e4d4b1c14b3/sustainabilityreport.pdf",
+"static.inditex.com/annual_report_2018/pdfs/en/inditex annual report 2018.pdf",
+"static.inditex.com/annual_report_2019/pdfs/en/memoria/2019-inditex-annual-report.pdf",
+"static.inditex.com/annual_report_2021/en/documents/collaborating-safeguard-planet.pdf",
+"static.inditex.com/annual_report_2021/en/documents/inditex-2020-statement-non-financial-information.pdf",
+"static.inditex.com/annual_report_2022/pdf/inditex-group-annual-report-2022.pdf",
+"static.inditex.com/annual_report_2023/en/environment.pdf"
+],
+"refused": false
+},
+{
+"allowed": false,
+"hosts": [],
+"id": "shein",
+"known": [],
+"name": "Shein (SHEIN Global Holdings)",
+"newest": 0,
+"page": "https://www.sheingroup.com/sustainability",
+"read": [],
+"refused": false
+},
+{
+"allowed": false,
+"hosts": [
+"res.cloudinary.com"
+],
+"id": "adidas",
+"known": [
+"res.cloudinary.com/confirmed-web/image/upload/v1714487129/adidas-group/investors/financial-publications/2023/2023_annual_report_adidas_en_final_cctsob.pdf",
+"res.cloudinary.com/confirmed-web/image/upload/v1742283416/adidas-group/investors/financial-publications/2024/q4/adidas_annual_report_2024_en_final_secured_c8nukv.pdf",
+"res.cloudinary.com/confirmed-web/image/upload/v1790580010/adidas-group/investors/financial-publications/2025/fy/2025_annual_report_adidas_en_kpmxtm.pdf",
+"res.cloudinary.com/confirmed-web/raw/upload/v1706005125/adidas-group/investors/financial-publications/2021/ar21_en_gfzgnv.pdf",
+"res.cloudinary.com/confirmed-web/raw/upload/v1706007167/adidas-group/investors/financial-publications/2020/adidas_ar20_en_vn3oph.pdf",
+"res.cloudinary.com/confirmed-web/raw/upload/v1706010480/adidas-group/investors/financial-publications/2019/annual_report_gb-2019_en_d7lmdh.pdf",
+"res.cloudinary.com/confirmed-web/raw/upload/v1706011536/adidas-group/investors/financial-publications/2018/annual_report_gb-2018-en_secured_pd1wlc.pdf",
+"res.cloudinary.com/confirmed-web/raw/upload/v1706013787/adidas-group/investors/financial-publications/2017/annual_report_gb-2017_en_secured_zmes2m.pdf",
+"res.cloudinary.com/confirmed-web/raw/upload/v1706017410/adidas-group/investors/financial-publications/2016/2016_eng_gb_py3hyk.pdf",
+"res.cloudinary.com/confirmed-web/raw/upload/v1706019536/adidas-group/investors/financial-publications/2015/2015_gb_en_zb56ow.pdf",
+"res.cloudinary.com/confirmed-web/raw/upload/v1712819567/adidas-group/investors/financial-publications/2022/annual_report_2022_en_secured_o5hwex.pdf"
+],
+"name": "adidas",
+"newest": 2025,
+"page": "https://www.adidas-group.com/en/investors/financial-reports",
+"read": [
+"res.cloudinary.com/confirmed-web/image/upload/v1714487129/adidas-group/investors/financial-publications/2023/2023_annual_report_adidas_en_final_cctsob.pdf",
+"res.cloudinary.com/confirmed-web/image/upload/v1742283416/adidas-group/investors/financial-publications/2024/q4/adidas_annual_report_2024_en_final_secured_c8nukv.pdf",
+"res.cloudinary.com/confirmed-web/image/upload/v1790580010/adidas-group/investors/financial-publications/2025/fy/2025_annual_report_adidas_en_kpmxtm.pdf",
+"res.cloudinary.com/confirmed-web/raw/upload/v1706005125/adidas-group/investors/financial-publications/2021/ar21_en_gfzgnv.pdf",
+"res.cloudinary.com/confirmed-web/raw/upload/v1706007167/adidas-group/investors/financial-publications/2020/adidas_ar20_en_vn3oph.pdf",
+"res.cloudinary.com/confirmed-web/raw/upload/v1706010480/adidas-group/investors/financial-publications/2019/annual_report_gb-2019_en_d7lmdh.pdf",
+"res.cloudinary.com/confirmed-web/raw/upload/v1706011536/adidas-group/investors/financial-publications/2018/annual_report_gb-2018-en_secured_pd1wlc.pdf",
+"res.cloudinary.com/confirmed-web/raw/upload/v1706013787/adidas-group/investors/financial-publications/2017/annual_report_gb-2017_en_secured_zmes2m.pdf",
+"res.cloudinary.com/confirmed-web/raw/upload/v1706017410/adidas-group/investors/financial-publications/2016/2016_eng_gb_py3hyk.pdf",
+"res.cloudinary.com/confirmed-web/raw/upload/v1706019536/adidas-group/investors/financial-publications/2015/2015_gb_en_zb56ow.pdf",
+"res.cloudinary.com/confirmed-web/raw/upload/v1712819567/adidas-group/investors/financial-publications/2022/annual_report_2022_en_secured_o5hwex.pdf"
+],
+"refused": false
+},
+{
+"allowed": true,
+"hosts": [
+"www.abf.co.uk"
+],
+"id": "abf",
+"known": [
+"abf.co.uk/content/dam/abf/corporate/ar-and-rr-website-updates-2022/responsibility/abf responsibility report 2022.pdf.downloadasset.pdf",
+"abf.co.uk/content/dam/abf/corporate/ar-assets-2024/pdfs/abf-annual-report-2024.pdf",
+"abf.co.uk/content/dam/abf/corporate/documents/investors/annual-and-interim-reports/2025/abf-annual-report-2025.pdf.downloadasset.pdf",
+"abf.co.uk/content/dam/abf/corporate/documents/responsibility/2019-downloads/abf_2019_esg-appendix.pdf.downloadasset.pdf",
+"abf.co.uk/content/dam/abf/corporate/documents/responsibility/2020-downloads/abf_2020_esg-appendix.pdf.downloadasset.pdf",
+"abf.co.uk/content/dam/abf/corporate/oar-and-rr-2023/oar/abf-responsibility-report-2023.pdf.downloadasset.pdf"
+],
+"name": "Associated British Foods",
+"newest": 2025,
+"page": "https://www.abf.co.uk/investors/results-reports-and-presentations",
+"read": [
+"abf.co.uk/content/dam/abf/corporate/ar-and-rr-website-updates-2022/responsibility/abf responsibility report 2022.pdf.downloadasset.pdf",
+"abf.co.uk/content/dam/abf/corporate/ar-assets-2024/pdfs/abf-annual-report-2024.pdf",
+"abf.co.uk/content/dam/abf/corporate/documents/investors/annual-and-interim-reports/2025/abf-annual-report-2025.pdf.downloadasset.pdf",
+"abf.co.uk/content/dam/abf/corporate/documents/responsibility/2019-downloads/abf_2019_esg-appendix.pdf.downloadasset.pdf",
+"abf.co.uk/content/dam/abf/corporate/documents/responsibility/2020-downloads/abf_2020_esg-appendix.pdf.downloadasset.pdf",
+"abf.co.uk/content/dam/abf/corporate/oar-and-rr-2023/oar/abf-responsibility-report-2023.pdf.downloadasset.pdf"
+],
+"refused": false
+},
+{
+"allowed": false,
+"hosts": [
+"hmgroup.com"
+],
+"id": "hm",
+"known": [
+"hmgroup.com/wp-content/uploads/2020/09/hm_group_sustainabilityreport_2017_fullreport.pdf",
+"hmgroup.com/wp-content/uploads/2020/09/hm_group_sustainabilityreport_2018_-fullreport.pdf",
+"hmgroup.com/wp-content/uploads/2020/10/hm-group-sustainability-performance-report-2019.pdf",
+"hmgroup.com/wp-content/uploads/2020/11/hm_group_sustainabilityreport_2016_fullreport_en.pdf",
+"hmgroup.com/wp-content/uploads/2020/11/hm_sustainabilityreport_2015_final_fullreport.pdf",
+"hmgroup.com/wp-content/uploads/2021/03/hm-group-sustainability-performance-report-2020.pdf",
+"hmgroup.com/wp-content/uploads/2022/03/hm-group-sustainability-disclosure-2021.pdf",
+"hmgroup.com/wp-content/uploads/2023/03/hm-group-sustainability-disclosure-2022.pdf",
+"hmgroup.com/wp-content/uploads/2024/03/hm-group-sustainability-disclosure-2023.pdf",
+"hmgroup.com/wp-content/uploads/2025/03/hm-group-annual-and-sustainability-report-2024.pdf",
+"hmgroup.com/wp-content/uploads/2026/03/hm-group-annual-and-sustainability-report-2025.pdf"
+],
+"name": "H&M Group",
+"newest": 2025,
+"page": "https://hmgroup.com/sustainability/sustainability-reporting/",
+"read": [
+"hmgroup.com/wp-content/uploads/2020/09/hm_group_sustainabilityreport_2017_fullreport.pdf",
+"hmgroup.com/wp-content/uploads/2020/09/hm_group_sustainabilityreport_2018_-fullreport.pdf",
+"hmgroup.com/wp-content/uploads/2020/10/hm-group-sustainability-performance-report-2019.pdf",
+"hmgroup.com/wp-content/uploads/2020/11/hm_group_sustainabilityreport_2016_fullreport_en.pdf",
+"hmgroup.com/wp-content/uploads/2020/11/hm_sustainabilityreport_2015_final_fullreport.pdf",
+"hmgroup.com/wp-content/uploads/2021/03/hm-group-sustainability-performance-report-2020.pdf",
+"hmgroup.com/wp-content/uploads/2022/03/hm-group-sustainability-disclosure-2021.pdf",
+"hmgroup.com/wp-content/uploads/2023/03/hm-group-sustainability-disclosure-2022.pdf",
+"hmgroup.com/wp-content/uploads/2024/03/hm-group-sustainability-disclosure-2023.pdf",
+"hmgroup.com/wp-content/uploads/2025/03/hm-group-annual-and-sustainability-report-2024.pdf",
+"hmgroup.com/wp-content/uploads/2026/03/hm-group-annual-and-sustainability-report-2025.pdf"
+],
+"refused": false
+},
+{
+"allowed": false,
+"hosts": [
+"www.fastretailing.com"
+],
+"id": "fastretailing",
+"known": [
+"fastretailing.com/eng/ir/library/pdf/ar2015_en.pdf",
+"fastretailing.com/eng/ir/library/pdf/ar2016_en.pdf",
+"fastretailing.com/eng/ir/library/pdf/ar2017_en.pdf",
+"fastretailing.com/eng/ir/library/pdf/ar2018_en.pdf",
+"fastretailing.com/eng/ir/library/pdf/ar2019_en.pdf",
+"fastretailing.com/eng/ir/library/pdf/ar2020_en.pdf",
+"fastretailing.com/eng/ir/library/pdf/ar2021_en.pdf",
+"fastretailing.com/eng/ir/library/pdf/ar2022_en.pdf",
+"fastretailing.com/eng/ir/library/pdf/ar2023_en.pdf",
+"fastretailing.com/eng/ir/library/pdf/ar2024_en.pdf",
+"fastretailing.com/eng/ir/library/pdf/ar2025_en.pdf"
+],
+"name": "Fast Retailing",
+"newest": 2025,
+"page": "https://www.fastretailing.com/eng/ir/library/annual.html",
+"read": [
+"fastretailing.com/eng/ir/library/pdf/ar2015_en.pdf",
+"fastretailing.com/eng/ir/library/pdf/ar2016_en.pdf",
+"fastretailing.com/eng/ir/library/pdf/ar2017_en.pdf",
+"fastretailing.com/eng/ir/library/pdf/ar2018_en.pdf",
+"fastretailing.com/eng/ir/library/pdf/ar2019_en.pdf",
+"fastretailing.com/eng/ir/library/pdf/ar2020_en.pdf",
+"fastretailing.com/eng/ir/library/pdf/ar2021_en.pdf",
+"fastretailing.com/eng/ir/library/pdf/ar2022_en.pdf",
+"fastretailing.com/eng/ir/library/pdf/ar2023_en.pdf",
+"fastretailing.com/eng/ir/library/pdf/ar2024_en.pdf",
+"fastretailing.com/eng/ir/library/pdf/ar2025_en.pdf"
+],
+"refused": false
+},
+{
+"allowed": true,
+"hosts": [
+"services.chanel.com",
+"www.chanel.com"
+],
+"id": "chanel",
+"known": [
+"chanel.com/puls-img/1721311324579-chanelsustainabilityperformanceextract2023pdf.pdf",
+"chanel.com/puls-img/1785315373338-vf-chanel-sustainability-extract-2025.pdf",
+"services.chanel.com/i18n/en_us/pdf/report_to_society.pdf",
+"services.chanel.com/media/files/chanel_1_5-performance-update2021.pdf"
+],
+"name": "Chanel",
+"newest": 2025,
+"page": "https://www.chanel.com/us/financial-results/",
+"read": [
+"chanel.com/puls-img/1721311324579-chanelsustainabilityperformanceextract2023pdf.pdf",
+"chanel.com/puls-img/1785315373338-vf-chanel-sustainability-extract-2025.pdf"
+],
+"refused": false
+},
+{
+"allowed": false,
+"hosts": [
+"assets-finance.hermes.com"
+],
+"id": "hermes",
+"known": [
+"assets-finance.hermes.com/s3fs-public/node/pdf_file/2020-07/1595280621/hermesinternational-urd-2019-en.pdf",
+"assets-finance.hermes.com/s3fs-public/node/pdf_file/2022-04/1650894186/hermes-urd2021-en_03.pdf",
+"assets-finance.hermes.com/s3fs-public/node/pdf_file/2023-05/1684143348/hermes-urd-2022-en_01.pdf",
+"assets-finance.hermes.com/s3fs-public/node/pdf_file/2025-05/1746455904/250328_hermes_urd2024_en.pdf"
+],
+"name": "Hermès",
+"newest": 2024,
+"page": "https://finance.hermes.com/en/publications/",
+"read": [
+"assets-finance.hermes.com/s3fs-public/node/pdf_file/2020-07/1595280621/hermesinternational-urd-2019-en.pdf",
+"assets-finance.hermes.com/s3fs-public/node/pdf_file/2022-04/1650894186/hermes-urd2021-en_03.pdf",
+"assets-finance.hermes.com/s3fs-public/node/pdf_file/2023-05/1684143348/hermes-urd-2022-en_01.pdf",
+"assets-finance.hermes.com/s3fs-public/node/pdf_file/2025-05/1746455904/250328_hermes_urd2024_en.pdf"
+],
+"refused": false
+},
+{
+"allowed": true,
+"hosts": [
+"www.kering.com"
+],
+"id": "kering",
+"known": [
+"kering.com/api/download-file"
+],
+"name": "Kering",
+"newest": 2025,
+"page": "https://www.kering.com/en/finance/publications/",
+"read": [
+"kering.com/api/download-file"
+],
+"refused": false
+},
+{
+"allowed": false,
+"hosts": [
+"gapinc-prod-a6bndyfubmc5d9ey.z03.azurefd.net"
+],
+"id": "gap",
+"known": [
+"gapinc-prod-a6bndyfubmc5d9ey.z03.azurefd.net/gapmedia/gapcorporatesite/media/images/impact/2023-gap-inc-esg-report.pdf",
+"gapinc-prod-a6bndyfubmc5d9ey.z03.azurefd.net/gapmedia/gapcorporatesite/media/images/impact/2024-gap-inc-impact-report.pdf",
+"gapinc-prod-a6bndyfubmc5d9ey.z03.azurefd.net/gapmedia/gapcorporatesite/media/images/impact/2025_gap-inc-impact-report_1.pdf",
+"gapinc-prod-a6bndyfubmc5d9ey.z03.azurefd.net/gapmedia/gapcorporatesite/media/images/values/sustainability/documents/2023/gap-inc-esg-report-2022.pdf"
+],
+"name": "Gap Inc.",
+"newest": 2025,
+"page": "https://www.gapinc.com/en-us/impact/esg-resources",
+"read": [
+"gapinc-prod-a6bndyfubmc5d9ey.z03.azurefd.net/gapmedia/gapcorporatesite/media/images/impact/2023-gap-inc-esg-report.pdf",
+"gapinc-prod-a6bndyfubmc5d9ey.z03.azurefd.net/gapmedia/gapcorporatesite/media/images/impact/2024-gap-inc-impact-report.pdf",
+"gapinc-prod-a6bndyfubmc5d9ey.z03.azurefd.net/gapmedia/gapcorporatesite/media/images/impact/2025_gap-inc-impact-report_1.pdf",
+"gapinc-prod-a6bndyfubmc5d9ey.z03.azurefd.net/gapmedia/gapcorporatesite/media/images/values/sustainability/documents/2023/gap-inc-esg-report-2022.pdf"
+],
+"refused": false
+},
+{
+"allowed": true,
+"hosts": [
+"manager.wisdomir.com"
+],
+"id": "anta",
+"known": [
+"manager.wisdomir.com/files/394/2025/0331/20260302165013_42951372_en.pdf"
+],
+"name": "Anta Sports",
+"newest": 2024,
+"page": "https://esg.anta.com/en/esgreports",
+"read": [],
+"refused": false
+},
+{
+"allowed": true,
+"hosts": [
+"corporate.lululemon.com",
+"images.lululemon.com"
+],
+"id": "lululemon",
+"known": [
+"corporate.lululemon.com/~/media/files/l/lululemon/our-impact/2020-impact-agenda.pdf",
+"corporate.lululemon.com/~/media/files/l/lululemon/our-impact/reporting-and-disclosure/2022-lululemon-impact-report.pdf",
+"corporate.lululemon.com/~/media/files/l/lululemon/our-impact/reporting-and-disclosure/2024-impact-report.pdf",
+"corporate.lululemon.com/~/media/files/l/lululemon/our-impact/reporting-and-disclosure/2025-impact-report.pdf",
+"corporate.lululemon.com/~/media/files/l/lululemon/our-impact/reporting-and-disclosure/impact-agenda-2030.pdf",
+"corporate.lululemon.com/~/media/files/l/lululemon/our-impact/reporting-and-disclosure/lululemon-impact-report-2022.pdf",
+"images.lululemon.com/is/content/lululemon/emea salesforce/2024/q4/impact report/lululemon-impact-report-2023.pdf"
+],
+"name": "lululemon",
+"newest": 2025,
+"page": "https://corporate.lululemon.com/our-impact/reporting-and-governance/reporting-and-disclosure",
+"read": [
+"corporate.lululemon.com/~/media/files/l/lululemon/our-impact/2020-impact-agenda.pdf",
+"corporate.lululemon.com/~/media/files/l/lululemon/our-impact/reporting-and-disclosure/2024-impact-report.pdf",
+"corporate.lululemon.com/~/media/files/l/lululemon/our-impact/reporting-and-disclosure/2025-impact-report.pdf",
+"corporate.lululemon.com/~/media/files/l/lululemon/our-impact/reporting-and-disclosure/impact-agenda-2030.pdf",
+"images.lululemon.com/is/content/lululemon/emea salesforce/2024/q4/impact report/lululemon-impact-report-2023.pdf"
+],
+"refused": false
+},
+{
+"allowed": true,
+"hosts": [
+"d1io3yog0oux5.cloudfront.net"
+],
+"id": "vf",
+"known": [
+"d1io3yog0oux5.cloudfront.net/vfc/files/live-import/documents/sustainability/resources/vf_2018_made_for_change_report_low_res.pdf",
+"d1io3yog0oux5.cloudfront.net/vfc/files/live-import/documents/sustainability/resources/vf_corp_sustainability_pdf_18_digital.pdf",
+"d1io3yog0oux5.cloudfront.net/vfc/files/live-import/documents/sustainability/resources/vf_fy2020_made_for_change_report_final.pdf",
+"d1io3yog0oux5.cloudfront.net/vfc/files/live-import/documents/sustainability/resources/vf_fy2022_made_for_change_report_final.pdf",
+"d1io3yog0oux5.cloudfront.net/vfc/files/live-import/documents/sustainability/resources/vf_fy2023_environmental_social_responsibility_report_final.pdf",
+"d1io3yog0oux5.cloudfront.net/vfc/files/live-import/pages/responsibility/vf_fy25_environmental_social_responsibility_report_final.pdf",
+"d1io3yog0oux5.cloudfront.net/vfc/files/live-import/pages/vfc/db/436/description/20251010/fy2024_environmental_social_responsibility_report.pdf"
+],
+"name": "VF Corporation",
+"newest": 2025,
+"page": "https://www.vfc.com/responsibility/governance/reporting-data/reporting-archive",
+"read": [],
+"refused": false
+},
+{
+"allowed": false,
+"hosts": [
+"www.nextplc.co.uk"
+],
+"id": "next",
+"known": [
+"nextplc.co.uk/~/media/files/n/next-plc-v2/documents/corporate-responsibility/corporate-responsibility-report-2024.pdf",
+"nextplc.co.uk/~/media/files/n/next-plc-v2/documents/cr-reports/cr-2017.pdf",
+"nextplc.co.uk/~/media/files/n/next-plc-v2/documents/cr-reports/cr-2019.pdf",
+"nextplc.co.uk/~/media/files/n/next-plc-v2/documents/cr-reports/next-cr-report-2021.pdf",
+"nextplc.co.uk/~/media/files/n/next-plc-v2/documents/cr-reports/next-cr-report-2022.pdf",
+"nextplc.co.uk/~/media/files/n/next-plc-v2/documents/cr-reports/next-cr-report-2023.pdf",
+"nextplc.co.uk/~/media/files/n/next-plc-v4/about-next/corporate-responsibility-report-2025.pdf",
+"nextplc.co.uk/~/media/files/n/next-plc-v4/about-next/corporate-responsibility/cr-report/cr-2020.pdf",
+"nextplc.co.uk/~/media/files/n/next-plc-v4/documents/corporate-responsibility/corporate-responsibility-report-2026.pdf"
+],
+"name": "Next",
+"newest": 2026,
+"page": "https://www.nextplc.co.uk/corporate-responsibility",
+"read": [
+"nextplc.co.uk/~/media/files/n/next-plc-v2/documents/corporate-responsibility/corporate-responsibility-report-2024.pdf",
+"nextplc.co.uk/~/media/files/n/next-plc-v2/documents/cr-reports/cr-2017.pdf",
+"nextplc.co.uk/~/media/files/n/next-plc-v2/documents/cr-reports/cr-2019.pdf",
+"nextplc.co.uk/~/media/files/n/next-plc-v2/documents/cr-reports/next-cr-report-2021.pdf",
+"nextplc.co.uk/~/media/files/n/next-plc-v2/documents/cr-reports/next-cr-report-2022.pdf",
+"nextplc.co.uk/~/media/files/n/next-plc-v2/documents/cr-reports/next-cr-report-2023.pdf",
+"nextplc.co.uk/~/media/files/n/next-plc-v4/about-next/corporate-responsibility-report-2025.pdf",
+"nextplc.co.uk/~/media/files/n/next-plc-v4/about-next/corporate-responsibility/cr-report/cr-2020.pdf",
+"nextplc.co.uk/~/media/files/n/next-plc-v4/documents/corporate-responsibility/corporate-responsibility-report-2026.pdf"
+],
+"refused": false
+},
+{
+"allowed": false,
+"hosts": [
+"www.pvh.com"
+],
+"id": "pvh",
+"known": [
+"pvh.com/-/media/files/pvh/responsibility/pvh-cr-report-2015.pdf",
+"pvh.com/-/media/files/pvh/responsibility/pvh-cr-report-2016.pdf",
+"pvh.com/-/media/files/pvh/responsibility/pvh-cr-report-2017.pdf",
+"pvh.com/-/media/files/pvh/responsibility/pvh-cr-report-2018.pdf",
+"pvh.com/-/media/files/pvh/responsibility/pvh-cr-report-2019.pdf",
+"pvh.com/-/media/files/pvh/responsibility/pvh-cr-report-2020.pdf",
+"pvh.com/-/media/files/pvh/responsibility/pvh-cr-report-2021.pdf",
+"pvh.com/-/media/files/pvh/responsibility/pvh-cr-report-2022.pdf",
+"pvh.com/-/media/files/pvh/responsibility/pvh-cr-report-2023.pdf",
+"pvh.com/-/media/files/pvh/responsibility/pvh-cr-report-2024.pdf",
+"pvh.com/-/media/files/pvh/responsibility/pvh-cr-report-2025.pdf"
+],
+"name": "PVH",
+"newest": 2025,
+"page": "https://www.pvh.com/responsibility/resources",
+"read": [
+"pvh.com/-/media/files/pvh/responsibility/pvh-cr-report-2015.pdf",
+"pvh.com/-/media/files/pvh/responsibility/pvh-cr-report-2016.pdf",
+"pvh.com/-/media/files/pvh/responsibility/pvh-cr-report-2017.pdf",
+"pvh.com/-/media/files/pvh/responsibility/pvh-cr-report-2018.pdf",
+"pvh.com/-/media/files/pvh/responsibility/pvh-cr-report-2019.pdf",
+"pvh.com/-/media/files/pvh/responsibility/pvh-cr-report-2020.pdf",
+"pvh.com/-/media/files/pvh/responsibility/pvh-cr-report-2021.pdf",
+"pvh.com/-/media/files/pvh/responsibility/pvh-cr-report-2022.pdf",
+"pvh.com/-/media/files/pvh/responsibility/pvh-cr-report-2023.pdf",
+"pvh.com/-/media/files/pvh/responsibility/pvh-cr-report-2024.pdf",
+"pvh.com/-/media/files/pvh/responsibility/pvh-cr-report-2025.pdf"
+],
+"refused": false
+},
+{
+"allowed": true,
+"hosts": [
+"about.puma.com"
+],
+"id": "puma",
+"known": [
+"about.puma.com/sites/default/files/documents/pdf/puma-annual-report-2020.pdf",
+"about.puma.com/sites/default/files/documents/pdf/puma-annual-report-2021.pdf",
+"about.puma.com/sites/default/files/documents/pdf/puma-annual-report-2025-en.pdf",
+"about.puma.com/sites/default/files/documents/pdf/puma-ar-2019-annual-report.pdf",
+"about.puma.com/sites/default/files/documents/pdf/puma-voluntary-sustainability-report-2024.pdf"
+],
+"name": "PUMA",
+"newest": 2025,
+"page": "https://about.puma.com/en/sustainability/reporting",
+"read": [],
+"refused": false
+},
+{
+"allowed": false,
+"hosts": [
+"corporate.ralphlauren.com"
+],
+"id": "ralphlauren",
+"known": [
+"corporate.ralphlauren.com/on/demandware.static/-/sites-ralphlauren_corporate-library/default/dw29d7c994/documents/ralph_lauren_2019_global_citizenship.pdf",
+"corporate.ralphlauren.com/on/demandware.static/-/sites-ralphlauren_corporate-library/default/dw56c487da/documents/2023_reports_and_policies/rl-2023-gcsreport.pdf",
+"corporate.ralphlauren.com/on/demandware.static/-/sites-ralphlauren_corporate-library/default/dw7119005d/documents/2022-rl-gcsreport.pdf",
+"corporate.ralphlauren.com/on/demandware.static/-/sites-ralphlauren_corporate-library/default/dw73a05a22/img/202608/reports-policies/2026-rl-gcsreport.pdf",
+"corporate.ralphlauren.com/on/demandware.static/-/sites-ralphlauren_corporate-library/default/dw95dc0796/documents/2024_reports_and_policies/rl-2024-gcsreport.pdf",
+"corporate.ralphlauren.com/on/demandware.static/-/sites-ralphlauren_corporate-library/default/dwd8688705/documents/2020_global_citizenship_sustainability_report.pdf",
+"corporate.ralphlauren.com/on/demandware.static/-/sites-ralphlauren_corporate-library/default/dweb5e61b2/documents/2025_reports_and_policies/rl-2025-gcsreport.pdf",
+"corporate.ralphlauren.com/on/demandware.static/-/sites-ralphlauren_corporate-library/default/dwee986973/documents/2021_global_citizenship_&_sustainability_report.pdf"
+],
+"name": "Ralph Lauren",
+"newest": 2026,
+"page": "https://corporate.ralphlauren.com/reports-and-policies",
+"read": [
+"corporate.ralphlauren.com/on/demandware.static/-/sites-ralphlauren_corporate-library/default/dw29d7c994/documents/ralph_lauren_2019_global_citizenship.pdf",
+"corporate.ralphlauren.com/on/demandware.static/-/sites-ralphlauren_corporate-library/default/dw56c487da/documents/2023_reports_and_policies/rl-2023-gcsreport.pdf",
+"corporate.ralphlauren.com/on/demandware.static/-/sites-ralphlauren_corporate-library/default/dw7119005d/documents/2022-rl-gcsreport.pdf",
+"corporate.ralphlauren.com/on/demandware.static/-/sites-ralphlauren_corporate-library/default/dw73a05a22/img/202608/reports-policies/2026-rl-gcsreport.pdf",
+"corporate.ralphlauren.com/on/demandware.static/-/sites-ralphlauren_corporate-library/default/dw95dc0796/documents/2024_reports_and_policies/rl-2024-gcsreport.pdf",
+"corporate.ralphlauren.com/on/demandware.static/-/sites-ralphlauren_corporate-library/default/dwd8688705/documents/2020_global_citizenship_sustainability_report.pdf",
+"corporate.ralphlauren.com/on/demandware.static/-/sites-ralphlauren_corporate-library/default/dweb5e61b2/documents/2025_reports_and_policies/rl-2025-gcsreport.pdf",
+"corporate.ralphlauren.com/on/demandware.static/-/sites-ralphlauren_corporate-library/default/dwee986973/documents/2021_global_citizenship_&_sustainability_report.pdf"
+],
+"refused": false
+},
+{
+"allowed": false,
+"hosts": [
+"www.pouchen.com"
+],
+"id": "pouchen",
+"known": [
+"pouchen.com/download/corp-governance/2015 pcc csr report-en.pdf",
+"pouchen.com/download/corp-governance/2016 pcc csr report-en.pdf",
+"pouchen.com/download/corp-governance/2017 pcc csr report-en.pdf",
+"pouchen.com/download/corp-governance/2018 pcc csr report-en.pdf",
+"pouchen.com/download/corp-governance/2019 pcc csr report-en.pdf",
+"pouchen.com/download/corp-governance/2020 pcc csr report-en.pdf",
+"pouchen.com/download/corp-governance/2021 pcc sustainability report-en.pdf",
+"pouchen.com/download/corp-governance/2022 pcc sustainability report-en.pdf",
+"pouchen.com/download/corp-governance/2023 pcc sustainability report-en.pdf",
+"pouchen.com/download/corp-governance/2024 pcc sustainability report-en_1.pdf",
+"pouchen.com/download/corp-governance/2025 pcc sustainability report-en.pdf"
+],
+"name": "Pou Chen",
+"newest": 2025,
+"page": "https://www.pouchen.com/index.php/en/esg/reports",
+"read": [
+"pouchen.com/download/corp-governance/2015 pcc csr report-en.pdf",
+"pouchen.com/download/corp-governance/2016 pcc csr report-en.pdf",
+"pouchen.com/download/corp-governance/2017 pcc csr report-en.pdf",
+"pouchen.com/download/corp-governance/2018 pcc csr report-en.pdf",
+"pouchen.com/download/corp-governance/2019 pcc csr report-en.pdf",
+"pouchen.com/download/corp-governance/2020 pcc csr report-en.pdf",
+"pouchen.com/download/corp-governance/2021 pcc sustainability report-en.pdf",
+"pouchen.com/download/corp-governance/2022 pcc sustainability report-en.pdf",
+"pouchen.com/download/corp-governance/2023 pcc sustainability report-en.pdf",
+"pouchen.com/download/corp-governance/2024 pcc sustainability report-en_1.pdf",
+"pouchen.com/download/corp-governance/2025 pcc sustainability report-en.pdf"
+],
+"refused": false
+},
+{
+"allowed": true,
+"hosts": [
+"www.smurfitkappa.com",
+"www.smurfitwestrock.com",
+"www.westrock.com"
+],
+"id": "smurfitwestrock",
+"known": [
+"smurfitkappa.com/br/-/m/files/publications---global/sr-2024-downloads/smurfit_westrock_sustainability_report_2024.pdf",
+"smurfitwestrock.com/-/m/files/publications---global/sr-2025-downloads/smurfit_westrock_sustainability_report_2025.pdf",
+"smurfitwestrock.com/-/m/files/publications---global/sustainability-reports/smurfit_kappa_sdr_2015-sustainability_in_every_fibre.pdf",
+"smurfitwestrock.com/-/m/files/publications---global/sustainability-reports/smurfit_kappa_sustainability_report_2018.pdf",
+"smurfitwestrock.com/-/m/files/publications---global/sustainability-reports/smurfit_kappa_sustainable_development_report_2016.pdf",
+"smurfitwestrock.com/-/m/files/publications---global/sustainability-reports/smurfit_kappa_sustainable_development_report_2017.pdf",
+"smurfitwestrock.com/-/m/files/publications---global/sustainability-reports/smurfit_kappa_sustainable_development_report_2019.pdf",
+"smurfitwestrock.com/-/m/files/publications---global/sustainability-reports/smurfit_kappa_sustainable_development_report_2020.pdf",
+"smurfitwestrock.com/-/m/files/publications---global/sustainability-reports/smurfit_kappa_sustainable_development_report_2021.pdf",
+"smurfitwestrock.com/-/m/files/publications---global/sustainability-reports/smurfit_kappa_sustainable_development_report_2022.pdf",
+"smurfitwestrock.com/-/m/files/publications---global/sustainability-reports/smurfit_kappa_sustainable_development_report_2023.pdf",
+"smurfitwestrock.com/uk/-/m/files/smurfit-westrock/archive/sustainability-report-wrk/westrock-sustainability-report-2023.pdf",
+"westrock.com/-/media/pdf/sustainability/westrock-2021-sustainability-report.pdf",
+"westrock.com/-/media/pdf/sustainability/westrock-sustainability-report-2022-pdf.pdf"
+],
+"name": "Smurfit Westrock",
+"newest": 2025,
+"page": "https://www.smurfitwestrock.com/sustainability/reporting",
+"read": [
+"smurfitkappa.com/br/-/m/files/publications---global/sr-2024-downloads/smurfit_westrock_sustainability_report_2024.pdf",
+"smurfitwestrock.com/-/m/files/publications---global/sr-2025-downloads/smurfit_westrock_sustainability_report_2025.pdf",
+"smurfitwestrock.com/-/m/files/publications---global/sustainability-reports/smurfit_kappa_sdr_2015-sustainability_in_every_fibre.pdf",
+"smurfitwestrock.com/-/m/files/publications---global/sustainability-reports/smurfit_kappa_sustainability_report_2018.pdf",
+"smurfitwestrock.com/-/m/files/publications---global/sustainability-reports/smurfit_kappa_sustainable_development_report_2016.pdf",
+"smurfitwestrock.com/-/m/files/publications---global/sustainability-reports/smurfit_kappa_sustainable_development_report_2017.pdf",
+"smurfitwestrock.com/-/m/files/publications---global/sustainability-reports/smurfit_kappa_sustainable_development_report_2019.pdf",
+"smurfitwestrock.com/-/m/files/publications---global/sustainability-reports/smurfit_kappa_sustainable_development_report_2020.pdf",
+"smurfitwestrock.com/-/m/files/publications---global/sustainability-reports/smurfit_kappa_sustainable_development_report_2021.pdf",
+"smurfitwestrock.com/-/m/files/publications---global/sustainability-reports/smurfit_kappa_sustainable_development_report_2022.pdf",
+"smurfitwestrock.com/-/m/files/publications---global/sustainability-reports/smurfit_kappa_sustainable_development_report_2023.pdf",
+"smurfitwestrock.com/uk/-/m/files/smurfit-westrock/archive/sustainability-report-wrk/westrock-sustainability-report-2023.pdf"
+],
+"refused": false
+},
+{
+"allowed": true,
+"hosts": [
+"www.internationalpaper.com"
+],
+"id": "ip",
+"known": [
+"internationalpaper.com/sites/default/files/file/2025-04/ip_sustainability report_2024.pdf"
+],
+"name": "International Paper",
+"newest": 2024,
+"page": "https://www.internationalpaper.com/reports",
+"read": [],
+"refused": false
+},
+{
+"allowed": false,
+"hosts": [
+"assets.ctfassets.net",
+"downloads.ctfassets.net"
+],
+"id": "amcor",
+"known": [
+"assets.ctfassets.net/f7tuyt85vtoa/1ukfassrznbbitguu7t6ka/a93921d72a70d2025f5e3cee6068804a/amcor_sustainability_report_2020_final.pdf",
+"assets.ctfassets.net/f7tuyt85vtoa/2gxggo4uouc2mwmkoewgcq/926d6542da000c22d5bb4e285aa43d28/2016-sustainablity-gri-report.pdf",
+"assets.ctfassets.net/f7tuyt85vtoa/2xwtmlsjlneojvpyibv5fv/1fb3a94807cbfed5c01666a26a0e056a/amcor_sustainability_report_2021_full_report_interactive_sp_v2.pdf",
+"assets.ctfassets.net/f7tuyt85vtoa/335ofzuc1ox9ojseleaqw1/6915952a12c7aecefd715bb0d5841fed/amcor_fy25_sustainability_report_.pdf",
+"assets.ctfassets.net/f7tuyt85vtoa/3frqwoxmr2wsprd56xkbjx/f1c9113b8b174d80f0d33cdb46ba64cf/berry-global-annual-sustainability-report-2023-v4.pdf",
+"assets.ctfassets.net/f7tuyt85vtoa/3s0eznlmgsmsuwiaa0qgke/bc1e24a43a12d7353735d816e3dfd522/amcor-2017-gri-report.pdf",
+"assets.ctfassets.net/f7tuyt85vtoa/3xumcwncv4yubsilolz3ee/655a028a95896ff00c764547da185a17/1_amcor_sustainability_report_2022_full_report_web_sp.pdf",
+"assets.ctfassets.net/f7tuyt85vtoa/4k2md0hoozpozmlc9klif8/3ec5a77678f7238f4a96fd25ab35e54e/amcor-2019-gri-sustainability-report.pdf",
+"assets.ctfassets.net/f7tuyt85vtoa/lapnutoubau8yaiqg24ca/1bb39b21e585ace406e02d7fd70618d6/amcor_sustainability_2018_gri_report.pdf",
+"downloads.ctfassets.net/f7tuyt85vtoa/1m1uokoxwjpk8gh2uajjso/3ab6b4c2c3ee6e3c3da5877e52b94ac0/amcor_sustainability_report_2024_aw_12-11-2024__3_.pdf",
+"downloads.ctfassets.net/f7tuyt85vtoa/29mvjx477vxeuelwkrinqc/380b1c563728d748b7003a6c6fe48503/amcor_sustainability_report_2023_011123_full.pdf",
+"downloads.ctfassets.net/f7tuyt85vtoa/4w1v5gfpvrbka5sznezkpj/6f087532f1ab181193d8b4051beee7d8/berry-esg-annual-sustainabilty-report-2022-v6.pdf",
+"downloads.ctfassets.net/f7tuyt85vtoa/6kyh8tysilfdk0ohyr1wv7/68da086c2b43561f8983a67e1bd682c4/berry-sustainability-report-2024-short.pdf",
+"downloads.ctfassets.net/f7tuyt85vtoa/7teycgqewqtsswwazbf97o/da7e35dee8b17d33c4693bed3fd7c74b/amcor_sustainability_report_fy26.pdf"
+],
+"name": "Amcor",
+"newest": 2026,
+"page": "https://www.amcor.com/sustainability/sustainability-report/reports-data",
+"read": [
+"assets.ctfassets.net/f7tuyt85vtoa/1ukfassrznbbitguu7t6ka/a93921d72a70d2025f5e3cee6068804a/amcor_sustainability_report_2020_final.pdf",
+"assets.ctfassets.net/f7tuyt85vtoa/2gxggo4uouc2mwmkoewgcq/926d6542da000c22d5bb4e285aa43d28/2016-sustainablity-gri-report.pdf",
+"assets.ctfassets.net/f7tuyt85vtoa/2xwtmlsjlneojvpyibv5fv/1fb3a94807cbfed5c01666a26a0e056a/amcor_sustainability_report_2021_full_report_interactive_sp_v2.pdf",
+"assets.ctfassets.net/f7tuyt85vtoa/335ofzuc1ox9ojseleaqw1/6915952a12c7aecefd715bb0d5841fed/amcor_fy25_sustainability_report_.pdf",
+"assets.ctfassets.net/f7tuyt85vtoa/3frqwoxmr2wsprd56xkbjx/f1c9113b8b174d80f0d33cdb46ba64cf/berry-global-annual-sustainability-report-2023-v4.pdf",
+"assets.ctfassets.net/f7tuyt85vtoa/3s0eznlmgsmsuwiaa0qgke/bc1e24a43a12d7353735d816e3dfd522/amcor-2017-gri-report.pdf",
+"assets.ctfassets.net/f7tuyt85vtoa/3xumcwncv4yubsilolz3ee/655a028a95896ff00c764547da185a17/1_amcor_sustainability_report_2022_full_report_web_sp.pdf",
+"assets.ctfassets.net/f7tuyt85vtoa/4k2md0hoozpozmlc9klif8/3ec5a77678f7238f4a96fd25ab35e54e/amcor-2019-gri-sustainability-report.pdf",
+"assets.ctfassets.net/f7tuyt85vtoa/lapnutoubau8yaiqg24ca/1bb39b21e585ace406e02d7fd70618d6/amcor_sustainability_2018_gri_report.pdf",
+"downloads.ctfassets.net/f7tuyt85vtoa/1m1uokoxwjpk8gh2uajjso/3ab6b4c2c3ee6e3c3da5877e52b94ac0/amcor_sustainability_report_2024_aw_12-11-2024__3_.pdf",
+"downloads.ctfassets.net/f7tuyt85vtoa/29mvjx477vxeuelwkrinqc/380b1c563728d748b7003a6c6fe48503/amcor_sustainability_report_2023_011123_full.pdf",
+"downloads.ctfassets.net/f7tuyt85vtoa/4w1v5gfpvrbka5sznezkpj/6f087532f1ab181193d8b4051beee7d8/berry-esg-annual-sustainabilty-report-2022-v6.pdf",
+"downloads.ctfassets.net/f7tuyt85vtoa/6kyh8tysilfdk0ohyr1wv7/68da086c2b43561f8983a67e1bd682c4/berry-sustainability-report-2024-short.pdf",
+"downloads.ctfassets.net/f7tuyt85vtoa/7teycgqewqtsswwazbf97o/da7e35dee8b17d33c4693bed3fd7c74b/amcor_sustainability_report_fy26.pdf"
+],
+"refused": false
+},
+{
+"allowed": false,
+"hosts": [
+"www.tetrapak.com"
+],
+"id": "tetrapak",
+"known": [
+"tetrapak.com/content/dam/tetrapak/publicweb/gb/en/sustainability/documents/sustainability-report2020.pdf",
+"tetrapak.com/content/dam/tetrapak/publicweb/gb/en/sustainability/fy25-sustainability-/documents/tetra-pak-sustainability-report-fy25.pdf",
+"tetrapak.com/content/dam/tetrapak/publicweb/gb/en/sustainability/reporting-and-performance-data/tetrapak_sustainabilityreport_fy24.pdf",
+"tetrapak.com/content/dam/tetrapak/publicweb/us/en/sustainability/fy23-sustainability-report/sustainability-reportfy23_2024_combined.pdf"
+],
+"name": "Tetra Laval",
+"newest": 2025,
+"page": "https://www.tetrapak.com/en-us/sustainability/measuring-and-impact/sustainability-reports",
+"read": [
+"tetrapak.com/content/dam/tetrapak/publicweb/gb/en/sustainability/documents/sustainability-report2020.pdf",
+"tetrapak.com/content/dam/tetrapak/publicweb/gb/en/sustainability/fy25-sustainability-/documents/tetra-pak-sustainability-report-fy25.pdf",
+"tetrapak.com/content/dam/tetrapak/publicweb/gb/en/sustainability/reporting-and-performance-data/tetrapak_sustainabilityreport_fy24.pdf",
+"tetrapak.com/content/dam/tetrapak/publicweb/us/en/sustainability/fy23-sustainability-report/sustainability-reportfy23_2024_combined.pdf"
+],
+"refused": false
+},
+{
+"allowed": true,
+"hosts": [
+"d1io3yog0oux5.cloudfront.net",
+"www.ball.com"
+],
+"id": "ball",
+"known": [
+"ball.com/getattachment/6e281e99-3361-4f4a-a964-ac312986bdf4/ball-sr20-web_final.pdf",
+"ball.com/sustainability/sustainability-reporting/downloads",
+"d1io3yog0oux5.cloudfront.net/_ec7fb26be719999148cc29726c1ab604/ball/db/966/9523/annual_report/ball-2021-combined-report.pdf",
+"d1io3yog0oux5.cloudfront.net/_ec7fb26be719999148cc29726c1ab604/ball/db/966/9524/annual_report/ball2022_cr_pdf_031423-final1.pdf",
+"d1io3yog0oux5.cloudfront.net/_ec7fb26be719999148cc29726c1ab604/ball/db/966/9525/annual_report/2023-combined-report-1.pdf",
+"d1io3yog0oux5.cloudfront.net/_ec7fb26be719999148cc29726c1ab604/ball/db/966/9755/annual_report/combined-report-2024.pdf",
+"d1io3yog0oux5.cloudfront.net/_ec7fb26be719999148cc29726c1ab604/ball/db/966/9781/annual_report/ball_2025_combined_report+(1).pdf"
+],
+"name": "Ball",
+"newest": 2025,
+"page": "https://investors.ball.com/company-information/annual-reports",
+"read": [],
+"refused": false
+},
+{
+"allowed": false,
+"hosts": [
+"www.ojiholdings.co.jp"
+],
+"id": "oji",
+"known": [
+"ojiholdings.co.jp/en/uploads/docs/oji_integrated_report_2024_en_20251001.pdf",
+"ojiholdings.co.jp/en/uploads/ir/docs/2019_all_en.pdf",
+"ojiholdings.co.jp/en/uploads/ir/docs/2020_all_en.pdf",
+"ojiholdings.co.jp/en/uploads/ir/docs/2021_all_en.pdf",
+"ojiholdings.co.jp/en/uploads/ir/docs/2022_all_a3_en.pdf",
+"ojiholdings.co.jp/en/uploads/ir/docs/2023_all_a3_en.pdf",
+"ojiholdings.co.jp/en/uploads/ir/docs/integratedreport_2026_en.pdf",
+"ojiholdings.co.jp/en/uploads/ir/docs/ojigroup_integratedreport_2025_en_20251204.pdf"
+],
+"name": "Oji Holdings",
+"newest": 2026,
+"page": "https://www.ojiholdings.co.jp/en/ir/library/integrated/",
+"read": [
+"ojiholdings.co.jp/en/uploads/docs/oji_integrated_report_2024_en_20251001.pdf",
+"ojiholdings.co.jp/en/uploads/ir/docs/2019_all_en.pdf",
+"ojiholdings.co.jp/en/uploads/ir/docs/2020_all_en.pdf",
+"ojiholdings.co.jp/en/uploads/ir/docs/2021_all_en.pdf",
+"ojiholdings.co.jp/en/uploads/ir/docs/2022_all_a3_en.pdf",
+"ojiholdings.co.jp/en/uploads/ir/docs/2023_all_a3_en.pdf",
+"ojiholdings.co.jp/en/uploads/ir/docs/integratedreport_2026_en.pdf",
+"ojiholdings.co.jp/en/uploads/ir/docs/ojigroup_integratedreport_2025_en_20251204.pdf"
+],
+"refused": false
+},
+{
+"allowed": false,
+"hosts": [
+"www.crowncork.com"
+],
+"id": "crown",
+"known": [
+"crowncork.com/sites/default/files/2022-08/crown_2021-sustainability-report.pdf",
+"crowncork.com/sites/default/files/2022-10/crown-2015-sustainability-report.pdf",
+"crowncork.com/sites/default/files/2022-12/2017-sustainability-report-crown.pdf",
+"crowncork.com/sites/default/files/2024-08/2022crownsustainabilityreport.pdf",
+"crowncork.com/sites/default/files/2024-08/crownsustainabilityreport2023_0.pdf",
+"crowncork.com/sites/default/files/2024-10/2019crown_sustainabilityreport.pdf",
+"crowncork.com/sites/default/files/2025-06/crown holdings_sustainability report_2024.pdf",
+"crowncork.com/sites/default/files/2026-10/crownsustreport25_v_0.pdf"
+],
+"name": "Crown Holdings",
+"newest": 2025,
+"page": "https://www.crowncork.com/sustainability/reporting/all-reports",
+"read": [
+"crowncork.com/sites/default/files/2022-08/crown_2021-sustainability-report.pdf",
+"crowncork.com/sites/default/files/2022-10/crown-2015-sustainability-report.pdf",
+"crowncork.com/sites/default/files/2022-12/2017-sustainability-report-crown.pdf",
+"crowncork.com/sites/default/files/2024-08/2022crownsustainabilityreport.pdf",
+"crowncork.com/sites/default/files/2024-08/crownsustainabilityreport2023_0.pdf",
+"crowncork.com/sites/default/files/2024-10/2019crown_sustainabilityreport.pdf",
+"crowncork.com/sites/default/files/2025-06/crown holdings_sustainability report_2024.pdf",
+"crowncork.com/sites/default/files/2026-10/crownsustreport25_v_0.pdf"
+],
+"refused": false
+},
+{
+"allowed": false,
+"hosts": [
+"www.ndpaper.com"
+],
+"id": "ninedragons",
+"known": [
+"ndpaper.com/en/esg/esg/esr2016.pdf",
+"ndpaper.com/en/esg/esg/esr2017.pdf",
+"ndpaper.com/en/esg/esg/esr2018.pdf",
+"ndpaper.com/en/esg/esg/esr2019.pdf",
+"ndpaper.com/en/esg/esg/esr2020.pdf",
+"ndpaper.com/en/esg/esg/esr2021.pdf",
+"ndpaper.com/en/esg/esg/esr2022.pdf",
+"ndpaper.com/en/esg/esg/esr2023.pdf",
+"ndpaper.com/en/esg/esg/esr2024.pdf",
+"ndpaper.com/en/esg/esg/esr2025.pdf",
+"ndpaper.com/en/esg/esg/esr2026.pdf"
+],
+"name": "Nine Dragons Paper",
+"newest": 2026,
+"page": "https://www.ndpaper.com/en/esg/esg.php",
+"read": [
+"ndpaper.com/en/esg/esg/esr2016.pdf",
+"ndpaper.com/en/esg/esg/esr2017.pdf",
+"ndpaper.com/en/esg/esg/esr2018.pdf",
+"ndpaper.com/en/esg/esg/esr2019.pdf",
+"ndpaper.com/en/esg/esg/esr2020.pdf",
+"ndpaper.com/en/esg/esg/esr2021.pdf",
+"ndpaper.com/en/esg/esg/esr2022.pdf",
+"ndpaper.com/en/esg/esg/esr2023.pdf",
+"ndpaper.com/en/esg/esg/esr2024.pdf",
+"ndpaper.com/en/esg/esg/esr2025.pdf",
+"ndpaper.com/en/esg/esg/esr2026.pdf"
+],
+"refused": false
+},
+{
+"allowed": true,
+"hosts": [
+"www.storaenso.com"
+],
+"id": "storaenso",
+"known": [
+"storaenso.com/-/media/documents/download-center/documents/annual-reports/2019/storaenso_sustainability_2019.ashx",
+"storaenso.com/-/media/documents/download-center/documents/annual-reports/2020/storaenso_annual_report_2020.pdf",
+"storaenso.com/-/media/documents/download-center/documents/annual-reports/2021/storaenso_annual_report_2021.pdf",
+"storaenso.com/-/media/documents/download-center/documents/annual-reports/2022/storaenso_annual_report_2022.pdf",
+"storaenso.com/-/media/documents/download-center/documents/annual-reports/2023/storaenso_annual_report_2023.pdf",
+"storaenso.com/-/media/documents/download-center/documents/annual-reports/2024/storaenso_annual_report_2024.pdf",
+"storaenso.com/-/media/documents/download-center/documents/annual-reports/2025/storaenso_annual_report_2025.pdf"
+],
+"name": "Stora Enso",
+"newest": 2025,
+"page": "https://www.storaenso.com/en/investors/annual-report",
+"read": [
+"storaenso.com/-/media/documents/download-center/documents/annual-reports/2020/storaenso_annual_report_2020.pdf",
+"storaenso.com/-/media/documents/download-center/documents/annual-reports/2021/storaenso_annual_report_2021.pdf",
+"storaenso.com/-/media/documents/download-center/documents/annual-reports/2022/storaenso_annual_report_2022.pdf",
+"storaenso.com/-/media/documents/download-center/documents/annual-reports/2023/storaenso_annual_report_2023.pdf",
+"storaenso.com/-/media/documents/download-center/documents/annual-reports/2024/storaenso_annual_report_2024.pdf",
+"storaenso.com/-/media/documents/download-center/documents/annual-reports/2025/storaenso_annual_report_2025.pdf"
+],
+"refused": false
+},
+{
+"allowed": true,
+"hosts": [
+"www.ardaghgroup.com"
+],
+"id": "ardagh",
+"known": [
+"ardaghgroup.com/_assets/_6cd4db185a6d2b46ebaa2ae23b19ed9a/ardaghgroupcorp/db/3700/36558/file/sustainability-report.pdf",
+"ardaghgroup.com/_assets/_91f001523ac3f0cbb259abfdebc5eec1/ardaghgroupcorp/db/3700/36547/file/05aug26_group_sr25_compressed.pdf",
+"ardaghgroup.com/pdf/sustainability-update-report-2022",
+"ardaghgroup.com/uploads/media-centre/ag_sustainability_report_2024.pdf"
+],
+"name": "Ardagh Group",
+"newest": 2025,
+"page": "https://ir.ardaghgroup.com/financial-results",
+"read": [
+"ardaghgroup.com/_assets/_6cd4db185a6d2b46ebaa2ae23b19ed9a/ardaghgroupcorp/db/3700/36558/file/sustainability-report.pdf",
+"ardaghgroup.com/_assets/_91f001523ac3f0cbb259abfdebc5eec1/ardaghgroupcorp/db/3700/36547/file/05aug26_group_sr25_compressed.pdf"
+],
+"refused": false
+},
+{
+"allowed": false,
+"hosts": [
+"www.packagingcorp.com"
+],
+"id": "pca",
+"known": [
+"packagingcorp.com/filebin/pdf/responsibilityreports/pca_2021_responsibility_report.pdf",
+"packagingcorp.com/filebin/pdf/responsibilityreports/pca_2022_responsibility_report.pdf",
+"packagingcorp.com/filebin/pdf/responsibilityreports/pca_2023_responsibility_report.pdf",
+"packagingcorp.com/filebin/pdf/responsibilityreports/pca_2024_responsibility_report.pdf",
+"packagingcorp.com/filebin/pdf/responsibilityreports/pca_2025_responsibility-report.pdf"
+],
+"name": "Packaging Corporation of America",
+"newest": 2025,
+"page": "https://www.packagingcorp.com/sustainability/responsibility-reports/",
+"read": [
+"packagingcorp.com/filebin/pdf/responsibilityreports/pca_2021_responsibility_report.pdf",
+"packagingcorp.com/filebin/pdf/responsibilityreports/pca_2022_responsibility_report.pdf",
+"packagingcorp.com/filebin/pdf/responsibilityreports/pca_2023_responsibility_report.pdf",
+"packagingcorp.com/filebin/pdf/responsibilityreports/pca_2024_responsibility_report.pdf",
+"packagingcorp.com/filebin/pdf/responsibilityreports/pca_2025_responsibility-report.pdf"
+],
+"refused": false
+},
+{
+"allowed": false,
+"hosts": [
+"www.averydennison.com"
+],
+"id": "avery",
+"known": [
+"averydennison.com/content/dam/avery_dennison/corporate-new/global/english/documents/esg/2025-sustainability-report-final-sept-2026.pdf",
+"averydennison.com/content/dam/avery_dennison/corporate-new/global/english/documents/esg/averydennison_sustainabilityreport_2017_f.pdf",
+"averydennison.com/content/dam/avery_dennison/corporate-new/global/english/documents/integrated-reports/2022-averydennison-integrated-report.pdf",
+"averydennison.com/content/dam/avery_dennison/corporate-new/global/english/documents/integrated-reports/2023-integrated-report--bookmarked.pdf",
+"averydennison.com/content/dam/avery_dennison/corporate-new/global/english/documents/integrated-reports/2024-integrated-report.pdf",
+"averydennison.com/content/dam/avery_dennison/corporate-new/global/english/documents/integrated-reports/2025-integrated-report.pdf",
+"averydennison.com/content/dam/avery_dennison/corporate-new/global/english/documents/integrated-reports/ad-annualreport-2020-web.pdf",
+"averydennison.com/content/dam/avery_dennison/corporate-new/global/english/documents/integrated-reports/ad_2021_integratedsustainability_annual-reports_2022_proxystatement.pdf",
+"averydennison.com/content/dam/avery_dennison/corporate-new/global/english/documents/integrated-reports/averydennision2020_integrated_sustainability_final.pdf"
+],
+"name": "Avery Dennison",
+"newest": 2025,
+"page": "https://www.averydennison.com/en/home/company/reports.html",
+"read": [
+"averydennison.com/content/dam/avery_dennison/corporate-new/global/english/documents/esg/2025-sustainability-report-final-sept-2026.pdf",
+"averydennison.com/content/dam/avery_dennison/corporate-new/global/english/documents/esg/averydennison_sustainabilityreport_2017_f.pdf",
+"averydennison.com/content/dam/avery_dennison/corporate-new/global/english/documents/integrated-reports/2022-averydennison-integrated-report.pdf",
+"averydennison.com/content/dam/avery_dennison/corporate-new/global/english/documents/integrated-reports/2023-integrated-report--bookmarked.pdf",
+"averydennison.com/content/dam/avery_dennison/corporate-new/global/english/documents/integrated-reports/2024-integrated-report.pdf",
+"averydennison.com/content/dam/avery_dennison/corporate-new/global/english/documents/integrated-reports/2025-integrated-report.pdf",
+"averydennison.com/content/dam/avery_dennison/corporate-new/global/english/documents/integrated-reports/ad-annualreport-2020-web.pdf",
+"averydennison.com/content/dam/avery_dennison/corporate-new/global/english/documents/integrated-reports/ad_2021_integratedsustainability_annual-reports_2022_proxystatement.pdf",
+"averydennison.com/content/dam/avery_dennison/corporate-new/global/english/documents/integrated-reports/averydennision2020_integrated_sustainability_final.pdf"
+],
+"refused": false
+},
+{
+"allowed": false,
+"hosts": [
+"www.mondigroup.com"
+],
+"id": "mondi",
+"known": [
+"mondigroup.com/globalassets/mondigroup.com/sustainability/reports-and-publications/2020-and-before-sd/mondi-sustainable-development-report-2015.pdf",
+"mondigroup.com/globalassets/mondigroup.com/sustainability/reports-and-publications/2020-and-before-sd/mondi-sustainable-development-report-2016.pdf",
+"mondigroup.com/globalassets/mondigroup.com/sustainability/reports-and-publications/2020-and-before-sd/mondi-sustainable-development-report-2017.pdf",
+"mondigroup.com/globalassets/mondigroup.com/sustainability/reports-and-publications/2020-and-before-sd/mondi-sustainable-development-report-2018.pdf",
+"mondigroup.com/globalassets/mondigroup.com/sustainability/reports-and-publications/2020-and-before-sd/mondi-sustainable-development-report-2019.pdf",
+"mondigroup.com/globalassets/mondigroup.com/sustainability/reports-and-publications/2020-and-before-sd/mondi-sustainable-development-report-2020.pdf",
+"mondigroup.com/globalassets/mondigroup.com/sustainability/reports-and-publications/2021/mondi-sustainable-development-report-2021.pdf",
+"mondigroup.com/globalassets/mondigroup.com/sustainability/reports-and-publications/2022/mondi-sustainable-development-report-2022-v2.pdf",
+"mondigroup.com/globalassets/mondigroup.com/sustainability/reports-and-publications/2023/annual-report/mondi-group-sustainable-development-report-2023.pdf",
+"mondigroup.com/globalassets/mondigroup.com/sustainability/reports-and-publications/2024/mondi-group-sustainable-development-report-2024.pdf",
+"mondigroup.com/globalassets/mondigroup.com/sustainability/reports-and-publications/2025/mondi-group-sustainable-development-report-2025.pdf"
+],
+"name": "Mondi",
+"newest": 2025,
+"page": "https://www.mondigroup.com/sustainability/reports-and-publications/",
+"read": [
+"mondigroup.com/globalassets/mondigroup.com/sustainability/reports-and-publications/2020-and-before-sd/mondi-sustainable-development-report-2015.pdf",
+"mondigroup.com/globalassets/mondigroup.com/sustainability/reports-and-publications/2020-and-before-sd/mondi-sustainable-development-report-2016.pdf",
+"mondigroup.com/globalassets/mondigroup.com/sustainability/reports-and-publications/2020-and-before-sd/mondi-sustainable-development-report-2017.pdf",
+"mondigroup.com/globalassets/mondigroup.com/sustainability/reports-and-publications/2020-and-before-sd/mondi-sustainable-development-report-2018.pdf",
+"mondigroup.com/globalassets/mondigroup.com/sustainability/reports-and-publications/2020-and-before-sd/mondi-sustainable-development-report-2019.pdf",
+"mondigroup.com/globalassets/mondigroup.com/sustainability/reports-and-publications/2020-and-before-sd/mondi-sustainable-development-report-2020.pdf",
+"mondigroup.com/globalassets/mondigroup.com/sustainability/reports-and-publications/2021/mondi-sustainable-development-report-2021.pdf",
+"mondigroup.com/globalassets/mondigroup.com/sustainability/reports-and-publications/2022/mondi-sustainable-development-report-2022-v2.pdf",
+"mondigroup.com/globalassets/mondigroup.com/sustainability/reports-and-publications/2023/annual-report/mondi-group-sustainable-development-report-2023.pdf",
+"mondigroup.com/globalassets/mondigroup.com/sustainability/reports-and-publications/2024/mondi-group-sustainable-development-report-2024.pdf",
+"mondigroup.com/globalassets/mondigroup.com/sustainability/reports-and-publications/2025/mondi-group-sustainable-development-report-2025.pdf"
+],
+"refused": false
+},
+{
+"allowed": false,
+"hosts": [
+"www.graphicpkg.com"
+],
+"id": "graphicpackaging",
+"known": [
+"graphicpkg.com/custom-content/uploads/2023/10/2022-esg-report.pdf",
+"graphicpkg.com/custom-content/uploads/2023/10/esg-report-2020.pdf",
+"graphicpkg.com/custom-content/uploads/2023/10/esg-report.pdf",
+"graphicpkg.com/custom-content/uploads/2024/06/2021-esg-report.pdf",
+"graphicpkg.com/custom-content/uploads/2024/08/2023_esg_report.pdf",
+"graphicpkg.com/custom-content/uploads/2026/02/2024-graphic-packaging-impact-report.pdf",
+"graphicpkg.com/custom-content/uploads/2026/07/graphicpackaging_2025_impactreport_accessible.pdf"
+],
+"name": "Graphic Packaging",
+"newest": 2025,
+"page": "https://www.graphicpkg.com/sustainability/sustainability-reporting/",
+"read": [
+"graphicpkg.com/custom-content/uploads/2023/10/2022-esg-report.pdf",
+"graphicpkg.com/custom-content/uploads/2023/10/esg-report-2020.pdf",
+"graphicpkg.com/custom-content/uploads/2023/10/esg-report.pdf",
+"graphicpkg.com/custom-content/uploads/2024/06/2021-esg-report.pdf",
+"graphicpkg.com/custom-content/uploads/2024/08/2023_esg_report.pdf",
+"graphicpkg.com/custom-content/uploads/2026/02/2024-graphic-packaging-impact-report.pdf",
+"graphicpkg.com/custom-content/uploads/2026/07/graphicpackaging_2025_impactreport_accessible.pdf"
+],
+"refused": false
+},
+{
+"allowed": false,
+"hosts": [
+"s204.q4cdn.com",
+"www.sonoco.com"
+],
+"id": "sonoco",
+"known": [
+"s204.q4cdn.com/935421280/files/doc_downloads/2026/07/2025_csr_son_073026b.pdf",
+"sonoco.com/sites/default/files/images/pdfs/sonoco-2024csr-fullreport-final.pdf",
+"sonoco.com/sites/default/files/technical-files/18-19 corp resp report_082219.pdf",
+"sonoco.com/sites/default/files/technical-files/son 20-21 corp resp report_072821.pdf",
+"sonoco.com/sites/default/files/technical-files/sonoco-2022-corporate-responsibility-report-final.pdf"
+],
+"name": "Sonoco",
+"newest": 2025,
+"page": "https://investor.sonoco.com/financials/annual-reports/default.aspx",
+"read": [
+"s204.q4cdn.com/935421280/files/doc_downloads/2026/07/2025_csr_son_073026b.pdf",
+"sonoco.com/sites/default/files/images/pdfs/sonoco-2024csr-fullreport-final.pdf",
+"sonoco.com/sites/default/files/technical-files/18-19 corp resp report_082219.pdf",
+"sonoco.com/sites/default/files/technical-files/son 20-21 corp resp report_072821.pdf",
+"sonoco.com/sites/default/files/technical-files/sonoco-2022-corporate-responsibility-report-final.pdf"
+],
+"refused": false
+},
+{
+"allowed": false,
+"hosts": [
+"www.rengo.co.jp"
+],
+"id": "rengo",
+"known": [
+"rengo.co.jp/english/sustainability/library/pdf/databook2023_en.pdf",
+"rengo.co.jp/english/sustainability/library/pdf/databook2024_en.pdf",
+"rengo.co.jp/english/sustainability/library/pdf/databook2025_en.pdf",
+"rengo.co.jp/english/sustainability/library/pdf/houkoku2019_en.pdf",
+"rengo.co.jp/english/sustainability/library/pdf/sustainability_report2020_en.pdf",
+"rengo.co.jp/english/sustainability/library/pdf/sustainability_report2021_en.pdf",
+"rengo.co.jp/english/sustainability/library/pdf/sustainability_report2022_en.pdf"
+],
+"name": "Rengo",
+"newest": 2025,
+"page": "https://www.rengo.co.jp/english/sustainability/library/archives.html",
+"read": [
+"rengo.co.jp/english/sustainability/library/pdf/databook2023_en.pdf",
+"rengo.co.jp/english/sustainability/library/pdf/databook2024_en.pdf",
+"rengo.co.jp/english/sustainability/library/pdf/databook2025_en.pdf",
+"rengo.co.jp/english/sustainability/library/pdf/houkoku2019_en.pdf",
+"rengo.co.jp/english/sustainability/library/pdf/sustainability_report2020_en.pdf",
+"rengo.co.jp/english/sustainability/library/pdf/sustainability_report2021_en.pdf",
+"rengo.co.jp/english/sustainability/library/pdf/sustainability_report2022_en.pdf"
+],
+"refused": false
+},
+{
+"allowed": false,
+"hosts": [
+"www.o-i.com"
+],
+"id": "oi",
+"known": [
+"o-i.com/wp-content/uploads/2022/03/executivereport_english_032222.pdf",
+"o-i.com/wp-content/uploads/2022/09/o-i_sustainability_report_2022_en.pdf",
+"o-i.com/wp-content/uploads/2024/07/2024-sustainability-report-index-english.pdf",
+"o-i.com/wp-content/uploads/2026/10/2026-sustainability-report-english-10.15.26.pdf"
+],
+"name": "O-I Glass",
+"newest": 2025,
+"page": "https://investors.o-i.com/financials/annual-reports/",
+"read": [
+"o-i.com/wp-content/uploads/2022/03/executivereport_english_032222.pdf",
+"o-i.com/wp-content/uploads/2022/09/o-i_sustainability_report_2022_en.pdf",
+"o-i.com/wp-content/uploads/2024/07/2024-sustainability-report-index-english.pdf",
+"o-i.com/wp-content/uploads/2026/10/2026-sustainability-report-english-10.15.26.pdf"
+],
+"refused": false
+},
+{
+"allowed": false,
+"hosts": [
+"www.tskg-hd.com"
+],
+"id": "toyoseikan",
+"known": [
+"tskg-hd.com/en/pdf/sustainability/csr_report/2015csr_web.pdf",
+"tskg-hd.com/en/pdf/sustainability/csr_report/2016csr_web.pdf",
+"tskg-hd.com/en/pdf/sustainability/csr_report/2017csr_web.pdf",
+"tskg-hd.com/en/pdf/sustainability/csr_report/2018csr_web.pdf",
+"tskg-hd.com/en/pdf/sustainability/csr_report/2019csr_web.pdf",
+"tskg-hd.com/en/pdf/sustainability/csr_report/2020csr_web.pdf",
+"tskg-hd.com/en/pdf/sustainability/csr_report/2021csr_web.pdf",
+"tskg-hd.com/en/pdf/sustainability/csr_report/2022sustainability.pdf",
+"tskg-hd.com/en/pdf/sustainability/csr_report/2023sustainability.pdf"
+],
+"name": "Toyo Seikan Group Holdings",
+"newest": 2022,
+"page": "https://www.tskg-hd.com/en/sustainability/csr_report/",
+"read": [
+"tskg-hd.com/en/pdf/sustainability/csr_report/2015csr_web.pdf",
+"tskg-hd.com/en/pdf/sustainability/csr_report/2016csr_web.pdf",
+"tskg-hd.com/en/pdf/sustainability/csr_report/2017csr_web.pdf",
+"tskg-hd.com/en/pdf/sustainability/csr_report/2018csr_web.pdf",
+"tskg-hd.com/en/pdf/sustainability/csr_report/2019csr_web.pdf",
+"tskg-hd.com/en/pdf/sustainability/csr_report/2020csr_web.pdf",
+"tskg-hd.com/en/pdf/sustainability/csr_report/2021csr_web.pdf",
+"tskg-hd.com/en/pdf/sustainability/csr_report/2022sustainability.pdf",
+"tskg-hd.com/en/pdf/sustainability/csr_report/2023sustainability.pdf"
+],
+"refused": false
+},
+{
+"allowed": true,
+"hosts": [
+"content.alpla.com"
+],
+"id": "alpla",
+"known": [
+"content.alpla.com/global/sustainability/reports/pdf/sustainability_report_2015_english.pdf",
+"content.alpla.com/global/sustainability/reports/pdf/sustainability_report_2018_english.pdf",
+"content.alpla.com/global/sustainability/reports/pdf/sustainability_report_2020_english.pdf",
+"content.alpla.com/global/sustainability/reports/pdf/sustainability_report_2021-2022_english.pdf",
+"content.alpla.com/global/sustainability/reports/pdf/sustainability_report_2023-2024_english.pdf",
+"content.alpla.com/global/sustainability/reports/pdf/sustainability_report_2025_english.pdf"
+],
+"name": "ALPLA",
+"newest": 2025,
+"page": "https://sustainability.alpla.com/en/sustainability-report-2025",
+"read": [],
+"refused": false
+},
+{
+"allowed": false,
+"hosts": [
+"www.cclind.com"
+],
+"id": "ccl",
+"known": [
+"cclind.com/wp-content/uploads/2022/07/2021_ccl_sustainability_report_062922.pdf",
+"cclind.com/wp-content/uploads/2025/07/ccl_2024sustainabilityreport_n.pdf",
+"cclind.com/wp-content/uploads/2025/07/ccl_sustainabilityreport_2023_n.pdf",
+"cclind.com/wp-content/uploads/2026/07/ccl_2025_sustainability_report.pdf"
+],
+"name": "CCL Industries",
+"newest": 2025,
+"page": "https://www.cclind.com/sustainability/",
+"read": [
+"cclind.com/wp-content/uploads/2022/07/2021_ccl_sustainability_report_062922.pdf",
+"cclind.com/wp-content/uploads/2025/07/ccl_2024sustainabilityreport_n.pdf",
+"cclind.com/wp-content/uploads/2025/07/ccl_sustainabilityreport_2023_n.pdf",
+"cclind.com/wp-content/uploads/2026/07/ccl_2025_sustainability_report.pdf"
+],
+"refused": false
+}
+]
+}

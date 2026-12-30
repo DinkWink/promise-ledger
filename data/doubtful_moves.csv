@@ -1,0 +1,19 @@
+from_id,to_id,why
+kao_2021-e0225,kao_2022-e0236,The older quote is scrambled in the report's text.
+nike_2015-e0069,nike_2017-e0098,The date changed from calendar year 2020 to fiscal year 2020.
+pg_2020-e1723,pg_2021-e1746,The newer statement is a forecast of when the goal will be reached.
+pg_2021-e1746,pg_2022-e1763,The older statement is a forecast of when the goal will be reached.
+colgate_2017-e0040,colgate_2023-e0077,The two goals use different baselines.
+pepsico_2020-e0283,pepsico_2021-e0342,The numbers are estimates of what one product will save.
+pvh_2020-e0097,pvh_2021-e0139,The first statement promises to create a science-based target. The second announces a strategy and target.
+ninedragons_2021-e0007,ninedragons_2022-e0010,"A level to keep in FY2022 and FY2025 became a new, higher level for FY2030, which may be a next target."
+oji_2024-e0713,oji_2025-e0745,"The counting period also changed, from 2024 to 2033 to FY2019 to FY2040, so the second may be a further milestone."
+oji_2024-e0714,oji_2025-e0744,"The counting period also changed, from 2024 to 2033 to FY2019 to FY2040, so the second may be a further milestone."
+oji_2024-e0719,oji_2025-e0747,"The counting period also changed, from 2024 to 2033 to FY2019 to FY2040, so the second may be a further milestone."
+hermes_2022-e0094,hermes_2024-e0136,Sites “involved in biodiversity actions” became sites taking part in a diagnostic.
+carrefour_2020-e0095,carrefour_2021-e0241,"In the later sentence, 2025 may belong only to a sales goal named just before it."
+unicharm_2023-e0291,unicharm_2024-e0326,A yearly target set again for the next year.
+unicharm_2023-e0294,unicharm_2024-e0331,A yearly target set again for the next year.
+unicharm_2023-e0298,unicharm_2024-e0337,A yearly target set again for the next year.
+kroger_2017-e0299,kroger_2019-e0342,A yearly target set again for the next year.
+kroger_2019-e0342,kroger_2020-e0390,A yearly target set again for the next year.

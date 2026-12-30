@@ -1,0 +1,49 @@
+sector,company,field,value,reason,source
+food,Cargill,in_sector,no,"C1: publishes no sales by business, so its largest business can't be shown. Its report names ""food, ingredients, agricultural solutions and industrial products"" without sizes. Louis Dreyfus and COFCO are treated the same way",https://www.cargill.com/doc/1432279934974/2025-cargill-annual-report.pdf
+food,Cargill,fy_end,2026-05-31,Year end not printed in the report; fiscal 2026 is recorded as ending 31 May 2026. The dollar figure does not depend on it,
+food,Cargill,english_report_years,2021;2022;2023;2024;2025,"Annual, ESG and impact reports found by search on 23 Dec 2026",https://www.cargill.com/doc/1432263180474/2024-annual-report.pdf
+food,Nestlé,revenue_millions,89490,C6: own page refused our software; press figure used for ranking only. Figure from the company's results release as carried by news sites,https://www.industrial-production-worldwide.com/news/nestle-generates-sales-about-chf-895-billion-2025
+food,Nestlé,provisional,yes,C6: own page refused our software; press figure used for ranking only,
+food,COFCO,in_sector,no,C1: publishes no sales by business. It also has no English group reports,https://www.cofco.com/en/aboutcofco/
+food,ADM,in_sector,no,"C2: its largest segment is Ag Services and Oilseeds (61,571). The larger part of that is Ag Services (40,363), which buys, stores and sells crops",
+food,Wilmar,in_sector,no,"C2: its largest segment is Feed and Industrial Products (38,537): animal feed, biodiesel and industrial oils. Food Products is 30,192",
+food,Mars,in_sector,no,"C4: publishes no revenue for a finished fiscal year. The ""$65bn+"" figure describes the company after buying Kellanova",
+food,Louis Dreyfus Company,in_sector,no,"C2: its largest segment, Value Chain (38,590 of 53,197), mixes crop sourcing, processing and freight, and the report gives no processing share. It calls itself ""a leading merchant and processor"" (PDF p. 14)",https://www.ldc.com/wp-content/uploads/LDC_IR2025-Single-Pages_secured.pdf
+food,Olam Group,in_sector,yes,"C2: its largest continuing business is ofi, where ingredients and solutions (17,502) are larger than crop sourcing (15,588)",
+food,Muyuan Foods (added),in_sector,no,C3: raises pigs. Farming is not making or processing food,
+food,Coca-Cola,english_report_years,2015;2018;2019;2021;2022;2023;2025,Company reports found by search on 23 Dec 2026; 2023 and 2025 updates already on file,https://www.coca-colacompany.com/content/dam/company/us/en/reports/coca-cola-business-environmental-social-governance-report-2021.pdf
+food,Heineken,english_report_years,2015;2020;2021;2022;2023;2024;2025,Combined annual and sustainability reports found by search on 23 Dec 2026,https://www.theheinekencompany.com
+food,WH Group,english_report_years,2017;2020;2021;2022;2023;2024;2025,"ESG reports on the Hong Kong exchange, found 23 Dec 2026",https://www1.hkexnews.hk/listedco/listconews/sehk/2021/0720/2021072000815.pdf
+food,Lactalis,english_report_years,2020;2022;2023;2024;2025,Group CSR and sustainability reports found by search on 23 Dec 2026,https://www.lactalisingredients.com/wp-content/uploads/2023/10/Sustainability-Report-2022_Lactalis-Group-vl.pdf
+food,Kraft Heinz,fy_end,2025-12-27,Fiscal 2025 ended on the last Saturday of December,
+food,Grupo Bimbo,revenue_millions,426952,C6: own page refused our software; press figure used for ranking only,https://www.foodingredientsfirst.com/news/grupo-bimbo-record-sales-ebitda.html
+food,Grupo Bimbo,provisional,yes,C6: own page refused our software; press figure used for ranking only,
+food,Associated British Foods,in_sector,no,"C5: its largest single segment is Primark (9,489 of 19,459), so it is ranked under clothing",
+household,Reynolds Consumer Products,in_sector,yes,"C7: sells foil, bags and wraps to households under its own brands, not packaging to other businesses",
+household,Bath & Body Works,in_sector,yes,C5: a shop selling mostly its own brands belongs with the makers,
+household,Haleon,in_sector,no,"C1: it reports by region, so product lines are added up by sector. Medicines and vitamins (7,109) are larger than oral care (3,461)",
+household,Reckitt,in_sector,yes,"C1: it reports by region, so product lines are added up by sector. Germ protection and household care (5,413) are larger than medicines and vitamins (3,306)",
+household,Church & Dwight,english_report_years,2021;2022;2023;2024;2025,Company releases and filings name a report for each year; found 23 Dec 2026,https://churchdwight.com/pdf/Sustainability/2024-Sustainability-Report.pdf
+household,Natura,english_report_years,2018;2020;2021;2022;2023;2024;2025,Annual and integrated reports found by search on 23 Dec 2026,https://www.naturaeco.com/annual-report-2024
+household,LG H&H,revenue_millions,6355500,C6: own page refused our software; press figure used for ranking only,https://www.ajupress.com/view/20260128175170073
+household,LG H&H,provisional,yes,C6: own page refused our software; press figure used for ranking only,
+household,Amorepacific,revenue_millions,4623200,"Group revenue of KRW 4.6232 trillion, from the company's own release",https://www.apgroup.com/int/en/news/2026-02-06-1.html
+retail,Seven & i,in_sector,no,C5: fuel is 55% of group revenue. Same test as Couche-Tard,
+retail,Edeka,in_sector,no,"C4: publishes sales of the whole network, including independent owners, not its own revenue",
+retail,X5,revenue_millions,4640000,C6: own page refused our software; press figure used for ranking only,https://www.retail.ru/news/x5-uvelichila-godovuyu-vyruchku-na-18-8-28-yanvarya-2026-273860/
+retail,X5,provisional,yes,C6: own page refused our software; press figure used for ranking only,
+retail,Schwarz Group,english_report_years,2018;2020;2021;2022;2023;2024;2025,"Joint group reports for fiscal 2018-19, 2020-21, 2022-23, 2024 and 2025, found 23 Dec 2026",https://gruppe.schwarz/en/asset/download/24850/file/SchwarzGroup_SusRep_FY22-23.pdf?version=2
+clothing,LVMH,in_sector,no,"Rule 4: counted once, through its parent Christian Dior SE",
+clothing,Richemont,in_sector,no,C3: 74% of sales are jewelry,
+clothing,Decathlon,in_sector,no,"C1: publishes no split between clothing and sports equipment, so its largest business can't be shown",
+clothing,Chanel,revenue_millions,19300,C6: own page refused our software; press figure used for ranking only,https://www.cosmeticsbusiness.com/chanel-sales-hit-19-billion-in-2025
+clothing,Chanel,provisional,yes,C6: own page refused our software; press figure used for ranking only,
+clothing,Chanel,english_report_years,2021;2022;2023;2024;2025,"Climate and sustainability documents for each year, on its own site, found by search on 23 Dec 2026",https://www.chanel.com/puls-img/1721311324579-chanelsustainabilityperformanceextract2023pdf.pdf
+clothing,New Balance,english_report_years,2022;2023;2024;2025,Reports found by search on 23 Dec 2026; none found for 2015 to 2021,
+clothing,Skechers,revenue_millions,9600,"Rounded figure from its own 2025 Impact Report, p. 4",https://about.skechers.com/wp-content/uploads/2026/10/Impact-Report-2025.pdf
+clothing,Skechers,english_report_years,2022;2023;2024;2025,"Its 2024 report says it is the third, so the series starts in 2022",https://about.skechers.com/wp-content/uploads/2025/07/corp68817-final_comp_ref__lores_.pdf
+packaging,Avery Dennison,in_sector,yes,"C7: its largest segment, Materials Group (6,093 of 8,856), makes label materials. Labels count as packaging for CCL too",
+packaging,Silgan,english_report_years,2021;2022;2023;2025,"Sustainability reports and updates found by search on 23 Dec 2026, counting its subsidiary Silgan Containers for 2022. The 2024 annual report was not checked",https://www.silganholdings.com/sustainability/default.aspx
+retail,Mercadona,revenue_millions,38178.5,"C8: its headline figure of 41,858 includes sales tax. This is net sales, as reported by the trade press",https://www.foodretail.es/retailers/las-ventas-de-mercadona-crecen-el-8-hasta-los-41900-millones-de-euros.html
+retail,George Weston (Loblaw),in_sector,yes,"C9: parent of Loblaw, whose reports count toward the five years",
+packaging,Tetra Laval,in_sector,yes,"C9: parent of Tetra Pak (12,350 of 15,545), whose reports count toward the five years. No split between packaging material and machines is published",

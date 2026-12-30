@@ -1,0 +1,271 @@
+from_id,to_id,code,doc_id,page,quote,url,first_reader,second_reader
+amazon_2019-e0012,amazon_2022-e0076,silent,,,,,silent,silent
+amazon_2020-e0030,amazon_2021-e0035,announced,amazon_2021,27,extended our commitment to reducing food waste to our Europe operations in 2021.,,announced,announced
+amazon_2021-e0045,amazon_2023-e0112,silent,,,,,silent,silent
+dior_2016_dec-e0176,dior_2017-e0186,silent,,,,,silent,silent
+dior_2020-e0220,dior_2021-e0236,announced,dior_2020,81,"The results of LIFE 2020 were used to draw up LIFE 360, the Group’s new program of commitments",,announced,reason
+dior_2017-e0179,dior_2018-e0187,silent,,,,,silent,silent
+dior_2021-e0254,dior_2022-e0295,reason,dior_2022,88,"In 2022, the Group updated its deforestation target, raising its goal and aligning with the future requirements",,reason,reason
+dior_2024-e0488,dior_2025-e0595,silent,,,,,silent,silent
+dior_2023-e0390,dior_2024-e0416,silent,,,,,silent,silent
+dior_2022-e0306,dior_2023-e0360,silent,,,,,silent,silent
+dior_2024-e0501,dior_2025-e0596,silent,,,,,silent,silent
+dior_2024-e0525,dior_2025-e0617,silent,,,,,silent,silent
+dior_2024-e0538,dior_2025-e0628,silent,,,,,silent,silent
+dior_2024-e0514,dior_2025-e0615,silent,,,,,silent,silent
+ferrero_2024-e0873,ferrero_2025-e0884,silent,,,,,silent,reason
+nestle_2017-e1099,nestle_2018-e1136,silent,,,,,silent,silent
+nestle_2018-e1136,nestle_2019-e1173,silent,,,,,silent,silent
+nestle_2019-e1153,nestle_2020-e1183,reason,nestle_2020,33,"In recognition of this, we have extended our objective to source all cocoa for Nestlé through the Nestlé Cocoa Plan to 2025",,announced,reason
+nestle_2021-e1244,nestle_2022-e1271,reason,nestle_2022,46,we are clarifying our commitment with a focus on what we can directly impact,,reason,reason
+nestle_2022-e1305,nestle_2023-e1352,silent,,,,,silent,silent
+nestle_2023-e1352,nestle_2024_csv-e1432,silent,,,,,silent,silent
+pg_2019-e1686,pg_2020-e1735,reason,pg_2020,134,We have identified some challenges (influenced by broader market dynamics and supply availability) that need to be overcome,,reason,silent
+pg_2019-e1682,pg_2020-e1701,announced,pg_2020,96,"by the end of 2021, 12 months ahead of our previous commitment.",,announced,announced
+pg_2020-e1723,pg_2021-e1746,silent,,,,,silent,silent
+pg_2021-e1746,pg_2022-e1763,silent,,,,,silent,silent
+pg_2021-e1745,pg_2022-e1749,silent,,,,,silent,silent
+ralphlauren_2019-e1857,ralphlauren_2020-e1859,announced,ralphlauren_2020,24,"In FY20, we updated our goal to include reusable packaging options.",,announced,announced
+ralphlauren_2021-e1887,ralphlauren_2022-e1928,silent,,,,,silent,silent
+ralphlauren_2022-e1952,ralphlauren_2023-e1988,silent,,,,,silent,silent
+schwarz_2020-21-e2170,schwarz_2022-23-e2208,silent,,,,,silent,silent
+schwarz_2022-23-e2242,schwarz_2024-e2266,reason,schwarz_2024,61,"In accordance with the regulation, they will ensure deforestation-free products from December 30, 2025.",,silent,reason
+smurfitwestrock_2023_sk-e2541,smurfitwestrock_2025-e2579,reason,smurfitwestrock_2025,17,"Following the completion of the combination, we have advanced our sustainability strategy with a unified approach",,reason,reason
+smurfitwestrock_2015_sk-e2334,smurfitwestrock_2025-e2577,reason,smurfitwestrock_2025,17,"Following the completion of the combination, we have advanced our sustainability strategy with a unified approach",,reason,reason
+smurfitwestrock_2019_sk-e2427,smurfitwestrock_2020_sk-e2434,reason,smurfitwestrock_2020_sk,27,"As we look to provide assurance about the sustainable origin of the raw material we use, we increased our Chain of Custody certified packaging",,announced,reason
+smurfitwestrock_2017_sk-e2384,smurfitwestrock_2018_sk-e2411,reason,smurfitwestrock_2018_sk,8,"As we reached most of our long-term sustainability targets at the end of 2017, we have renewed our targets during 2018.",,announced,reason
+smurfitwestrock_2017_sk-e2380,smurfitwestrock_2018_sk-e2406,reason,smurfitwestrock_2018_sk,8,"As we reached most of our long-term sustainability targets at the end of 2017, we have renewed our targets during 2018.",,announced,reason
+smurfitwestrock_2016_sk-e2364,smurfitwestrock_2017_sk-e2377,silent,,,,,silent,silent
+nestle_2017-e1082,nestle_2018-e1115,silent,,,,,silent,silent
+nestle_2023-e1339,nestle_2023-e1328,announced,nestle_2023,80,"Prior to 2023 coffee and cocoa were not included in this KPI, making the numbers incomparable.",,announced,announced
+pg_2022-e1750,pg_2023-e1769,silent,,,,,silent,silent
+ninedragons_2021-e0007,ninedragons_2022-e0010,silent,,,,,silent,silent
+ninedragons_2023-e0013,ninedragons_2024-e0018,silent,,,,,silent,silent
+loreal_2025-e0517,loreal_2025-e0523,reason,loreal_2025,38,"the Group assessed the progress made, drew lessons from its experience, fine-tuned its roadmaps and decided to further its ambition",,announced,reason
+loreal_2025-e0580,loreal_2025-e0522,reason,loreal_2025,38,"the Group assessed the progress made, drew lessons from its experience, fine-tuned its roadmaps and decided to further its ambition",,announced,reason
+adidas_2016-e0012,adidas_2017-e0026,reason,adidas_2017,91,"Based on results from previous years and a change in our tracking methodology, the target for our apparel material suppliers was adjusted",,announced,reason
+adidas_2020-e0049,adidas_2021-e0065,silent,,,,,silent,silent
+adidas_2022-e0074,adidas_2023-e0094,reason,adidas_2023,89,"Following a continuous overperformance, we increased our target from initially 80% to now aiming for 90%",,announced,reason
+gap_2024-e0082,gap_2025-e0095,reason,gap_2025,10,Our water use accounting methodology was updated using Higg FEM data from Tier 1 and Tier 2 facilities,,reason,reason
+ccl_2021-e0004,ccl_2023-e0006,reason,ccl_2023,12,"In 2023, the Company updated our waste reduction goals to align better with our company structure",,reason,reason
+churchdwight_2024-e0005,churchdwight_2025-e0040,reason,churchdwight_2025,44,"We are maintaining the same 95% goal target, which we were unable to achieve by the original 2025 goal",,reason,reason
+churchdwight_2024-e0006,churchdwight_2025-e0038,reason,churchdwight_2025,44,we evaluated our product portfolio against realistic deliverables for the next five years and set new goals accordingly,,reason,reason
+churchdwight_2024-e0009,churchdwight_2025-e0039,reason,churchdwight_2025,44,we evaluated our product portfolio against realistic deliverables for the next five years and set new goals accordingly,,reason,reason
+next_2024-e0233,next_2025-e0148,reason,next_2024,4,Polyester and Wool have been challenging to make progress on due to fibre availability in the market,,reason,reason
+next_2024-e0258,next_2025-e0168,silent,,,,,silent,silent
+kraftheinz_2022-e0069,kraftheinz_2023-e0084,silent,,,,,silent,silent
+woolworths_2020-e0028,woolworths_2021-e0048,silent,,,,,silent,silent
+woolworths_2022-e0077,woolworths_2023-e0085,silent,,,,,silent,silent
+woolworths_2022-e0071,woolworths_2023-e0091,reason,woolworths_2023,26,"we considered the evolving packaging landscape, from emerging legislation (single-use plastics) to soft plastics recycling challenges",,reason,silent
+woolworths_2021-e0040,woolworths_2023-e0093,reason,woolworths_2023,8,Aligning our packaging commitments and timeline to the National Packaging Targets,,reason,reason
+woolworths_2020-e0024,woolworths_2021-e0044,silent,,,,,silent,silent
+woolworths_2021-e0044,woolworths_2023-e0086,reason,woolworths_2023,26,"a shift in our delivery timeline from 2023 to 2025, aligned with the National Packaging Targets",,reason,reason
+pvh_2020-e0076,pvh_2021-e0126,silent,,,,,silent,silent
+pvh_2021-e0131,pvh_2022-e0157,reason,pvh_2022,11,Wool has also been added to reflect our PVH Animal Welfare Policy.,,announced,reason
+pvh_2019-e0061,pvh_2020-e0083,silent,,,,,silent,silent
+pvh_2020-e0090,pvh_2021-e0116,silent,,,,,silent,silent
+pvh_2020-e0097,pvh_2021-e0139,silent,,,,,silent,silent
+pvh_2024-e0227,pvh_2025-e0255,silent,,,,,silent,silent
+pvh_2021-e0143,pvh_2022-e0155,reason,pvh_2022,32,we have evolved our circularity strategy to focus on a more holistic transition to a circular system.,,reason,reason
+pvh_2021-e0143,pvh_2022-e0169,reason,pvh_2022,32,we have evolved our circularity strategy to focus on a more holistic transition to a circular system.,,reason,reason
+pvh_2021-e0143,pvh_2022-e0171,reason,pvh_2022,32,we have evolved our circularity strategy to focus on a more holistic transition to a circular system.,,reason,reason
+pvh_2021-e0143,pvh_2022-e0172,reason,pvh_2022,32,we have evolved our circularity strategy to focus on a more holistic transition to a circular system.,,reason,reason
+mondi_2024-e0319,mondi_2025-e0366,reason,mondi_2025,23,We have extended our target to 2030 to align with the market transition to,,reason,reason
+mondi_2021-e0156,mondi_2025-e0373,announced,mondi_2025,37,we renewed our commitment to remain a signatory to the Ellen MacArthur Foundation’s,,announced,announced
+mondi_2022-e0233,mondi_2022-e0234,reason,mondi_2022,70,We have updated our targets to reflect our continuing operations after the divestiture of our Russian assets,,reason,reason
+mondi_2022-e0236,mondi_2022-e0235,reason,mondi_2022,70,We have updated our targets to reflect our continuing operations after the divestiture of our Russian assets,,reason,reason
+mondi_2022-e0237,mondi_2022-e0231,reason,mondi_2022,70,We have updated our targets to reflect our continuing operations after the divestiture of our Russian assets,,reason,reason
+mondi_2022-e0245,mondi_2022-e0246,reason,mondi_2022,81,We have updated our target to reflect continuing operations after the divestiture of our Russian assets,,reason,reason
+beiersdorf_2020-e0078,beiersdorf_2021-e0082,silent,,,,,silent,silent
+beiersdorf_2021-e0082,beiersdorf_2023-e0134,silent,,,,,silent,silent
+beiersdorf_2024-e0167,beiersdorf_2025-e0197,silent,,,,,silent,silent
+beiersdorf_2019-e0050,beiersdorf_2020-e0069,silent,,,,,silent,silent
+beiersdorf_2019-e0061,beiersdorf_2020-e0070,silent,,,,,silent,silent
+beiersdorf_2024-e0177,beiersdorf_2025-e0185,reason,beiersdorf_2025,8,"In light of the significant shifts in the (geo)political landscape and market conditions in 2025, we have integrated this new reality",,announced,reason
+beiersdorf_2024-e0141,beiersdorf_2025-e0184,reason,beiersdorf_2025,8,"In light of the significant shifts in the (geo)political landscape and market conditions in 2025, we have integrated this new reality",,announced,reason
+unicharm_2018-e0006,unicharm_2019-e0051,silent,,,,,silent,silent
+unicharm_2019-e0068,unicharm_2021-e0158,silent,,,,,silent,silent
+unicharm_2020-e0110,unicharm_2021-e0146,announced,unicharm_2021,37,We have updated our baseline year for “reducing plastic usage in packaging materials” from 2016 to 2019,,announced,announced
+unicharm_2025-e0512,unicharm_2026-e0558,silent,,,,,silent,silent
+unicharm_2025-e0485,unicharm_2026-e0538,reason,unicharm_2026,17,"Based on the progress of activities to date and changes in the Earth and society, we integrated Kyo-sei Life Vision 2030",,announced,reason
+unicharm_2025-e0500,unicharm_2026-e0533,reason,unicharm_2026,17,"Based on the progress of activities to date and changes in the Earth and society, we integrated Kyo-sei Life Vision 2030",,announced,reason
+unicharm_2025-e0497,unicharm_2026-e0539,reason,unicharm_2026,17,"Based on the progress of activities to date and changes in the Earth and society, we integrated Kyo-sei Life Vision 2030",,announced,reason
+unicharm_2025-e0473,unicharm_2026-e0536,reason,unicharm_2026,17,"Based on the progress of activities to date and changes in the Earth and society, we integrated Kyo-sei Life Vision 2030",,announced,reason
+unicharm_2025-e0476,unicharm_2026-e0534,reason,unicharm_2026,17,"Based on the progress of activities to date and changes in the Earth and society, we integrated Kyo-sei Life Vision 2030",,announced,reason
+unicharm_2026-e0529,unicharm_2026-e0540,reason,unicharm_2026,17,"Based on the progress of activities to date and changes in the Earth and society, we integrated Kyo-sei Life Vision 2030",,announced,reason
+danone_2015-e0002,danone_2016-e0018,silent,,,,,silent,silent
+danone_2024-e0379,danone_2025-e0472,reason,danone_2025,171,Updated targets towards 2030 will be clearer with more common and realistic ambitions towards 2030,,announced,reason
+danone_2021-e0152,danone_2022-e0247,reason,danone_2022,166,"Building on the learnings gathered and challenges faced over the last years, and acknowledging the need to reduce greenhouse gas emissions related to packaging",,announced,reason
+danone_2024-e0437,danone_2025-e0464,reason,danone_2025,173,Danone is also updating its baseline to align with the Ellen MacArthur Global Commitment (from 2020 to 2019).,,reason,reason
+danone_2019-e0090,danone_2020-e0103,announced,danone_2020,170,plastic packaging (the initial target was fixed at 25%);,,announced,announced
+danone_2023-e0287,danone_2024-e0412,reason,danone_2024,289,due to the verification process and supply chain constraints,,silent,reason
+unilever_2021-e0062,unilever_2022-e0091,reason,unilever_2022,35,we believe that this is a more robust baseline for measuring subsequent performance,,reason,reason
+unilever_2023-e0153,unilever_2025-e0174,reason,unilever_2023,43,it is the right time to focus our sustainability efforts on the four key priorities where we are best placed to drive impact,,silent,reason
+unilever_2023-e0152,unilever_2025-e0173,reason,unilever_2023,43,it is the right time to focus our sustainability efforts on the four key priorities where we are best placed to drive impact,,reason,reason
+unilever_2023-e0155,unilever_2025-e0180,reason,unilever_2023,43,it is the right time to focus our sustainability efforts on the four key priorities where we are best placed to drive impact,,reason,reason
+unilever_2023-e0155,unilever_2025-e0181,reason,unilever_2023,43,it is the right time to focus our sustainability efforts on the four key priorities where we are best placed to drive impact,,reason,reason
+unilever_2023-e0158,unilever_2025-e0176,reason,unilever_2023,43,it is the right time to focus our sustainability efforts on the four key priorities where we are best placed to drive impact,,reason,reason
+unilever_2023-e0158,unilever_2025-e0177,reason,unilever_2023,43,it is the right time to focus our sustainability efforts on the four key priorities where we are best placed to drive impact,,reason,reason
+unilever_2025-e0198,unilever_2025-e0199,reason,unilever_2025,240,"In 2026, we will update this target to focus our impact with the aim",,reason,reason
+fastretailing_2022-e0017,fastretailing_2023-e0029,silent,,,,,silent,silent
+fastretailing_2020-e0006,fastretailing_2022-e0015,silent,,,,,silent,silent
+lululemon_2020-e0018,lululemon_2023-e0050,silent,,,,,silent,silent
+lululemon_2023-e0038,lululemon_2024-e0075,reason,lululemon_2024,23,"Due to shifts in our product strategy, we will not meet this target by 2025",,reason,reason
+lululemon_2024-e0059,lululemon_2024-e0089,reason,lululemon_2024,25,"Due to an evolution in our partnership model, our implementation plan was delayed, and we have not scaled Like New into Canada.",,announced,reason
+lululemon_2020-e0023,lululemon_2023-e0052,silent,,,,,silent,silent
+colgate_2017-e0001,colgate_2023-e0058,silent,,,,,silent,silent
+colgate_2024-e0100,colgate_2025-e0116,reason,colgate_2024,30,These challenges will require us to go beyond 2025 to fully achieve our targets.,,reason,reason
+colgate_2017-e0021,colgate_2023-e0053,silent,,,,,silent,silent
+colgate_2017-e0018,colgate_2023-e0075,silent,,,,,silent,silent
+colgate_2017-e0040,colgate_2023-e0077,silent,,,,,silent,silent
+colgate_2025-e0111,colgate_2025-e0114,reason,colgate_2025,11,it became clear there were limited feasible pathways to achieve our original target.,,reason,reason
+colgate_2025-e0113,colgate_2025-e0114,reason,colgate_2025,11,it became clear there were limited feasible pathways to achieve our original target.,,reason,reason
+coty_2024-e0015,coty_2025-e0031,reason,coty_2025,9,Some targets have been adjusted in FY25 to align with evolving requirements,,reason,reason
+storaenso_2022-e0093,storaenso_2022-e0091,announced,storaenso_2022,130,"From 2023, the target for process water discharge is to reduce specific process water discharges per saleable tonne",,announced,announced
+tesco_2017-e0015,tesco_2021-e0024,silent,,,,,silent,silent
+tesco_2024-e0051,tesco_2025-e0085,announced,tesco_2025,4,"We remain committed to achieving this before 2030, in line with UN Sustainable Development Goal 12.3.",,silent,reason
+tesco_2017-e0012,tesco_2023-e0027,silent,,,,,silent,silent
+tesco_2017-e0010,tesco_2023-e0025,silent,,,,,silent,silent
+tesco_2021-e0022,tesco_2023-e0036,silent,,,,,silent,reason
+carrefour_2019-e0025,carrefour_2020-e0096,silent,,,,,silent,silent
+carrefour_2022-e0322,carrefour_2024-e0416,reason,carrefour_2024,96,"The sales target has been adjusted to 300 million euros in bulk and reuse by 2026, to take into account the development of reuse.",,reason,reason
+carrefour_2019-e0013,carrefour_2020-e0082,reason,carrefour_2020,49,This is to allow the Group to step up the level of its ambition,,silent,reason
+carrefour_2020-e0095,carrefour_2021-e0241,silent,,,,,silent,silent
+carrefour_2019-e0029,carrefour_2020-e0110,reason,carrefour_2020,72,"In light of the performance at end-2020, Carrefour is rounding out its action plan to tackle deforestation, and strengthening its ambition",,silent,reason
+carrefour_2019-e0052,carrefour_2020-e0104,announced,carrefour_2020,71,action plans are under way to ensure RSPO “Segregated” or “Mass Balance” certification of all palm oil contained in Carrefour-brand products by 2021,,silent,announced
+carrefour_2020-e0111,carrefour_2021-e0170,announced,carrefour_2021,14,This section presents the new targets set for the different types of sourcing,,announced,silent
+carrefour_2024-e0383,carrefour_2025-e0493,announced,carrefour_2025,114,"Initial target of 2025, extended to 2027.",,announced,announced
+carrefour_2024-e0384,carrefour_2025-e0504,reason,carrefour_2025,119,The deadline initially set for 2025 has been readjusted to 2026 in order to more realistically reflect the timetable,,announced,reason
+carrefour_2020-e0063,carrefour_2020-e0092,silent,,,,,silent,silent
+suntory_2018-e0027,suntory_2022-e0039,reason,suntory_2022,21,"As we engage in greater efforts to address global issues and work toward the realization of a sustainable society, we revised",,silent,reason
+tjx_2021-e0001,tjx_2022-e0008,announced,tjx_2022,5,"in April 2022, we announced plans to expand and accelerate our goals as part of our ongoing environmental sustainability strategy",,silent,announced
+rewe_2023-e0120,rewe_2024-e0160,reason,rewe_2024,7,"This change is due to insufficient data, partially incomplete methodology and thus difficulty in measuring.",,announced,reason
+rewe_2023-e0121,rewe_2025-e0230,silent,,,,,silent,silent
+mbrf_2022-e0046,mbrf_2024-e0058,silent,,,,,silent,silent
+mbrf_2024-e0064,mbrf_2025-e0072,silent,,,,,silent,silent
+puig_2021-e0002,puig_2023-e0011,silent,,,,,silent,silent
+puig_2021-e0003,puig_2023-e0008,silent,,,,,silent,silent
+puig_2023-e0013,puig_2025-e0023,silent,,,,,silent,silent
+puig_2023-e0019,puig_2025-e0026,silent,,,,,silent,silent
+heineken_2020-e0291,heineken_2021-e0323,silent,,,,,silent,silent
+heineken_2020-e0288,heineken_2021-e0307,reason,heineken_2021,127,We aim high by continuously adjusting our targets as we improve average water usage.,,announced,reason
+toyoseikan_2016-e0020,toyoseikan_2018-e0022,silent,,,,,silent,silent
+toyoseikan_2018-e0031,toyoseikan_2018-e0023,reason,toyoseikan_2018,7,"prompted us to modify the plan and newly establish the “Eco Action Plan 2030”, our new goals towards 2030",,reason,reason
+ahold_2018-e0096,ahold_2019-e0137,reason,ahold_2019,53,"2016 baseline is restated due to a more accurate calculation, resulting in a 2020 target restatement from 4.25 to 4.38.",,reason,reason
+ahold_2022-e0241,ahold_2023-e0272,reason,ahold_2023,113,"the Company concluded that it is not possible to report on post-consumer recycled content and, as such, changed the target",,announced,reason
+ahold_2024-e0020,ahold_2025-e0038,announced,ahold_2025,111,Wood-fiber target aligned with original target reported on in annual reports prior to 2024.,,reason,announced
+hermes_2021-e0008,hermes_2022-e0058,silent,,,,,silent,silent
+hermes_2021-e0029,hermes_2022-e0077,silent,,,,,silent,silent
+hermes_2022-e0081,hermes_2024-e0116,silent,,,,,silent,silent
+hermes_2022-e0099,hermes_2024-e0125,silent,,,,,silent,silent
+hermes_2022-e0063,hermes_2024-e0131,silent,,,,,silent,silent
+kao_2019-e0150,kao_2022-e0247,announced,kao_2022,26,Change of indicator and target value,,silent,announced
+kao_2024-e0475,kao_2025-e0492,announced,kao_2025,31,that science says our natural world can safely absorb (Japan)* 1,,announced,announced
+kao_2024-e0478,kao_2025-e0514,reason,kao_2025,132,Since our commitment to environmental load reduction and resource recycling extends beyond film containers to include innovations like the eco peco bottle,,announced,reason
+kao_2021-e0225,kao_2022-e0236,silent,,,,,announced,silent
+kao_2024-e0484,kao_2025-e0494,announced,kao_2025,31,achieved their individually set water management targets (related to water withdrawal)* 1,,announced,announced
+crown_2024-e0037,crown_2025-e0046,reason,crown_2025,4,Updated from total Company scope to focus on Beverage where we can deliver the greatest measurable benefits,,reason,reason
+nike_2015-e0069,nike_2017-e0098,reason,nike_2017,25,We updated this measure from calendar year to fiscal year to be consistent,,reason,reason
+nike_2015-e0077,nike_2017-e0094,reason,nike_2017,16,"Our waste index replaces our previously stated waste measure, in order to better reflect",,reason,reason
+amcor_2016-e0005,amcor_2017-e0008,announced,amcor_2017,42,"Prior to FY16 we reported “waste to landfill”; we now report “waste-to-disposal”, which",,announced,announced
+amcor_2016-e0006,amcor_2017-e0009,announced,amcor_2017,42,"Prior to FY16 we reported “waste to landfill”; we now report “waste-to-disposal”, which",,announced,announced
+amcor_2020-e0045,amcor_2021-e0059,silent,,,,,silent,silent
+pepsico_2020-e0308,pepsico_2021-e0344,reason,pepsico_2021,49,we made the decision—based on our latest understanding of needs and opportunities—to extend the scope and/or level of ambition,,announced,reason
+pepsico_2023-e0503,pepsico_2024-e0551,reason,pepsico_2024,34,focus on the key markets where we believe our efforts can make the most positive impact while accounting for external realities,,reason,reason
+pepsico_2016-e0192,pepsico_2018-e0229,announced,pepsico_2018,7,Our refined sustainability goals are aligned with our priority areas.,,silent,announced
+pepsico_2020-e0309,pepsico_2021-e0338,reason,pepsico_2021,49,we made the decision—based on our latest understanding of needs and opportunities—to extend the scope and/or level of ambition,,announced,reason
+pepsico_2023-e0505,pepsico_2024-e0554,silent,,,,,reason,silent
+pepsico_2020-e0283,pepsico_2021-e0342,silent,,,,,silent,silent
+pepsico_2023-e0490,pepsico_2024-e0547,reason,pepsico_2024,4,Our refined pep+ goals aim to further align our resources with core business priorities,,reason,reason
+pepsico_2023-e0491,pepsico_2024-e0545,reason,pepsico_2024,4,Our refined pep+ goals aim to further align our resources with core business priorities,,reason,reason
+pepsico_2020-e0311,pepsico_2021-e0336,reason,pepsico_2021,49,we made the decision—based on our latest understanding of needs and opportunities—to extend the scope and/or level of ambition,,announced,reason
+inditex_2018-e0743,inditex_2019-e0790,silent,,,,,silent,silent
+reckitt_2023-e0408,reckitt_2024-e0444,silent,,,,,silent,silent
+reckitt_2021-e0309,reckitt_2022-e0361,silent,,,,,silent,silent
+tetrapak_2020-e0890,tetrapak_2023-e0472,silent,,,,,silent,silent
+walmart_2021-e0605,walmart_2022-e0613,reason,walmart_2021,38,"Walmart divested its retail operations in the U.K. and Japan in February and March of 2021, respectively.",,reason,reason
+reckitt_2020-e0296,reckitt_2020-e0299,announced,reckitt_2020,92,This year we announced new targets for 2025 and beyond.,,announced,announced
+cocacola_2023-e0056,cocacola_2025-e0066,announced,,,The following 2035 goals replace previous environmental goals,https://www.coca-colacompany.com/media-center/the-coca-cola-company-evolves-voluntary-environmental-goals,silent,silent
+cocacola_2023-e0060,cocacola_2025-e0065,announced,,,The following 2035 goals replace previous environmental goals,https://www.coca-colacompany.com/media-center/the-coca-cola-company-evolves-voluntary-environmental-goals,silent,silent
+hm_2020-e0309,hm_2021-e0367,silent,,,,,silent,silent
+hm_2022-e0437,hm_2023-e0504,silent,,,,,silent,silent
+hm_2015-e0073,hm_2016-e0138,silent,,,,,silent,silent
+hm_2019-e0261,hm_2020-e0316,silent,,,,,silent,silent
+hm_2022-e0447,hm_2023-e0499,silent,,,,,silent,silent
+hm_2017-e0176,hm_2018-e0208,silent,,,,,silent,silent
+hm_2021-e0383,hm_2022-e0454,announced,hm_2021,44,We plan to extend this to distribution centres and offices.,,silent,silent
+hm_2022-e0454,hm_2023-e0521,silent,,,,,silent,silent
+hm_2020-e0338,hm_2021-e0384,silent,,,,,silent,silent
+hm_2021-e0384,hm_2022-e0455,silent,,,,,silent,silent
+hm_2020-e0330,hm_2021-e0386,silent,,,,,silent,silent
+hm_2022-e0450,hm_2023-e0515,reason,hm_2022,57,"We will revise our groupwide circular packaging strategy, set in 2018, as the landscape we are operating in has changed since then.",,reason,silent
+hm_2017-e0168,hm_2018-e0200,announced,hm_2018,32,"2017 data is compliant with BSR, 2018 data and forward is compliant with ZDHC.",,silent,announced
+hm_2024-e0532,hm_2025-e0574,silent,,,,,silent,silent
+hm_2023-e0476,hm_2024-e0533,silent,,,,,silent,silent
+hm_2023-e0460,hm_2024-e0536,silent,,,,,silent,silent
+oji_2024-e0714,oji_2025-e0744,announced,oji_2025,56,"In FY2025, we formulated the Environmental Action Program 2040, which sets forth targets for 2040 as additional milestones",,silent,announced
+oji_2024-e0713,oji_2025-e0745,announced,oji_2025,56,"In FY2025, we formulated the Environmental Action Program 2040, which sets forth targets for 2040 as additional milestones",,silent,announced
+oji_2024-e0719,oji_2025-e0747,announced,oji_2025,56,"In FY2025, we formulated the Environmental Action Program 2040, which sets forth targets for 2040 as additional milestones",,silent,announced
+oji_2024-e0738,oji_2025-e0782,silent,,,,,silent,silent
+hm_2018-e0208,hm_2020-e0337,silent,,,,,silent,silent
+esteelauder_2025-e0037,esteelauder_2026-e0055,reason,esteelauder_2026,48,"Building on the strong progress achieved to date, we increased the ambition of our water withdrawal target.",,reason,reason
+kroger_2017-e0307,kroger_2019-e0330,silent,,,,,silent,silent
+kroger_2019-e0382,kroger_2020-e0404,silent,,,,,silent,silent
+esteelauder_2025-e0036,esteelauder_2026-e0054,reason,esteelauder_2026,50,"In fiscal 2026, we updated our waste goal to expand its scope and better align with our ambitions",,reason,reason
+esteelauder_2025-e0049,esteelauder_2025-e0038,reason,esteelauder_2026,59,we have refined our approach to focus on the areas where we can drive the greatest impact across the packaging life cycle,,silent,reason
+esteelauder_2025-e0035,esteelauder_2026-e0057,reason,esteelauder_2026,59,we have refined our approach to focus on the areas where we can drive the greatest impact across the packaging life cycle,,silent,reason
+dior_2021-tracing06,dior_2022-tracing13,silent,,,,,silent,silent
+dior_2024-tracing27,dior_2025-tracing33,silent,,,,,silent,silent
+dior_2024-e0540,dior_2025-fibers04,silent,,,,,silent,silent
+dior_2024-e0543,dior_2025-fibers03,silent,,,,,silent,silent
+ralphlauren_2019-fibers05,ralphlauren_2021-e1896,silent,,,,,silent,silent
+ralphlauren_2021-fibers08,ralphlauren_2022-e1946,silent,,,,,silent,silent
+nestle_2016-tracing55,nestle_2017-tracing58,reason,nestle_2017,55,"The 2020 objectives were changed last year to reflect the fact that spend, as well as volume, is a criteria we use",,silent,reason
+nestle_2022-e1306,nestle_2023-overall08,reason,nestle_2023,32,We have evolved the name to more transparently reflect the breadth of this KPI,,reason,reason
+mondi_2024-e0341,mondi_2025-e0408,reason,mondi_2025,78,We increased our NOx and waste to landfill reduction targets to 2030 considering our operational set,,reason,reason
+hermes_2022-e0094,hermes_2024-e0136,silent,,,,,silent,silent
+pepsico_2020-e0317,pepsico_2021-e0360,reason,pepsico_2021,49,we made the decision—based on our latest understanding of needs and opportunities—to extend the scope and/or level of ambition,,announced,reason
+pepsico_2023-e0488,pepsico_2024-e0533,reason,pepsico_2024,4,Our refined pep+ goals aim to further align our resources with core business priorities,,reason,reason
+pepsico_2023-e0501,pepsico_2025-e0560,reason,pepsico_2024,34,focus on the key markets where we believe our efforts can make the most positive impact while accounting for external realities,,reason,reason
+esteelauder_2025-e0032,esteelauder_2025-e0039,reason,esteelauder_2026,59,we have refined our approach to focus on the areas where we can drive the greatest impact across the packaging life cycle,,announced,reason
+esteelauder_2025-e0034,esteelauder_2025-e0041,reason,esteelauder_2026,59,we have refined our approach to focus on the areas where we can drive the greatest impact across the packaging life cycle,,announced,reason
+churchdwight_2025-e0030,churchdwight_2025-e0036,reason,churchdwight_2025,44,we evaluated our product portfolio against realistic deliverables for the next five years and set new goals accordingly,,reason,reason
+ahold_2019-e0146,ahold_2023-e0271,silent,,,,,silent,silent
+ahold_2017-e0083,ahold_2024-e0018,silent,,,,,silent,silent
+mbrf_2020-e0007,mbrf_2024-e0063,announced,mbrf_2025,56,"achieve our deforestation- and conversion-free target ahead of schedule, originally set for 2030",,silent,announced
+beiersdorf_2024-e0176,beiersdorf_2024-e0177,reason,beiersdorf_2024,95,the global recycling infrastructure and assessment criteria for recyclability are still evolving and beyond our control,,,
+nestle_2020-e1187,nestle_2021-e1242,announced,nestle_2021,33,Travel restrictions due to the COVID-19 pandemic again prevented us from meeting our extended 2020 commitment,,reason,announced
+smurfitwestrock_2023_wrk-e2562,smurfitwestrock_2025-e2578,reason,smurfitwestrock_2025,17,"Following the completion of the combination, we have advanced our sustainability strategy with a unified approach",,reason,reason
+dior_2020-e0231,dior_2021-e0280,announced,dior_2020,81,"The results of LIFE 2020 were used to draw up LIFE 360, the Group’s new program of commitments",,announced,reason
+dior_2020-e0232,dior_2021-e0284,announced,dior_2020,81,"The results of LIFE 2020 were used to draw up LIFE 360, the Group’s new program of commitments",,announced,reason
+loreal_2020-e0110,loreal_2021-e0213,silent,,,,,silent,silent
+next_2025-e0145,next_2026-e0190,silent,,,,,silent,silent
+kraftheinz_2021-e0044,kraftheinz_2021-e0039,announced,kraftheinz_2021,48,"In 2020, we set new and more ambitious manufacturing targets through 2025 against a 2019 baseline.",,announced,announced
+kraftheinz_2021-e0045,kraftheinz_2021-e0038,announced,kraftheinz_2021,48,"In 2020, we set new and more ambitious manufacturing targets through 2025 against a 2019 baseline.",,announced,announced
+beiersdorf_2025-e0203,beiersdorf_2025-e0204,reason,beiersdorf_2025,52,"For this reason, we will no longer pursue this target and will instead focus on the following targets up to 2030.",,reason,reason
+beiersdorf_2025-e0190,beiersdorf_2025-e0191,reason,beiersdorf_2025,42,"experience has shown that a global intensity-based target does not adequately reflect local water availability, basin-level risks, or site-specific impact potential.",,reason,reason
+unicharm_2023-e0291,unicharm_2024-e0326,silent,,,,,silent,silent
+unicharm_2023-e0294,unicharm_2024-e0331,silent,,,,,silent,silent
+unicharm_2023-e0298,unicharm_2024-e0337,silent,,,,,silent,silent
+tesco_2025-e0123,tesco_2025-e0089,reason,tesco_2025,7,"we have reviewed and updated our sustainability commitments to ensure they remain ambitious, credible, and aligned with our stakeholders’ expectations.",,announced,reason
+ahold_2020-e0200,ahold_2023-e0283,silent,,,,,silent,silent
+ahold_2020-e0190,ahold_2024-e0003,silent,,,,,silent,silent
+ahold_2020-e0191,ahold_2024-e0002,silent,,,,,silent,silent
+ahold_2020-e0193,ahold_2024-e0005,silent,,,,,silent,silent
+ahold_2020-e0196,ahold_2024-e0006,silent,,,,,silent,silent
+reckitt_2020-e0277,reckitt_2020-e0275,announced,reckitt_2020,75,"We aim to reach this as soon as possible, and before 2025.",,announced,announced
+reckitt_2020-e0284,reckitt_2022-e0386,silent,,,,,silent,silent
+walmart_2025-e0665,walmart_2026-e0724,announced,walmart_2026,9,"In FY2026, Walmart aligned all plastic measurements to a FY basis.",,silent,announced
+tetrapak_2025-e0568,tetrapak_2025-e0570,reason,tetrapak_2025,72,"this target will be replaced with new targets specific to paperboard, plant-based polymers and aluminium, reflecting the different levels of progress for each.",,reason,reason
+tetrapak_2025-e0568,tetrapak_2025-e0572,reason,tetrapak_2025,72,"this target will be replaced with new targets specific to paperboard, plant-based polymers and aluminium, reflecting the different levels of progress for each.",,reason,reason
+tetrapak_2025-e0567,tetrapak_2025-e0566,reason,tetrapak_2025,72,We have updated this target to extend the timeline and focus on priority sites where we can make the most impact.,,reason,reason
+tetrapak_2025-e0580,tetrapak_2025-e0581,reason,tetrapak_2025,74,"With a better understanding of the challenges in this area, we have updated this target to extend the timeline",,reason,reason
+cocacola_2023-e0052,cocacola_2025-e0064,announced,,,The following 2035 goals replace previous environmental goals,https://www.coca-colacompany.com/media-center/the-coca-cola-company-evolves-voluntary-environmental-goals,announced,silent
+kroger_2021-e0474,kroger_2022-e0512,reason,kroger_2021,39,"Recognizing that meaningful change can require longer timelines, we are in the process of extending our commitment",,reason,reason
+kroger_2021-e0476,kroger_2022-e0513,reason,kroger_2021,39,"Recognizing that meaningful change can require longer timelines, we are in the process of extending our commitment",,reason,reason
+kroger_2021-e0472,kroger_2022-e0509,reason,kroger_2021,39,"Recognizing that meaningful change can require longer timelines, we are in the process of extending our commitment",,reason,reason
+kroger_2017-e0299,kroger_2019-e0342,silent,,,,,silent,silent
+kroger_2019-e0342,kroger_2020-e0390,silent,,,,,silent,silent
+dior_2022-tracing08,dior_2023-tracing15,silent,,,,,silent,silent
+ferrero_2019-tracing41,ferrero_2020-tracing43,announced,ferrero_2020,12,Commitment extended with the launch of our Hazelnut Charter.,,silent,announced
+cmpc_2024-e0095,cmpc_2025-e0109,silent,,,,,silent,silent

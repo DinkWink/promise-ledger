@@ -1,0 +1,855 @@
+{
+ "data": {
+  "promises": 2864,
+  "companies": 84,
+  "statements": 14781,
+  "statements_shown": 11369,
+  "reports": 562,
+  "hidden_promises": 557,
+  "companies_read": 86,
+  "topics": {
+   "nature": 1240,
+   "plastic": 361,
+   "waste": 458,
+   "packaging": 296,
+   "water": 509
+  },
+  "sectors": {
+   "retail": 636,
+   "clothing": 695,
+   "food": 568,
+   "household": 637,
+   "packaging": 328
+  },
+  "labels": {
+   "unclear": 922,
+   "in progress": 686,
+   "met": 306,
+   "waiting for review": 718,
+   "revised": 72,
+   "replaced": 99,
+   "deadline moved": 49,
+   "partly met": 12
+  }
+ },
+ "q1": {
+  "later": {
+   "yes": 62,
+   "of": 75,
+   "companies": 31,
+   "could_be": 56,
+   "percent": 82.7,
+   "lowest": 47.3,
+   "highest": 90.1,
+   "range95": [
+    71.1,
+    91.8
+   ],
+   "without_biggest": 80.6,
+   "biggest": "carrefour",
+   "biggest_cases": 8,
+   "each_company_equal": 77.5,
+   "companies_with_any": 26
+  },
+  "earlier": 13,
+  "companies_later": 26,
+  "companies_earlier": 10,
+  "years_later": {
+   "0": 1,
+   "1": 16,
+   "2": 2,
+   "3": 7,
+   "4": 1,
+   "5": 32,
+   "7": 3
+  },
+  "middle_years_later": 5
+ },
+ "q2": {
+  "counts": {
+   "result": 230,
+   "waiting": 561,
+   "none": 394,
+   "replaced": 77
+  },
+  "result": {
+   "yes": 230,
+   "of": 1262,
+   "companies": 79,
+   "could_be": 561,
+   "percent": 18.2,
+   "lowest": 18.2,
+   "highest": 62.7,
+   "range95": [
+    15.3,
+    21.1
+   ],
+   "without_biggest": 17.8,
+   "biggest": "nestle",
+   "biggest_cases": 92,
+   "each_company_equal": 20.6,
+   "companies_with_any": 58
+  },
+  "none": {
+   "yes": 394,
+   "of": 1262,
+   "companies": 79,
+   "could_be": 561,
+   "percent": 31.2,
+   "lowest": 31.2,
+   "highest": 75.7,
+   "range95": [
+    27.0,
+    35.6
+   ],
+   "without_biggest": 30.8,
+   "biggest": "nestle",
+   "biggest_cases": 92,
+   "each_company_equal": 33.1,
+   "companies_with_any": 65
+  },
+  "labels": {
+   "met": 221,
+   "waiting for review": 561,
+   "unclear": 357,
+   "replaced": 77,
+   "revised": 23,
+   "partly met": 9,
+   "deadline moved": 14
+  },
+  "cuts_none": {
+   "topic": {
+    "plastic": {
+     "yes": 40,
+     "of": 164,
+     "companies": 46,
+     "could_be": 92,
+     "percent": 24.4,
+     "lowest": 24.4,
+     "highest": 80.5
+    },
+    "packaging": {
+     "yes": 39,
+     "of": 126,
+     "companies": 52,
+     "could_be": 51,
+     "percent": 31.0,
+     "lowest": 31.0,
+     "highest": 71.4
+    },
+    "waste": {
+     "yes": 63,
+     "of": 203,
+     "companies": 55,
+     "could_be": 79,
+     "percent": 31.0,
+     "lowest": 31.0,
+     "highest": 70.0
+    },
+    "water": {
+     "yes": 71,
+     "of": 244,
+     "companies": 54,
+     "could_be": 100,
+     "percent": 29.1,
+     "lowest": 29.1,
+     "highest": 70.1
+    },
+    "nature": {
+     "yes": 181,
+     "of": 525,
+     "companies": 63,
+     "could_be": 239,
+     "percent": 34.5,
+     "lowest": 34.5,
+     "highest": 80.0
+    }
+   },
+   "sector": {
+    "food": {
+     "yes": 83,
+     "of": 267,
+     "companies": 14,
+     "could_be": 100,
+     "percent": 31.1,
+     "lowest": 31.1,
+     "highest": 68.5
+    },
+    "household": {
+     "yes": 84,
+     "of": 262,
+     "companies": 18,
+     "could_be": 124,
+     "percent": 32.1,
+     "lowest": 32.1,
+     "highest": 79.4
+    },
+    "retail": {
+     "yes": 96,
+     "of": 333,
+     "companies": 16,
+     "could_be": 171,
+     "percent": 28.8,
+     "lowest": 28.8,
+     "highest": 80.2
+    },
+    "clothing": {
+     "yes": 104,
+     "of": 294,
+     "companies": 15,
+     "could_be": 125,
+     "percent": 35.4,
+     "lowest": 35.4,
+     "highest": 77.9
+    },
+    "packaging": {
+     "yes": 27,
+     "of": 106,
+     "companies": 16,
+     "could_be": 41,
+     "percent": 25.5,
+     "lowest": 25.5,
+     "highest": 64.2
+    }
+   }
+  }
+ },
+ "q3": {
+  "changed": {
+   "yes": 257,
+   "of": 1511,
+   "companies": 80,
+   "could_be": 151,
+   "percent": 17.0,
+   "lowest": 17.0,
+   "highest": 27.0,
+   "range95": [
+    14.2,
+    19.7
+   ],
+   "without_biggest": 17.0,
+   "biggest": "danone",
+   "biggest_cases": 70,
+   "each_company_equal": 15.3,
+   "companies_with_any": 57
+  },
+  "kinds": {
+   "revised": 144,
+   "deadline moved": 72,
+   "replaced": 69
+  },
+  "by_years_seen": {
+   "2": {
+    "yes": 65,
+    "of": 518,
+    "companies": 73,
+    "could_be": 54,
+    "percent": 12.5,
+    "lowest": 12.5,
+    "highest": 23.0
+   },
+   "3": {
+    "yes": 61,
+    "of": 369,
+    "companies": 68,
+    "could_be": 33,
+    "percent": 16.5,
+    "lowest": 16.5,
+    "highest": 25.5
+   },
+   "4": {
+    "yes": 45,
+    "of": 238,
+    "companies": 56,
+    "could_be": 18,
+    "percent": 18.9,
+    "lowest": 18.9,
+    "highest": 26.5
+   },
+   "5+": {
+    "yes": 86,
+    "of": 386,
+    "companies": 48,
+    "could_be": 46,
+    "percent": 22.3,
+    "lowest": 22.3,
+    "highest": 34.2
+   }
+  },
+  "details_of_shown_changes": {
+   "scope": 54,
+   "definition": 60,
+   "number": 48,
+   "deadline": 75,
+   "baseline": 11,
+   "strength of wording": 6,
+   "measure": 4
+  },
+  "directions": {
+   "scope wider": 38,
+   "can't be compared": 51,
+   "number lower": 23,
+   "deadline later": 62,
+   "deadline earlier": 13,
+   "number higher": 24,
+   "scope narrower": 28
+  },
+  "number_lower": {
+   "yes": 23,
+   "of": 47,
+   "companies": 25,
+   "could_be": 28,
+   "percent": 48.9,
+   "lowest": 30.7,
+   "highest": 68.0,
+   "range95": [
+    36.6,
+    62.5
+   ],
+   "without_biggest": 52.5,
+   "biggest": "pepsico",
+   "biggest_cases": 7,
+   "each_company_equal": 50.9,
+   "companies_with_any": 17
+  },
+  "scope_narrower": {
+   "yes": 28,
+   "of": 66,
+   "companies": 33,
+   "could_be": 17,
+   "percent": 42.4,
+   "lowest": 33.7,
+   "highest": 54.2,
+   "range95": [
+    32.7,
+    52.6
+   ],
+   "without_biggest": 43.6,
+   "biggest": "hm",
+   "biggest_cases": 11,
+   "each_company_equal": 42.6,
+   "companies_with_any": 21
+  },
+  "cuts": {
+   "topic": {
+    "plastic": {
+     "yes": 34,
+     "of": 179,
+     "companies": 52,
+     "could_be": 27,
+     "percent": 19.0,
+     "lowest": 19.0,
+     "highest": 34.1
+    },
+    "packaging": {
+     "yes": 36,
+     "of": 150,
+     "companies": 56,
+     "could_be": 10,
+     "percent": 24.0,
+     "lowest": 24.0,
+     "highest": 30.7
+    },
+    "waste": {
+     "yes": 29,
+     "of": 253,
+     "companies": 70,
+     "could_be": 20,
+     "percent": 11.5,
+     "lowest": 11.5,
+     "highest": 19.4
+    },
+    "water": {
+     "yes": 44,
+     "of": 275,
+     "companies": 64,
+     "could_be": 34,
+     "percent": 16.0,
+     "lowest": 16.0,
+     "highest": 28.4
+    },
+    "nature": {
+     "yes": 114,
+     "of": 654,
+     "companies": 68,
+     "could_be": 60,
+     "percent": 17.4,
+     "lowest": 17.4,
+     "highest": 26.6
+    }
+   },
+   "sector": {
+    "food": {
+     "yes": 47,
+     "of": 305,
+     "companies": 14,
+     "could_be": 37,
+     "percent": 15.4,
+     "lowest": 15.4,
+     "highest": 27.5
+    },
+    "household": {
+     "yes": 61,
+     "of": 321,
+     "companies": 19,
+     "could_be": 20,
+     "percent": 19.0,
+     "lowest": 19.0,
+     "highest": 25.2
+    },
+    "retail": {
+     "yes": 45,
+     "of": 319,
+     "companies": 17,
+     "could_be": 41,
+     "percent": 14.1,
+     "lowest": 14.1,
+     "highest": 27.0
+    },
+    "clothing": {
+     "yes": 74,
+     "of": 374,
+     "companies": 14,
+     "could_be": 38,
+     "percent": 19.8,
+     "lowest": 19.8,
+     "highest": 29.9
+    },
+    "packaging": {
+     "yes": 30,
+     "of": 192,
+     "companies": 16,
+     "could_be": 15,
+     "percent": 15.6,
+     "lowest": 15.6,
+     "highest": 23.4
+    }
+   }
+  }
+ },
+ "q4": {
+  "readers": {
+   "same": 177,
+   "of": 237,
+   "first": {
+    "reason": 23.6,
+    "announced": 20.7,
+    "silent": 55.7
+   },
+   "second": {
+    "reason": 40.1,
+    "announced": 10.5,
+    "silent": 49.4
+   }
+  },
+  "reason": {
+   "yes": 94,
+   "of": 237,
+   "companies": 55,
+   "could_be": 140,
+   "percent": 39.7,
+   "lowest": 24.9,
+   "highest": 62.1,
+   "range95": [
+    28.8,
+    51.2
+   ],
+   "without_biggest": 42.3,
+   "biggest": "hm",
+   "biggest_cases": 17,
+   "each_company_equal": 39.6,
+   "companies_with_any": 34
+  },
+  "codes": {
+   "silent": 117,
+   "announced": 26,
+   "reason": 94
+  },
+  "silent": {
+   "yes": 117,
+   "of": 237,
+   "companies": 55,
+   "could_be": 140,
+   "percent": 49.4,
+   "lowest": 31.0,
+   "highest": 68.2,
+   "range95": [
+    37.9,
+    59.9
+   ],
+   "without_biggest": 46.4,
+   "biggest": "hm",
+   "biggest_cases": 17,
+   "each_company_equal": 46.8,
+   "companies_with_any": 40
+  },
+  "by_label": {
+   "deadline moved": {
+    "announced": 9,
+    "reason": 34,
+    "silent": 32
+   },
+   "replaced": {
+    "silent": 9,
+    "announced": 4,
+    "reason": 27
+   },
+   "revised": {
+    "silent": 83,
+    "announced": 17,
+    "reason": 45
+   }
+  },
+  "cuts": {
+   "topic": {
+    "plastic": {
+     "yes": 18,
+     "of": 29,
+     "companies": 18,
+     "could_be": 0
+    },
+    "packaging": {
+     "yes": 15,
+     "of": 29,
+     "companies": 21,
+     "could_be": 0
+    },
+    "waste": {
+     "yes": 15,
+     "of": 34,
+     "companies": 18,
+     "could_be": 0,
+     "percent": 44.1,
+     "lowest": 44.1,
+     "highest": 44.1
+    },
+    "water": {
+     "yes": 17,
+     "of": 40,
+     "companies": 25,
+     "could_be": 0,
+     "percent": 42.5,
+     "lowest": 42.5,
+     "highest": 42.5
+    },
+    "nature": {
+     "yes": 29,
+     "of": 105,
+     "companies": 40,
+     "could_be": 0,
+     "percent": 27.6,
+     "lowest": 27.6,
+     "highest": 27.6
+    }
+   },
+   "sector": {
+    "food": {
+     "yes": 19,
+     "of": 38,
+     "companies": 9,
+     "could_be": 0
+    },
+    "household": {
+     "yes": 34,
+     "of": 64,
+     "companies": 12,
+     "could_be": 0,
+     "percent": 53.1,
+     "lowest": 53.1,
+     "highest": 53.1
+    },
+    "retail": {
+     "yes": 12,
+     "of": 38,
+     "companies": 11,
+     "could_be": 0,
+     "percent": 31.6,
+     "lowest": 31.6,
+     "highest": 31.6
+    },
+    "clothing": {
+     "yes": 15,
+     "of": 68,
+     "companies": 12,
+     "could_be": 0,
+     "percent": 22.1,
+     "lowest": 22.1,
+     "highest": 22.1
+    },
+    "packaging": {
+     "yes": 14,
+     "of": 29,
+     "companies": 11,
+     "could_be": 0
+    }
+   }
+  }
+ },
+ "q5": {
+  "labels": {
+   "waiting for review": 257,
+   "met": 70,
+   "deadline moved": 31,
+   "unclear": 144,
+   "replaced": 54,
+   "in progress": 89,
+   "revised": 19,
+   "partly met": 1
+  },
+  "companies": 76,
+  "met": {
+   "yes": 70,
+   "of": 665,
+   "companies": 76,
+   "could_be": 257,
+   "percent": 10.5,
+   "lowest": 10.5,
+   "highest": 49.2,
+   "range95": [
+    7.5,
+    13.9
+   ],
+   "without_biggest": 10.6,
+   "biggest": "carrefour",
+   "biggest_cases": 34,
+   "each_company_equal": 11.4,
+   "companies_with_any": 34
+  },
+  "changed": {
+   "yes": 104,
+   "of": 665,
+   "companies": 76,
+   "could_be": 257,
+   "percent": 15.6,
+   "lowest": 15.6,
+   "highest": 54.3,
+   "range95": [
+    11.7,
+    19.7
+   ],
+   "without_biggest": 15.5,
+   "biggest": "carrefour",
+   "biggest_cases": 34,
+   "each_company_equal": 12.6,
+   "companies_with_any": 38
+  },
+  "cuts_changed": {
+   "topic": {
+    "plastic": {
+     "yes": 20,
+     "of": 129,
+     "companies": 43,
+     "could_be": 59,
+     "percent": 15.5,
+     "lowest": 15.5,
+     "highest": 61.2
+    },
+    "packaging": {
+     "yes": 18,
+     "of": 85,
+     "companies": 44,
+     "could_be": 32,
+     "percent": 21.2,
+     "lowest": 21.2,
+     "highest": 58.8
+    },
+    "waste": {
+     "yes": 10,
+     "of": 92,
+     "companies": 43,
+     "could_be": 33,
+     "percent": 10.9,
+     "lowest": 10.9,
+     "highest": 46.7
+    },
+    "water": {
+     "yes": 14,
+     "of": 95,
+     "companies": 38,
+     "could_be": 31,
+     "percent": 14.7,
+     "lowest": 14.7,
+     "highest": 47.4
+    },
+    "nature": {
+     "yes": 42,
+     "of": 264,
+     "companies": 55,
+     "could_be": 102,
+     "percent": 15.9,
+     "lowest": 15.9,
+     "highest": 54.5
+    }
+   },
+   "sector": {
+    "food": {
+     "yes": 25,
+     "of": 137,
+     "companies": 16,
+     "could_be": 34,
+     "percent": 18.2,
+     "lowest": 18.2,
+     "highest": 43.1
+    },
+    "household": {
+     "yes": 16,
+     "of": 107,
+     "companies": 18,
+     "could_be": 46,
+     "percent": 15.0,
+     "lowest": 15.0,
+     "highest": 57.9
+    },
+    "retail": {
+     "yes": 23,
+     "of": 189,
+     "companies": 15,
+     "could_be": 94,
+     "percent": 12.2,
+     "lowest": 12.2,
+     "highest": 61.9
+    },
+    "clothing": {
+     "yes": 31,
+     "of": 168,
+     "companies": 14,
+     "could_be": 60,
+     "percent": 18.5,
+     "lowest": 18.5,
+     "highest": 54.2
+    },
+    "packaging": {
+     "yes": 9,
+     "of": 64,
+     "companies": 13,
+     "could_be": 23,
+     "percent": 14.1,
+     "lowest": 14.1,
+     "highest": 50.0
+    }
+   }
+  }
+ },
+ "added_later": {
+  "q2_search": {
+   "codes": {
+    "close": 22,
+    "figure": 9,
+    "stated": 7,
+    "nothing": 2
+   },
+   "found": 16,
+   "of": 40,
+   "percent": 40.0,
+   "range95": [
+    26.3,
+    55.4
+   ],
+   "still_none": 236,
+   "still_none_range": [
+    176,
+    290
+   ],
+   "still_none_percent": [
+    18.7,
+    13.9,
+    23.0
+   ]
+  },
+  "q3_without_small": {
+   "yes": 241,
+   "of": 1511,
+   "companies": 80,
+   "could_be": 0,
+   "percent": 15.9,
+   "lowest": 15.9,
+   "highest": 15.9,
+   "range95": [
+    13.2,
+    18.7
+   ],
+   "without_biggest": 15.9,
+   "biggest": "danone",
+   "biggest_cases": 70,
+   "each_company_equal": 14.4,
+   "companies_with_any": 56
+  },
+  "small_changes": 17,
+  "q1_without_doubtful": {
+   "yes": 59,
+   "of": 69,
+   "companies": 29,
+   "could_be": 0,
+   "percent": 85.5,
+   "lowest": 85.5,
+   "highest": 85.5,
+   "range95": [
+    74.2,
+    94.1
+   ],
+   "without_biggest": 83.6,
+   "biggest": "carrefour",
+   "biggest_cases": 8,
+   "each_company_equal": 83.0,
+   "companies_with_any": 26
+  },
+  "q1_one_per_report": {
+   "yes": 37,
+   "of": 48,
+   "companies": 31,
+   "could_be": 0,
+   "percent": 77.1,
+   "lowest": 77.1,
+   "highest": 77.1,
+   "range95": [
+    65.4,
+    88.0
+   ],
+   "without_biggest": 79.5,
+   "biggest": "pg",
+   "biggest_cases": 4,
+   "each_company_equal": 76.9,
+   "companies_with_any": 26
+  },
+  "q2_label_counts_by_due_period": {
+   "to 2019": {
+    "result": 69,
+    "waiting": 79,
+    "none": 47,
+    "replaced": 2
+   },
+   "2020": {
+    "result": 63,
+    "waiting": 139,
+    "replaced": 18,
+    "none": 86
+   },
+   "2021-2024": {
+    "waiting": 145,
+    "none": 107,
+    "replaced": 10,
+    "result": 44
+   },
+   "2025": {
+    "waiting": 198,
+    "result": 54,
+    "none": 154,
+    "replaced": 47
+   }
+  },
+  "q5_report_covers_end_2025": {
+   "of": 489,
+   "companies": 59,
+   "labels": {
+    "waiting for review": 209,
+    "met": 56,
+    "deadline moved": 27,
+    "unclear": 131,
+    "revised": 16,
+    "replaced": 47,
+    "in progress": 2,
+    "partly met": 1
+   }
+  }
+ }
+}

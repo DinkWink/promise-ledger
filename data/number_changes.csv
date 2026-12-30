@@ -1,0 +1,51 @@
+from_id,to_id,number,settled,first_reader,second_reader,why
+dior_2016_dec-e0176,dior_2017-e0186,lower,easier,easier,easier,
+dior_2022-e0306,dior_2023-e0360,lower,easier,easier,easier,
+dior_2024-e0501,dior_2025-e0596,higher,harder,harder,harder,
+ferrero_2024-e0873,ferrero_2025-e0884,lower,easier,easier,easier,
+schwarz_2020-21-e2170,schwarz_2022-23-e2208,higher,harder,harder,harder,
+smurfitwestrock_2019_sk-e2427,smurfitwestrock_2020_sk-e2434,higher,harder,harder,harder,
+smurfitwestrock_2016_sk-e2364,smurfitwestrock_2017_sk-e2377,lower,mixed,easier,mixed,The count was only reworded.
+ninedragons_2021-e0007,ninedragons_2022-e0010,higher,mixed,mixed,mixed,
+ninedragons_2023-e0013,ninedragons_2024-e0018,lower,easier,easier,mixed,"Same year and measure, lower amount."
+adidas_2016-e0012,adidas_2017-e0026,lower,easier,easier,easier,
+adidas_2022-e0074,adidas_2023-e0094,higher,harder,harder,harder,
+churchdwight_2024-e0006,churchdwight_2025-e0038,lower,easier,easier,easier,
+churchdwight_2024-e0009,churchdwight_2025-e0039,higher,mixed,mixed,mixed,
+beiersdorf_2019-e0061,beiersdorf_2020-e0070,higher,harder,harder,harder,
+beiersdorf_2024-e0177,beiersdorf_2025-e0185,lower,mixed,mixed,mixed,
+beiersdorf_2024-e0141,beiersdorf_2025-e0184,lower,mixed,mixed,mixed,
+unicharm_2025-e0485,unicharm_2026-e0538,higher,mixed,mixed,mixed,
+danone_2015-e0002,danone_2016-e0018,higher,mixed,mixed,mixed,
+danone_2024-e0379,danone_2025-e0472,lower,easier,easier,easier,
+danone_2024-e0437,danone_2025-e0464,lower,easier,easier,easier,
+danone_2019-e0090,danone_2020-e0103,higher,harder,harder,harder,
+danone_2023-e0287,danone_2024-e0412,lower,easier,easier,easier,
+unilever_2023-e0153,unilever_2025-e0174,lower,easier,easier,easier,
+lululemon_2020-e0018,lululemon_2023-e0050,lower,mixed,mixed,easier,"The first statement gives no baseline, so the two cuts can’t be compared."
+colgate_2017-e0040,colgate_2023-e0077,lower,mixed,mixed,mixed,
+carrefour_2022-e0322,carrefour_2024-e0416,higher,mixed,mixed,mixed,
+suntory_2018-e0027,suntory_2022-e0039,higher,harder,harder,harder,
+puig_2021-e0002,puig_2023-e0011,lower,easier,easier,easier,
+ahold_2018-e0096,ahold_2019-e0137,higher,mixed,mixed,mixed,
+hermes_2021-e0008,hermes_2022-e0058,higher,mixed,harder,mixed,Only the count of supply chains was updated.
+pepsico_2023-e0503,pepsico_2024-e0551,lower,easier,easier,easier,
+pepsico_2020-e0309,pepsico_2021-e0338,higher,mixed,mixed,mixed,
+pepsico_2020-e0283,pepsico_2021-e0342,higher,mixed,mixed,mixed,
+pepsico_2023-e0490,pepsico_2024-e0547,higher,easier,easier,easier,
+pepsico_2023-e0491,pepsico_2024-e0545,higher,easier,easier,easier,
+reckitt_2021-e0309,reckitt_2022-e0361,lower,mixed,mixed,mixed,
+cocacola_2023-e0056,cocacola_2025-e0066,lower,mixed,mixed,mixed,
+cocacola_2023-e0060,cocacola_2025-e0065,lower,easier,easier,easier,
+hm_2024-e0532,hm_2025-e0574,lower,easier,easier,easier,
+oji_2024-e0714,oji_2025-e0744,higher,mixed,mixed,mixed,
+oji_2024-e0713,oji_2025-e0745,higher,mixed,mixed,mixed,
+oji_2024-e0719,oji_2025-e0747,higher,mixed,mixed,mixed,
+esteelauder_2025-e0037,esteelauder_2026-e0055,higher,harder,harder,harder,
+mondi_2024-e0341,mondi_2025-e0408,higher,harder,harder,harder,
+pepsico_2020-e0317,pepsico_2021-e0360,higher,mixed,mixed,mixed,
+pepsico_2023-e0488,pepsico_2024-e0533,lower,easier,easier,easier,
+esteelauder_2025-e0034,esteelauder_2025-e0041,lower,mixed,mixed,easier,"The number is lower and the date later, but it covers more packaging."
+cocacola_2023-e0052,cocacola_2025-e0064,higher,harder,harder,,The goal went from 100% to more than 100%. One reader only.
+kroger_2021-e0474,kroger_2022-e0512,lower,easier,easier,,"The share fell from 100% to 95%, and the date moved from 2020 to 2023. One reader only."
+kroger_2021-e0476,kroger_2022-e0513,lower,easier,easier,,"The share fell from 90% to 85%, and the date moved from 2020 to 2023. One reader only."

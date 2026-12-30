@@ -1,0 +1,18 @@
+from_id,to_id,why
+nestle_2022-e1305,nestle_2023-e1352,A program name replaced a general description.
+nestle_2023-e1352,nestle_2024_csv-e1432,A program name replaced a general description.
+pg_2021-e1745,pg_2022-e1749,"""Recyclable"" became ""designed to be recyclable."""
+smurfitwestrock_2015_sk-e2334,smurfitwestrock_2025-e2577,The two certification standards are the same.
+smurfitwestrock_2016_sk-e2364,smurfitwestrock_2017_sk-e2377,"""Approximately six mills"" became ""five to six mills."""
+ninedragons_2023-e0013,ninedragons_2024-e0018,The number is a yearly forecast.
+kraftheinz_2022-e0069,kraftheinz_2023-e0084,"""No deforestation"" became ""no deforestation and conversion."""
+woolworths_2022-e0077,woolworths_2023-e0085,A list of product types got shorter.
+pvh_2024-e0227,pvh_2025-e0255,"""Will ensure"" became ""is working to make."""
+hermes_2021-e0008,hermes_2022-e0058,The number of supply chains counted changed.
+kao_2019-e0150,kao_2022-e0247,The same goal in other words.
+kao_2024-e0475,kao_2025-e0492,"The same goal with ""Japan"" spelled out."
+kao_2024-e0478,kao_2025-e0514,The same measure in other words.
+reckitt_2021-e0309,reckitt_2022-e0361,The number of sites in water-stressed areas changed.
+oji_2024-e0738,oji_2025-e0782,The number of group companies changed.
+nestle_2016-tracing55,nestle_2017-tracing58,"""Volume"" became ""spend and volume."""
+nestle_2022-e1306,nestle_2023-overall08,The company says only the name changed.
